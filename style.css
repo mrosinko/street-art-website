@@ -38,21 +38,29 @@
         margin-top: 45px;
     }
 
-    .thumbnail-grid {
-    display: flex;
-    flex-wrap: wrap;
+.thumbnail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     gap: 16px;
     margin: 16px 0 32px;
 }
 
 .thumbnail-grid div {
-    width: 180px;
+    min-width: 0;
 }
 
 .thumbnail-grid img {
     width: 100%;
     height: auto;
     display: block;
+}
+
+/* Phones: always two columns */
+@media (max-width: 480px) {
+    .thumbnail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
 }
 
 .image-modal {
