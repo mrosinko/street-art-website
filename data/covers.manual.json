@@ -2615,233 +2615,420 @@
   },
   {
     "id": "tw-taipei--dadaocheng--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Datong District (Dadaocheng)",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "stormwater",
+      "dadaocheng",
+      "lanterns",
+      "shophouse",
+      "ribbon",
+      "symmetrical"
+    ],
+    "short_description": "Folk-art Dadaocheng cover with lanterns, a shophouse and a 'DADAOCHENG' banner.",
+    "description": "A circular cast-iron stormwater cover painted in cream, tan, sage green, pink and maroon in a playful, symmetrical folk-poster style. A pink-and-white historic shophouse facade rises in the center, flanked by hanging lanterns reading '大' '稻' '埕' (Dadaocheng) across the top. A wide ribbon banner spreads across the middle with 'DADAOCHENG' in bold block letters, surrounded by radiating lines. Below, a smaller facade sits between three more lanterns marked with symbols, and pink petal shapes decorate the sides. '北雨水' (Taipei stormwater) is cast four times around the rim.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--dadaocheng--01.jpg'. Dadaocheng is the historic riverside trading district along Dihua Street, known for its tea, fabric and Chinese medicine merchants."
   },
   {
     "id": "tw-taipei--dihua-street--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District (Bopiliao Historic Block)",
+    "tags": [
+      "historical marker",
+      "unpainted",
+      "circular",
+      "sewage",
+      "text plaque",
+      "brick arch",
+      "fire reservoir",
+      "japanese era",
+      "bopiliao"
+    ],
+    "short_description": "Historical sewer cover marking a Japanese-era firefighting reservoir.",
+    "description": "A circular cast-iron sewage cover designed as a historical marker. A raised brick archway frames the top and left side, with a title plate reading '消防水池' (Fire Reservoir). The text explains that this site held a water reservoir built during the Japanese colonial era so residents could draw water to put out street fires or fires from air raids. It adds that Wanhua funeral processions customarily paused here, where most friends and relatives turned back while the family carried on to the cemetery, suggesting the spot marked the edge of old Wanhua. The rim credits the Taipei City Public Works Department New Construction Office, and '北污水' (Taipei sewage) is cast at the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--dihua-street--01.jpg'. The filename says Dihua Street, but the address and story on this plate place it in the Bopiliao Historic Block on Kangding Road Lane 173 in Wanhua, part of a series of bronze-look sewer covers telling the history of individual buildings."
   },
   {
     "id": "tw-taipei--dihua-street--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District (Bopiliao Historic Block)",
+    "tags": [
+      "historical marker",
+      "unpainted",
+      "circular",
+      "sewage",
+      "text plaque",
+      "brick arch",
+      "fire reservoir",
+      "japanese era",
+      "bopiliao"
+    ],
+    "short_description": "Historical sewer cover marking a Japanese-era firefighting reservoir.",
+    "description": "A circular cast-iron sewage cover designed as a historical marker. A raised brick archway frames the top and left side, with a title plate reading '消防水池' (Fire Reservoir). The text explains that this site held a water reservoir built during the Japanese colonial era so residents could draw water to put out street fires or fires from air raids. It adds that Wanhua funeral processions customarily paused here, where most friends and relatives turned back while the family carried on to the cemetery, suggesting the spot marked the edge of old Wanhua. The rim credits the Taipei City Public Works Department New Construction Office, and '北污水' (Taipei sewage) is cast at the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--dihua-street--02.jpg'. A second photo of the same Fire Reservoir cover as dihua-street--01. The filename says Dihua Street, but the address and story on this plate place it in the Bopiliao Historic Block on Kangding Road Lane 173 in Wanhua, part of a series of bronze-look sewer covers telling the history of individual buildings."
   },
   {
     "id": "tw-taipei--dihua-street--03",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District (Bopiliao Historic Block)",
+    "tags": [
+      "historical marker",
+      "unpainted",
+      "circular",
+      "sewage",
+      "text plaque",
+      "brick arch",
+      "shipping merchant",
+      "red brick",
+      "baroque",
+      "bopiliao"
+    ],
+    "short_description": "Historical sewer cover telling the story of the Yongxingting shipping house.",
+    "description": "A circular cast-iron sewage cover framed by a raised brick archway, titled '永興亭' (Yongxingting), with the address Kangding Road Nos. 167, 169 and 171. The text explains that in the late Qing dynasty, Lin Li founded Yongxingting here, running more than 30 cargo ships between Taiwan and Fuzhou, Quanzhou, Zhangzhou and Xiamen, and also selling Fuzhou fir timber and stone building materials. After the business closed, his son Lin Fo-shu opened the private 'Taiwan Economic Daily' newspaper on the site in 1946, reporting on Taipei's economy and grain prices. It describes Yongxingting as the largest red-brick Western-style building on the old street, with a Baroque curved balcony and washed-stone bands across its facade. '北污水' (Taipei sewage) is cast at the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--dihua-street--03.jpg'. The filename says Dihua Street, but the address and story on this plate place it in the Bopiliao Historic Block on Kangding Road Lane 173 in Wanhua, part of a series of bronze-look sewer covers telling the history of individual buildings."
   },
   {
     "id": "tw-taipei--dihua-street--04",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District (Bopiliao Historic Block)",
+    "tags": [
+      "historical marker",
+      "unpainted",
+      "circular",
+      "sewage",
+      "text plaque",
+      "brick arch",
+      "tea house",
+      "bopiliao"
+    ],
+    "short_description": "Historical sewer cover for the Xiuying tea house in Bopiliao.",
+    "description": "A circular cast-iron sewage cover framed by a raised brick archway, titled '秀英茶室' (Xiuying Tea House), at Kangding Road Lane 173 No. 5. The text calls it the earliest and most famous traditional 'tea-table shop' in Bopiliao, run by three generations of women of the same family for over 80 years since the Japanese era, and named after the second-generation owner. Its regulars were mostly over forty; the shop served fragrant tea and pastries at eight tables, and its friendly service made it famous by word of mouth. Regulars came at set times to drink tea and chat, making it a lively social hub of the old street. '北污水' (Taipei sewage) is cast at the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--dihua-street--04.jpg'. The filename says Dihua Street, but the address and story on this plate place it in the Bopiliao Historic Block on Kangding Road Lane 173 in Wanhua, part of a series of bronze-look sewer covers telling the history of individual buildings."
   },
   {
     "id": "tw-taipei--dihua-street--05",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District (Bopiliao Historic Block)",
+    "tags": [
+      "historical marker",
+      "unpainted",
+      "circular",
+      "sewage",
+      "text plaque",
+      "brick arch",
+      "inn",
+      "bopiliao"
+    ],
+    "short_description": "Historical sewer cover for the Rixiang Inn, a budget lodging house.",
+    "description": "A circular cast-iron sewage cover framed by a raised brick archway, titled '日祥旅社' (Rixiang Inn), at Kangding Road Lane 173 No. 17. The text explains that the inn began as a branch of a larger hotel on nearby Guangzhou Street and was renamed after changing hands. Unlike a typical long shophouse, its interior was divided along a central corridor into many tiny rooms of one to two ping, most without windows, with shared bathrooms at the back. It was a typical cheap traditional lodging of its day, nicknamed a 'peddlers' room,' used mostly by working-class travelers or for short rests. '北污水' (Taipei sewage) is cast at the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--dihua-street--05.jpg'. The building's Japanese-style wooden windows and doors survive today. The filename says Dihua Street, but the address and story on this plate place it in the Bopiliao Historic Block on Kangding Road Lane 173 in Wanhua, part of a series of bronze-look sewer covers telling the history of individual buildings."
   },
   {
     "id": "tw-taipei--dihua-street--06",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District (Bopiliao Historic Block)",
+    "tags": [
+      "historical marker",
+      "unpainted",
+      "circular",
+      "sewage",
+      "text plaque",
+      "brick arch",
+      "tea house",
+      "bopiliao"
+    ],
+    "short_description": "Second view of the Xiuying tea house historical sewer cover.",
+    "description": "Another photo of the circular cast-iron '秀英茶室' (Xiuying Tea House) sewage cover at Kangding Road Lane 173 No. 5, taken from a slightly different angle with red brick paving visible at the top. The raised brick archway frames the title plate and a block of text describing the three-generation, women-run tea-table shop that served tea and pastries to regulars and became a social hub of the old street. '北污水' (Taipei sewage) is cast at the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--dihua-street--06.jpg'. Same cover as dihua-street--04. The filename says Dihua Street, but the address and story on this plate place it in the Bopiliao Historic Block on Kangding Road Lane 173 in Wanhua, part of a series of bronze-look sewer covers telling the history of individual buildings."
   },
   {
     "id": "tw-taipei--flower--01",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "geometric",
+      "unpainted",
+      "circular",
+      "stormwater",
+      "flower",
+      "five petals",
+      "city emblem",
+      "taipei"
+    ],
+    "short_description": "Unpainted stormwater cover with a large five-petal blossom.",
+    "description": "A circular, unpainted cast-iron stormwater cover. A large five-petal blossom with notched petals fills the center, each petal containing a smaller flower outline, with triangular motifs between the petals. At the heart is the Taipei stormwater emblem with '北雨水' (Taipei stormwater). An outer ring of circles and pick holes surrounds the design, with 'TAIPEI' arched across the top and '臺北市' (Taipei City) along the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--flower--01.jpg'. A standard Taipei stormwater design rather than a district-specific art cover."
   },
   {
     "id": "tw-taipei--industrial--01",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "industrial",
+      "unpainted",
+      "circular",
+      "water utility",
+      "non-slip",
+      "cross pattern",
+      "taipei water department"
+    ],
+    "short_description": "Plain water-utility cover with a cross-studded non-slip pattern.",
+    "description": "A circular, unpainted cast-iron utility cover covered in a dense grid of raised four-point cross studs for traction, with scattered pick holes. A central medallion holds the stylized characters '北水', the mark of the Taipei Water Department. The cover sits in a rust-stained frame set into patched asphalt.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--industrial--01.jpg'. A utilitarian Taipei Water Department cover; the photo shows it upside down relative to the lettering."
   },
   {
     "id": "tw-taipei--industrial--02",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "industrial",
+      "unpainted",
+      "circular",
+      "stormwater",
+      "non-slip",
+      "wave pattern",
+      "city emblem"
+    ],
+    "short_description": "Studded stormwater cover with a wave-and-circle border.",
+    "description": "A circular, unpainted cast-iron stormwater cover with a field of raised round studs for traction. The center medallion shows the Taipei stormwater emblem above '北雨水'. A decorative border of alternating circles and small wave symbols runs around the rim, with large '北雨水' (Taipei stormwater) lettering at the top and bottom. Dappled tree shadows fall across the cover in the photo.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--industrial--02.jpg'. Shares its wave-and-circle border with the painted Taipei 101 stormwater cover (taipei-101--01)."
   },
   {
     "id": "tw-taipei--large-street-plaque--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District (Ximending)",
+    "tags": [
+      "relief plaque",
+      "unpainted",
+      "circular",
+      "landmark",
+      "ximen red house",
+      "octagonal building",
+      "historic architecture"
+    ],
+    "short_description": "Large relief plaque of the Red House in Ximending.",
+    "description": "A large circular metal relief plaque set into the sidewalk paving, showing a detailed low-relief view of the Red House, its octagonal brick front building with arched windows, gable details and palm trees in front. The name '西門紅樓' (Ximen Red House) is lettered along the bottom. An inscription panel is partly visible on the dark border at the left.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--large-street-plaque--01.jpg'. The Red House, built in 1908 as a public market, is a landmark of Ximending. The location field reflects the landmark shown; the plaque's own site wasn't recorded. One of a series of four large landmark plaques (01–04)."
   },
   {
     "id": "tw-taipei--large-street-plaque--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Zhongzheng District",
+    "tags": [
+      "relief plaque",
+      "unpainted",
+      "circular",
+      "landmark",
+      "zhongshan hall",
+      "historic architecture"
+    ],
+    "short_description": "Large relief plaque of Zhongshan Hall.",
+    "description": "A large circular metal relief plaque set into the sidewalk, showing the front of Zhongshan Hall in raised relief: a three-arched entrance, rows of arched and round windows, a flagpole on the roof and palm fronds at either side. The characters '中山堂' (Zhongshan Hall) appear on the building's facade and again along the bottom of the plaque.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--large-street-plaque--02.jpg'. Zhongshan Hall opened in 1936 as Taipei City Hall (Taihoku Public Hall) and was where Japan's surrender in Taiwan was accepted in 1945. The location field reflects the landmark shown; the plaque's own site wasn't recorded."
   },
   {
     "id": "tw-taipei--large-street-plaque--03",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Wanhua District",
+    "tags": [
+      "relief plaque",
+      "unpainted",
+      "circular",
+      "landmark",
+      "xuehai academy",
+      "temple architecture",
+      "swallowtail roof"
+    ],
+    "short_description": "Large relief plaque of the Xuehai Academy with swallowtail roof ridges.",
+    "description": "A large circular metal relief plaque set into the sidewalk, showing the Xuehai Academy, a traditional Minnan-style building with sweeping swallowtail roof ridges, carved doorways and brick side walls. The name '學海書院' (Xuehai Academy) is lettered at the bottom right. The relief is worn and darkened in the recessed doorway, and a small inscription panel with English text and the date '90.2.28' is visible on the border at right.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--large-street-plaque--03.jpg'. Xuehai Academy, founded in 1843, was the Qing-era academy of Monga (Wanhua) and is now the Kao family ancestral hall. '90.2.28' is likely ROC year 90, i.e. 28 February 2001. The location field reflects the landmark shown."
   },
   {
     "id": "tw-taipei--large-street-plaque--04",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Zhongzheng District",
+    "tags": [
+      "relief plaque",
+      "unpainted",
+      "circular",
+      "landmark",
+      "control yuan",
+      "dome",
+      "historic architecture"
+    ],
+    "short_description": "Large relief plaque of the Control Yuan building and its dome.",
+    "description": "A large circular metal relief plaque set into the sidewalk, showing the Control Yuan building with its central domed tower, columned facade, arched windows, potted palms and a curving entrance drive. The characters '監察院' (Control Yuan) are lettered along the bottom. One rectangular section in the lower left appears damaged or replaced and has collected debris.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--large-street-plaque--04.jpg'. The Control Yuan building was completed in 1915 as the Taipei Prefecture government office. The location field reflects the landmark shown."
   },
   {
     "id": "tw-taipei--street-plaque--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Datong District (Dihua Street)",
+    "tags": [
+      "historical marker",
+      "unpainted",
+      "rectangular",
+      "text plaque",
+      "post office",
+      "postmark",
+      "japanese era",
+      "dadaocheng"
+    ],
+    "short_description": "Rectangular street plaque on Dadaocheng's Japanese-era post office.",
+    "description": "A rectangular cast-metal plaque set into a terrazzo sidewalk, with fretwork corner patterns and a reddish-bronze finish. The text explains that a post office was established on this street in 1915, during the Japanese era, and was renamed the Eirakucho Post Office in 1922, marking an early chapter of postal service in the district. A circular postmark design with a date stamp sits at the right, and a stamp-like seal is partly visible at the left edge. Credits run along the bottom border.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--street-plaque--01.jpg'. Eirakucho (永樂町) was the Japanese-era name for this part of Dadaocheng."
   },
   {
     "id": "tw-taipei--street-plaque--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Taipei City",
+    "location": "Datong District (Dihua Street)",
+    "tags": [
+      "historical marker",
+      "rectangular",
+      "text plaque",
+      "shophouse",
+      "historic building",
+      "dihua street"
+    ],
+    "short_description": "Plaque for the historic shophouse at No. 198 Dihua Street Section 1.",
+    "description": "A rectangular dark metal plaque set into the sidewalk below orange tiles, with a decorative border and an engraved elevation drawing of a two-story shophouse at the right. The title reads '迪化街一段198號店屋' (Shophouse at No. 198, Dihua Street Section 1). The text says records date the building to 1917 (Taisho 6), when the address was in Eirakucho. It describes a traditional two-story shophouse with a stone base, red-brick upper walls and tile roof, a skylit courtyard and a covered walkway, built mainly for practical use. It was designated a Taipei City historic building on 17 September 2008.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--street-plaque--02.jpg'. Date shown on the plaque as ROC year 97 (2008)."
   },
   {
     "id": "tw-taipei--taipei--01",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "commemorative tile",
+      "colorized",
+      "square",
+      "taipei logo",
+      "arcade",
+      "public works"
+    ],
+    "short_description": "Orange tile with the Taipei city logo marking an arcade-leveling project.",
+    "description": "A square orange tile set into gray sidewalk pavers. Across the top it reads '台北市騎樓整平工程' (Taipei City Arcade Leveling Project). In the center is the colorful Taipei city logo, made of pink, yellow, dark green and blue brushstroke shapes above the word 'TAIPEI'. The bottom credits '臺北市政府' (Taipei City Government) with a date in ROC year 95 (2006).",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--taipei--01.jpg'. Not a utility cover. The tile marks the city's program to level the covered walkways (qilou) in front of shops so pedestrians no longer had to step up and down between storefronts."
   },
   {
     "id": "tw-taipei--taipei-101--01",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "stormwater",
+      "taipei 101",
+      "cable cars",
+      "fireworks",
+      "clouds",
+      "wave pattern"
+    ],
+    "short_description": "Painted stormwater cover with Taipei 101, cable cars and fireworks.",
+    "description": "A circular cast-iron stormwater cover with a turquoise outer ring and an orange, blue and yellow center. Taipei 101 soars up through the middle, drawn from below so it tapers toward the top. Gondola cable cars hang on lines across an orange sky with a stylized cloud, fireworks bloom at the lower left, and yellow and orange bursts fill the right side. The border alternates circles and small wave symbols, with '北雨水' (Taipei stormwater) at the top and bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--taipei-101--01.jpg'. Possibly one of the 53 painted Taipei 101 covers (themed 「將臺北帶向全世界」, 'Bringing Taipei to the World') that the city installed before the 2020 '臺北蓋水' district series. The cable cars likely represent the Maokong Gondola."
   },
   {
     "id": "tw-taipei--taipei-101--02",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "sewage",
+      "taipei 101",
+      "zodiac",
+      "city gate",
+      "mountains",
+      "river",
+      "2026"
+    ],
+    "short_description": "2026 sewer cover with Taipei 101, a city gate and the twelve zodiac animals.",
+    "description": "A circular cast-iron sewage cover painted bright blue. The central scene shows Taipei 101 rising behind a traditional city gate with a red roof, set on green hills against a sky with clouds, rain, birds and a yellow sun, above blue river waves and a falling water droplet. Silhouettes of the twelve Chinese zodiac animals circle the blue border. Cast markings include '北污水' (Taipei sewage), the sewer emblem, '2026' and a 'D' load rating at the top, and 'TAIPEI' at the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--taipei-101--02.jpg'. A recent design cast in 2026."
   },
   {
     "id": "tw-taipei--trees-and-fish--01",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "sewage",
+      "sampling well",
+      "trees",
+      "fish",
+      "private sewage"
+    ],
+    "short_description": "Sewage sampling-well cover with a row of trees above a school of fish.",
+    "description": "A circular, unpainted cast-iron cover divided into bands. The upper section shows rows of stylized evergreen trees under a raised plate reading '自設污水' (privately installed sewage). A central bar carries a white-painted plate reading '採樣井' (sampling well) between two lifting holes. The lower half is filled with a school of small fish swimming in the same direction, with a few larger fish among them.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--trees-and-fish--01.jpg'. Covers an inspection point where inspectors can sample wastewater from a building's own sewage treatment system; the trees and fish suggest clean water returning to nature."
   },
   {
     "id": "tw-taipei--trees-fish-birds--01",
-    "region": "",
+    "region": "Taipei City",
     "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "tags": [
+      "geometric",
+      "unpainted",
+      "circular",
+      "sewage",
+      "non-slip",
+      "trees",
+      "fish",
+      "birds",
+      "2025"
+    ],
+    "short_description": "2025 non-slip sewer cover with tiny trees, fish and birds.",
+    "description": "A circular, unpainted cast-iron sewage cover whose traction pattern is made of tiny raised motifs arranged in curving bands: small tree shapes across the top, little fish and round studs swimming through the middle, and bird shapes across the bottom. A ring of small round studs runs inside the rim. '北污水2025' (Taipei sewage, 2025) is cast at the top and 'TAIPEI' with a 'D' load rating at the bottom left.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'tw-taipei--trees-fish-birds--01.jpg'. A recent (2025) everyday Taipei sewage cover that hides a land, water and sky motif in its anti-slip pattern."
   }
 ]
