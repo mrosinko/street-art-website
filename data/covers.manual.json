@@ -3128,343 +3128,560 @@
   },
   {
     "id": "us-az-glendale--logo--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Glendale",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "city logo",
+      "letter G",
+      "sewerage"
+    ],
+    "short_description": "Glendale sanitary sewer cover with the city's stylized G logo.",
+    "description": "A circular cast-iron sanitary sewer cover. A large, bold stylized 'G' with a crescent swoosh around it fills the center. The outer ring reads 'GLENDALE · ARIZONA' across the top and 'SANITARY SEWER' around the bottom. Two pick holes sit on either side of the rim.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-glendale--logo--01.jpg'. A small 'NF' mark is cast on the right side of the rim."
   },
   {
     "id": "us-az-peoria--plain-sanitary--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Peoria",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "dotted pattern",
+      "sewerage"
+    ],
+    "short_description": "Plain Peoria sanitary sewer cover with a dotted center.",
+    "description": "A circular cast-iron sanitary sewer cover. The center panel is covered with rings of small raised dots for traction, surrounded by an outer band with 'SANITARY SEWER' cast around the bottom. The surface is weathered, with a pick hole on the right edge.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-peoria--plain-sanitary--01.jpg'. The plain counterpart to Peoria's pictorial saguaro covers."
   },
   {
     "id": "us-az-peoria--plain-storm--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Peoria",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "dotted pattern",
+      "stormwater"
+    ],
+    "short_description": "Plain Peoria storm sewer cover with a dotted center.",
+    "description": "A circular cast-iron storm sewer cover with a rust-brown finish. The center is filled with a grid of small raised dots, and 'STORM SEWER' is cast around the lower part of the outer ring.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-peoria--plain-storm--01.jpg'."
   },
   {
     "id": "us-az-peoria--saguaro--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Peoria",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "city crest",
+      "saguaro",
+      "cactus",
+      "sunrise",
+      "mountains",
+      "sewerage"
+    ],
+    "short_description": "Peoria sanitary sewer cover with a saguaro and desert sunrise.",
+    "description": "A circular cast-iron sanitary sewer cover. The center medallion shows a tall saguaro cactus in front of low desert mountains, with sun rays spreading across the sky from a half sun rising on the right, labeled 'ARIZONA'. Lines in the foreground echo the rays, like rows of farm fields. '1954' is cast at the lower left of the medallion. The outer ring reads 'PEORIA' at the top and 'SANITARY SEWER' around the bottom, with a small star on each side.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-peoria--saguaro--01.jpg'. The design is based on the City of Peoria seal; 1954 is the year the city was incorporated. A small 'DFI' marking is cast on the right edge of the rim."
   },
   {
     "id": "us-az-peoria--saguaro--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Peoria",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "city crest",
+      "saguaro",
+      "cactus",
+      "sunrise",
+      "mountains",
+      "stormwater"
+    ],
+    "short_description": "Storm sewer version of Peoria's saguaro and sunrise cover.",
+    "description": "A circular cast-iron storm sewer cover with the same city-seal design as Peoria's sanitary sewer covers: a saguaro cactus, desert mountains, a rising sun labeled 'ARIZONA' and rays that continue into furrowed fields, with '1954' at lower left. The outer ring reads 'PEORIA' at the top and 'STORM SEWER' around the bottom, with a star on each side.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-peoria--saguaro--02.jpg'. Compare with the sanitary sewer version (saguaro--01)."
   },
   {
     "id": "us-az-peoria--saguaro--03",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
-    "foundry": "",
+    "region": "Arizona",
+    "location": "Peoria",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "city crest",
+      "saguaro",
+      "cactus",
+      "sunrise",
+      "sewerage"
+    ],
+    "short_description": "East Jordan Iron Works version of the Peoria saguaro cover, with bold lettering.",
+    "description": "A circular cast-iron sanitary sewer cover with a smaller version of the Peoria seal in the center: a saguaro, a rising sun labeled 'ARIZONA', rays and fields, and '1954' in a small box. Large, bold, deeply cast letters read 'PEORIA' above and 'SANITARY SEWER' below. 'EAST JORDAN IRON WORKS' runs along the top edge and 'MADE IN USA' along the bottom.",
+    "foundry": "East Jordan Iron Works",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-peoria--saguaro--03.jpg'. A different casting of the Peoria design from saguaro--01 and --02, with a smaller medallion and much heavier lettering."
   },
   {
     "id": "us-az-phoenix--logo--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Phoenix",
+    "tags": [
+      "pictorial",
+      "painted",
+      "circular",
+      "city logo",
+      "phoenix bird",
+      "sewerage"
+    ],
+    "short_description": "Phoenix sanitary sewer cover with the city's phoenix-bird logo.",
+    "description": "A circular cast-iron sanitary sewer cover showing the City of Phoenix logo: a stylized phoenix with swept-back wing and flame shapes, its head turned to the right. A dab of turquoise paint marks the bird's body. The outer ring reads 'PHOENIX' at the top and 'SANITARY SEWER' around the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-phoenix--logo--01.jpg'. A small 'DFI' marking is cast on the right side of the rim; the turquoise paint appears to be a utility mark rather than part of the design."
   },
   {
     "id": "us-az-sedona--plain--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Sedona",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "concentric circles",
+      "sewerage"
+    ],
+    "short_description": "Sedona sanitary sewer cover with concentric rings.",
+    "description": "A circular cast-iron sanitary sewer cover with a grey-green weathered finish. Concentric raised rings surround a small central boss. 'SEDONA' is cast across the top and 'SANITARY SEWER' around the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-sedona--plain--01.jpg'."
   },
   {
     "id": "us-az-sedona--plain--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
-    "foundry": "",
+    "region": "Arizona",
+    "location": "Sedona",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "diamond pattern",
+      "foundry mark"
+    ],
+    "short_description": "Neenah Foundry cover with a diamond-grid pattern.",
+    "description": "A circular cast-iron cover with a diamond (cross-hatched) traction pattern over its whole surface. Two rectangular plates read 'NEENAH FOUNDRY CO' and 'NEENAH WI'. Pick notches are cut into the left and right edges.",
+    "foundry": "Neenah Foundry Co.",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-sedona--plain--02.jpg'. Neenah Foundry is based in Neenah, Wisconsin. The cover doesn't say which utility it belongs to."
   },
   {
     "id": "us-az-sedona--plain--03",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Sedona",
+    "tags": [
+      "geometric",
+      "unpainted",
+      "circular",
+      "concentric circles"
+    ],
+    "short_description": "Unmarked cover with concentric rings.",
+    "description": "A dark, circular cast-iron cover with evenly spaced concentric raised rings around a small center boss. No lettering is visible.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-sedona--plain--03.jpg'."
   },
   {
     "id": "us-az-sedona--plain--04",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Arizona",
+    "location": "Sedona",
+    "tags": [
+      "text-only",
+      "painted",
+      "circular",
+      "concentric circles",
+      "survey marker",
+      "sewerage"
+    ],
+    "short_description": "Sedona sewer cover with a painted survey target in the center.",
+    "description": "A circular cast-iron cover with arcs and concentric rings, reading 'SEDONA' and 'SEWER' around the bottom. A white painted ring circles the center, where a green survey or GPS marker cap is set into the cover.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-az-sedona--plain--04.jpg'. A small 'NF' mark is cast near the bottom of the rim. The white ring and green cap appear to be survey markings added later."
   },
   {
     "id": "us-co-castle-rock--plain--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
-    "foundry": "",
+    "region": "Colorado",
+    "location": "Castle Rock",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "diamond pattern",
+      "water utility"
+    ],
+    "short_description": "D&L Foundry water cover with a diamond-grid pattern.",
+    "description": "A circular cast-iron water cover with a diamond traction pattern. A raised rectangular plate in the center reads 'WATER', a small plate near the bottom reads 'D&L FDRY USA', and a small lifting slot sits near the top.",
+    "foundry": "D&L Foundry",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-castle-rock--plain--01.jpg'."
   },
   {
     "id": "us-co-frisco--sidewalk-art--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Colorado",
+    "location": "Frisco",
+    "tags": [
+      "painted",
+      "sidewalk art",
+      "mural",
+      "steller's jay",
+      "bird",
+      "color graphic"
+    ],
+    "short_description": "Painted sidewalk mural with a blue crested jay.",
+    "description": "A painted mural on a paved path rather than a utility cover. A bright blue crested bird, which looks like a Steller's jay, perches on a coral-colored bar against a background of flowing black contour lines, purple and teal circles, and scattered leaves. A rustic log fence runs behind the path.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-frisco--sidewalk-art--01.jpg'. Included as street art; this is not a manhole or utility cover."
   },
   {
     "id": "us-co-glenwood-springs--fish--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Colorado",
+    "location": "Glenwood Springs",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "fish",
+      "no dumping",
+      "stormwater",
+      "diamond pattern"
+    ],
+    "short_description": "Storm sewer cover with a fish and 'No Dumping, Flows to River'.",
+    "description": "A circular cast-iron storm sewer cover with a diamond traction pattern. 'STORM SEWER' is cast near the top, and an oval panel in the middle shows a fish with 'NO DUMPING' above it and 'FLOWS TO RIVER' below. A small circled mark sits near the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-glenwood-springs--fish--01.jpg'. A small 'INDIA' mark near the top suggests the cover was cast in India. The same design appears in Moab, Utah (us-ut-moab--fish--01)."
   },
   {
     "id": "us-co-glenwood-springs--fish--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Colorado",
+    "location": "Glenwood Springs",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "fish",
+      "bass",
+      "no dumping",
+      "stormwater"
+    ],
+    "short_description": "Storm drain cover with a leaping bass: 'No Dumping, Drains to Stream'.",
+    "description": "A circular cast-iron cover set in brick paving. The center shows a largemouth-style bass leaping among water plants. 'NO DUMPING' arcs across the top and 'DRAINS TO STREAM' across the bottom, with 'USA' and 'DFI' in small ovals on either side.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-glenwood-springs--fish--02.jpg'. A small 'CLASS' marking is cast on the lower-left rim."
   },
   {
     "id": "us-co-glenwood-springs--plain--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
-    "foundry": "",
+    "region": "Colorado",
+    "location": "Glenwood Springs",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "square studs",
+      "sewerage",
+      "foundry mark"
+    ],
+    "short_description": "Colorado Iron Works 'Denver Sewer Manhole' cover.",
+    "description": "A circular cast-iron cover covered in raised square studs, with small vent holes arranged in crosses. Lettering reads 'COLORADO IRON WORKS' around the top, 'DENVER' across the lower middle, and 'SEWER MANHOLE' around the bottom.",
+    "foundry": "Colorado Iron Works",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-glenwood-springs--plain--01.jpg'. 'DENVER' here refers to the foundry's location, not where the cover is installed."
   },
   {
     "id": "us-co-vail--logo--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Colorado",
+    "location": "Vail",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "town logo",
+      "mountains",
+      "utility"
+    ],
+    "short_description": "Town of Vail utilities cover with the Vail logo and elevation.",
+    "description": "A circular cast-iron utilities cover. The center shows the Vail logo: a mountain-peak shape flowing into the script word 'Vail'. 'ELEVATION 8150' arcs across the top, and 'FOUNDED 1962' and 'UTILITIES' appear below the logo.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-vail--logo--01.jpg'."
   },
   {
     "id": "us-co-vail--logo--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Colorado",
+    "location": "Vail",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "town logo",
+      "mountains",
+      "stormwater"
+    ],
+    "short_description": "Town of Vail storm drain cover with the Vail logo.",
+    "description": "A circular cast-iron cover with the same design as Vail's utilities cover: the mountain-peak 'Vail' logo, 'ELEVATION 8150' across the top and 'FOUNDED 1962' below. The bottom line reads 'STORM DRAIN'.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-vail--logo--02.jpg'. Compare with the utilities version (logo--01)."
   },
   {
     "id": "us-co-vail--pinecones--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Colorado",
+    "location": "Vail",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "rectangular",
+      "drainage grate",
+      "pinecones",
+      "stormwater"
+    ],
+    "short_description": "Town of Vail drainage grate with pinecones and radiating slots.",
+    "description": "A long rectangular cast-iron drainage grate. Five textured pinecones are spaced along the grate, each surrounded by bursts of radiating drainage slots. A small plate along the bottom edge reads 'TOWN OF VAIL' followed by more lettering.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-vail--pinecones--01.jpg'."
   },
   {
     "id": "us-co-vail--plain--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Colorado",
+    "location": "Vail",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "grid pattern",
+      "electric utility"
+    ],
+    "short_description": "Holy Cross Electric cover with a square-grid pattern.",
+    "description": "A circular cast-iron cover with a square cross-hatched grid. A raised rectangular plate in the center reads 'HOLY CROSS ELECTRIC', and a lifting bar sits near the bottom. The surface is worn to a bright silver finish.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-co-vail--plain--01.jpg'. Holy Cross is the electric utility serving the Vail Valley."
   },
   {
     "id": "us-nm-gallup--plain--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
-    "foundry": "",
+    "region": "New Mexico",
+    "location": "Gallup",
+    "tags": [
+      "text",
+      "painted",
+      "circular",
+      "concentric circles",
+      "sewerage",
+      "foundry mark"
+    ],
+    "short_description": "Green-painted Deeter Foundry sewer cover.",
+    "description": "A circular cast-iron sewer cover painted bright green, with broken concentric rings around a center boss. 'DEETER FOUNDRY INC' circles the center, 'SEWER' is cast near the bottom, and two rectangular pick holes sit on either side.",
+    "foundry": "Deeter Foundry Inc.",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-gallup--plain--01.jpg'. Green is the standard utility marking color for sewer lines, which may explain the paint."
   },
   {
     "id": "us-nm-gallup--plain--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
-    "foundry": "",
+    "region": "New Mexico",
+    "location": "Gallup",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "concentric circles",
+      "water utility"
+    ],
+    "short_description": "EJ water cover with concentric rings.",
+    "description": "A circular cast-iron water cover with concentric rings and a small center plug. 'WATER' arcs across the top, 'MADE IN USA' appears in the lower ring, and two rectangular pick holes sit on either side.",
+    "foundry": "EJ (East Jordan Iron Works)",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-gallup--plain--02.jpg'. The small globe-and-'ej' logo near the top is EJ's mark."
   },
   {
     "id": "us-nm-santa-fe--plain--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "New Mexico",
+    "location": "Santa Fe",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "concentric circles",
+      "stormwater"
+    ],
+    "short_description": "City of Santa Fe storm sewer cover with concentric rings.",
+    "description": "A circular cast-iron storm sewer cover set in brick paving. Concentric rings fill the center, surrounded by a ring of short raised bars. 'CITY OF SANTA FE' arcs across the top and 'STORM SEWER' across the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-santa-fe--plain--01.jpg'."
   },
   {
     "id": "us-nm-santa-fe--plain--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "New Mexico",
+    "location": "Santa Fe",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "cross pattern",
+      "water utility",
+      "water meter"
+    ],
+    "short_description": "City of Santa Fe water meter cover.",
+    "description": "A circular cast-iron water meter cover with a pattern of small raised crosses. 'WATER METER' runs across the center, 'PROPERTY OF CITY OF SANTA FE' arcs along the left edge and 'DO NOT OPEN' along the right. An oval logo reading 'DFW' sits near the bolt at the top.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-santa-fe--plain--02.jpg'."
   },
   {
     "id": "us-nm-santa-fe--plain--03",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
-    "foundry": "",
+    "region": "New Mexico",
+    "location": "Santa Fe",
+    "tags": [
+      "text",
+      "unpainted",
+      "circular",
+      "concentric circles",
+      "water utility",
+      "water meter",
+      "foundry mark"
+    ],
+    "short_description": "Ford Meter Box Co. water meter cover.",
+    "description": "A circular cast-iron water meter cover with many fine concentric rings. 'FORD METER BOX CO.' arcs across the top and 'WABASH INDIANA' across the bottom, with 'WATER METER' around a central reading lid. Two round bosses with cross-head screws sit on either side.",
+    "foundry": "Ford Meter Box Co.",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-santa-fe--plain--03.jpg'."
   },
   {
     "id": "us-nm-santa-fe--plaza-landmark--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "New Mexico",
+    "location": "Santa Fe Plaza",
+    "tags": [
+      "text plaque",
+      "historical marker",
+      "landmark",
+      "bronze",
+      "rectangular"
+    ],
+    "short_description": "Plaque marking Santa Fe Plaza as a National Historic Landmark.",
+    "description": "A rectangular bronze plaque set into the brick paving. It states that Santa Fe Plaza has been designated a National Historic Landmark, describing the plaza as the heart of the city since its founding by Spanish colonial governor Don Pedro de Peralta in 1609–10, and as the end point of El Camino Real and the Santa Fe Trail. It is dated 1960.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-santa-fe--plaza-landmark--01.jpg'. A commemorative plaque, not a utility cover."
   },
   {
     "id": "us-nm-santa-fe--shield--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "New Mexico",
+    "location": "Santa Fe",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "city crest",
+      "shield",
+      "sewerage"
+    ],
+    "short_description": "Santa Fe sanitary sewer cover with a heraldic shield.",
+    "description": "A circular cast-iron sanitary sewer cover with a heraldic shield in the center. The top of the shield has three panels showing a castle tower, a rampant lion and an eagle; below are a row of stars and vertical stripes. A scalloped border surrounds the shield. 'SANTA FE, N.M.' arcs across the top and 'SANITARY SEWER' across the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-santa-fe--shield--01.jpg'. The castle and lion suggest Spain's Castile and León, and the eagle, stars and stripes suggest Mexico and the United States, matching the governments that have ruled Santa Fe."
   },
   {
     "id": "us-nm-santa-fe--shield--02",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "New Mexico",
+    "location": "Santa Fe",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "city crest",
+      "shield",
+      "stormwater"
+    ],
+    "short_description": "Storm sewer version of Santa Fe's heraldic shield cover.",
+    "description": "A circular cast-iron storm sewer cover with the same heraldic shield as Santa Fe's sanitary covers: a castle tower, a lion and an eagle above a row of stars and vertical stripes, inside a scalloped border. 'SANTA FE, N.M.' arcs across the top and 'STORM SEWER' across the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-santa-fe--shield--02.jpg'. Compare with the sanitary sewer version (shield--01)."
   },
   {
     "id": "us-nm-santa-fe--street-plaque--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "New Mexico",
+    "location": "Santa Fe",
+    "tags": [
+      "text plaque",
+      "historical marker",
+      "bronze",
+      "rectangular",
+      "zia symbol",
+      "artist"
+    ],
+    "short_description": "Bronze sidewalk plaque honoring painter Willard Nash.",
+    "description": "A square bronze plaque with a green patina set into the sidewalk. It honors 'WILLARD NASH, PAINTER' and shows his dates, 1898–1943, along with a cross, a bearded conquistador in a helmet, a Zia sun symbol and a small 'Santa Fe 1610–1985' emblem. The bottom line reads '375TH ANNIVERSARY — LOUIS R. MONTAÑO, MAYOR'.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-nm-santa-fe--street-plaque--01.jpg'. Part of a series of plaques made for Santa Fe's 375th anniversary in 1985. Nash was one of 'Los Cinco Pintores', a group of Santa Fe painters in the 1920s. A commemorative plaque, not a utility cover."
   },
   {
     "id": "us-ut-moab--fish--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Utah",
+    "location": "Moab",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "fish",
+      "no dumping",
+      "stormwater",
+      "diamond pattern"
+    ],
+    "short_description": "Storm sewer cover with a fish and 'No Dumping, Drains to River'.",
+    "description": "A circular cast-iron storm sewer cover with a diamond traction pattern, dusted with red desert sand. A small fish swims beneath 'NO DUMPING' at the top, 'STORM SEWER' sits on a plate in the center, and 'DRAINS TO RIVER' arcs around the bottom.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-ut-moab--fish--01.jpg'. An 'INDIA' mark near the bottom suggests it was cast in India. A similar design appears in Glenwood Springs (us-co-glenwood-springs--fish--01), which reads 'Flows to River' instead."
   },
   {
     "id": "us-ut-moab--smiley--01",
-    "region": "",
-    "location": "",
-    "tags": [],
-    "short_description": "",
-    "description": "",
+    "region": "Utah",
+    "location": "Moab",
+    "tags": [
+      "street art",
+      "smiley face",
+      "tar",
+      "pavement",
+      "whimsical"
+    ],
+    "short_description": "Smiley face drawn on the pavement in crack sealant.",
+    "description": "A big smiley face drawn on a pebbled asphalt surface with black tar crack sealant: two round dots for eyes and a wide curved smile inside a rough circle.",
     "foundry": "",
     "artist": "",
-    "notes": ""
+    "notes": "Referenced in file 'us-ut-moab--smiley--01.jpg'. Apparently left by a road crew sealing cracks. Not a utility cover."
   }
 ]
