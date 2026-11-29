@@ -1980,6 +1980,18 @@
     "thumb": "images/Thumbs/us-az-peoria--saguaro--01.jpg"
   },
   {
+    "id": "us-az-peoria--saguaro--02",
+    "title": "Saguaro",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Peoria",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-peoria--saguaro--02.jpg",
+    "large": "images/Large/us-az-peoria--saguaro--02.jpg",
+    "thumb": "images/Thumbs/us-az-peoria--saguaro--02.jpg"
+  },
+  {
     "id": "us-az-peoria--saguaro--03",
     "title": "Saguaro",
     "country": "United States",
@@ -1990,18 +2002,6 @@
     "filename": "us-az-peoria--saguaro--03.jpg",
     "large": "images/Large/us-az-peoria--saguaro--03.jpg",
     "thumb": "images/Thumbs/us-az-peoria--saguaro--03.jpg"
-  },
-  {
-    "id": "us-az-peoria--saquaro--02",
-    "title": "Saquaro",
-    "country": "United States",
-    "region": "Arizona",
-    "city": "Peoria",
-    "date_photographed": null,
-    "gps": null,
-    "filename": "us-az-peoria--saquaro--02.jpg",
-    "large": "images/Large/us-az-peoria--saquaro--02.jpg",
-    "thumb": "images/Thumbs/us-az-peoria--saquaro--02.jpg"
   },
   {
     "id": "us-az-phoenix--logo--01",
@@ -2220,28 +2220,28 @@
     "thumb": "images/Thumbs/us-nm-santa-fe--plain--02.jpg"
   },
   {
-    "id": "us-nm-santa-fe--plain-01",
-    "title": "Plain 01",
+    "id": "us-nm-santa-fe--plain--03",
+    "title": "Plain",
     "country": "United States",
     "region": "New Mexico",
     "city": "Santa Fe",
     "date_photographed": null,
     "gps": null,
-    "filename": "us-nm-santa-fe--plain-01.jpg",
-    "large": "images/Large/us-nm-santa-fe--plain-01.jpg",
-    "thumb": "images/Thumbs/us-nm-santa-fe--plain-01.jpg"
+    "filename": "us-nm-santa-fe--plain--03.jpg",
+    "large": "images/Large/us-nm-santa-fe--plain--03.jpg",
+    "thumb": "images/Thumbs/us-nm-santa-fe--plain--03.jpg"
   },
   {
-    "id": "us-nm-santa-fe--plaza-landmark-01",
-    "title": "Plaza Landmark 01",
+    "id": "us-nm-santa-fe--plaza-landmark--01",
+    "title": "Plaza Landmark",
     "country": "United States",
     "region": "New Mexico",
     "city": "Santa Fe",
     "date_photographed": null,
     "gps": null,
-    "filename": "us-nm-santa-fe--plaza-landmark-01.jpg",
-    "large": "images/Large/us-nm-santa-fe--plaza-landmark-01.jpg",
-    "thumb": "images/Thumbs/us-nm-santa-fe--plaza-landmark-01.jpg"
+    "filename": "us-nm-santa-fe--plaza-landmark--01.jpg",
+    "large": "images/Large/us-nm-santa-fe--plaza-landmark--01.jpg",
+    "thumb": "images/Thumbs/us-nm-santa-fe--plaza-landmark--01.jpg"
   },
   {
     "id": "us-nm-santa-fe--shield--01",
