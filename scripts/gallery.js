@@ -1,144 +1,164 @@
 fetch("data/covers.json")
     .then(response => response.json())
     .then(covers => {
-        console.log(covers);
-
         renderFeatured(covers);
         renderPopCulture(covers);
         renderBrowseCollection(covers);
     });
 
 
-function renderFeatured(covers) {
+// "Sedona, Arizona, United States" / "Kyoto, Kyoto Prefecture, Japan".
+// The region is skipped when it just repeats the city (Taipei / Taipei City).
+function locationLabel(cover) {
+    const parts = [cover.city];
+    if (cover.region && !regionMatchesCity(cover.region, cover.city)) {
+        parts.push(cover.region);
+    }
+    parts.push(cover.country);
+    return parts.filter(Boolean).join(", ");
+}
 
-    const featuredSection = document.getElementById("featured");
+function regionMatchesCity(region, city) {
+    const base = region.replace(/\s+(City|County|Prefecture)$/i, "");
+    return base.toLowerCase() === (city || "").toLowerCase();
+}
 
-    const featuredCovers = covers.filter(
-        cover => cover.tags.includes("featured")
-    );
+function slugify(text) {
+    return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+}
+
+function createCoverCard(cover) {
+    const card = document.createElement("div");
+
+    card.innerHTML = `
+        <img
+            src="${cover.thumb}"
+            alt="${cover.short_description || cover.title}"
+            class="gallery-thumbnail"
+            loading="lazy"
+        >
+        <h3>${cover.short_description || cover.title}</h3>
+        <p>${locationLabel(cover)}</p>
+    `;
+
+    card.addEventListener("click", () => {
+        openImageModal(cover);
+    });
+
+    return card;
+}
+
+function renderTaggedSection(covers, sectionId, tag) {
+    const section = document.getElementById(sectionId);
 
     const grid = document.createElement("div");
     grid.className = "thumbnail-grid";
 
-    featuredCovers.forEach(cover => {
+    covers
+        .filter(cover => cover.tags.includes(tag))
+        .forEach(cover => grid.appendChild(createCoverCard(cover)));
 
-        const card = document.createElement("div");
+    section.appendChild(grid);
+}
 
-        card.innerHTML = `
-            <img
-                src="${cover.thumb}"
-                alt="${cover.short_description || cover.title}"
-                class="gallery-thumbnail"
-            >
-            <h3>${cover.short_description || cover.title}</h3>
-            <p>${cover.city}, ${cover.country}</p>
-        `;
-
-        card.addEventListener("click", () => {
-            openImageModal(cover);
-        });
-
-        grid.appendChild(card);
-    });
-
-    featuredSection.appendChild(grid);
+function renderFeatured(covers) {
+    renderTaggedSection(covers, "featured", "featured");
 }
 
 function renderPopCulture(covers) {
-
-    const popCultureSection = document.getElementById("pop-culture");
-
-    const popCultureCovers = covers.filter(
-        cover => cover.tags.includes("pop culture")
-    );
-
-    const grid = document.createElement("div");
-    grid.className = "thumbnail-grid";
-
-    popCultureCovers.forEach(cover => {
-
-        const card = document.createElement("div");
-
-        card.innerHTML = `
-            <img
-                src="${cover.thumb}"
-                alt="${cover.short_description || cover.title}"
-                class="gallery-thumbnail"
-            >
-            <h3>${cover.short_description || cover.title}</h3>
-            <p>${cover.city}, ${cover.country}</p>
-        `;
-
-        card.addEventListener("click", () => {
-            openImageModal(cover);
-        });
-
-        grid.appendChild(card);
-    });
-
-    popCultureSection.appendChild(grid);
+    renderTaggedSection(covers, "pop-culture", "pop culture");
 }
 
 function renderBrowseCollection(covers) {
 
     const browseSection = document.getElementById("browse");
 
+    // country -> region -> city -> [covers]
     const grouped = {};
 
     covers.forEach(cover => {
+        const country = cover.country || "Other";
+        const region = cover.region || "Other";
+        const city = cover.city || "Other";
 
-        if (!grouped[cover.country]) {
-            grouped[cover.country] = {};
-        }
-
-        if (!grouped[cover.country][cover.city]) {
-            grouped[cover.country][cover.city] = [];
-        }
-
-        grouped[cover.country][cover.city].push(cover);
+        grouped[country] ??= {};
+        grouped[country][region] ??= {};
+        grouped[country][region][city] ??= [];
+        grouped[country][region][city].push(cover);
     });
 
-    for (const country in grouped) {
+    const countries = Object.keys(grouped).sort();
+    const countByCountry = country =>
+        covers.filter(cover => (cover.country || "Other") === country).length;
 
-        const countryHeading = document.createElement("h3");
-        countryHeading.textContent = country;
-        browseSection.appendChild(countryHeading);
+    // Row of country buttons
+    const buttonRow = document.createElement("nav");
+    buttonRow.className = "country-buttons";
+    buttonRow.setAttribute("aria-label", "Choose a country");
 
-        const cities = grouped[country];
+    const results = document.createElement("div");
+    results.className = "browse-results";
 
-        for (const city in cities) {
+    const buttons = {};
 
-            const cityHeading = document.createElement("h4");
-            cityHeading.textContent = city;
-            browseSection.appendChild(cityHeading);
+    countries.forEach(country => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "country-button";
+        button.innerHTML = `${country} <span class="count">${countByCountry(country)}</span>`;
+        button.addEventListener("click", () => {
+            history.replaceState(null, "", `#${slugify(country)}`);
+            showCountry(country);
+        });
+        buttons[country] = button;
+        buttonRow.appendChild(button);
+    });
 
-            const grid = document.createElement("div");
-            grid.className = "thumbnail-grid";
+    browseSection.appendChild(buttonRow);
+    browseSection.appendChild(results);
 
-            cities[city].forEach(cover => {
+    function showCountry(country) {
+        countries.forEach(c => {
+            const isActive = c === country;
+            buttons[c].classList.toggle("active", isActive);
+            buttons[c].setAttribute("aria-pressed", isActive);
+        });
 
-                const card = document.createElement("div");
+        results.innerHTML = "";
 
-                card.innerHTML = `
-                    <img
-                        src="${cover.thumb}"
-                        alt="${cover.short_description || cover.title}"
-                        class="gallery-thumbnail"
-                    >
-                    <h3>${cover.short_description || cover.title}</h3>
-                    <p>${cover.city}, ${cover.country}</p>
-                `;
+        const regions = grouped[country];
 
-                card.addEventListener("click", () => {
-                    openImageModal(cover);
-                });
+        Object.keys(regions).sort().forEach(region => {
 
-                grid.appendChild(card);
+            const regionHeading = document.createElement("h3");
+            regionHeading.className = "region-heading";
+            regionHeading.textContent = region;
+            results.appendChild(regionHeading);
+
+            const cities = regions[region];
+
+            Object.keys(cities).sort().forEach(city => {
+
+                // Don't repeat the name when region and city are the same place
+                if (!regionMatchesCity(region, city)) {
+                    const cityHeading = document.createElement("h4");
+                    cityHeading.textContent = city;
+                    results.appendChild(cityHeading);
+                }
+
+                const grid = document.createElement("div");
+                grid.className = "thumbnail-grid";
+
+                cities[city].forEach(cover => grid.appendChild(createCoverCard(cover)));
+
+                results.appendChild(grid);
             });
-
-            browseSection.appendChild(grid);
-        }
+        });
     }
+
+    // Open the country named in the URL (e.g. #united-states), else the first one
+    const fromHash = countries.find(c => slugify(c) === location.hash.slice(1));
+    showCountry(fromHash || countries[0]);
 }
 
 function openImageModal(cover) {
@@ -149,10 +169,10 @@ function openImageModal(cover) {
     const modalDescription = document.getElementById("image-modal-description");
 
     modalImg.src = cover.large;
-    modalImg.alt = cover.short_description || cover.title;;
+    modalImg.alt = cover.short_description || cover.title;
 
-    modalTitle.textContent = cover.short_description || cover.title;;
-    modalLocation.textContent = `${cover.city}, ${cover.country}`;
+    modalTitle.textContent = cover.short_description || cover.title;
+    modalLocation.textContent = locationLabel(cover);
     modalDescription.textContent = cover.description || "";
 
     modal.classList.remove("hidden");
