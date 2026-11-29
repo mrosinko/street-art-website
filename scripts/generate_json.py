@@ -16,6 +16,31 @@ COUNTRY_LOOKUP = {
     "tw": "Taiwan"
 }
 
+# Optional region (state/province) codes that may follow the country code
+# in a filename, e.g. "us-az-sedona--kokopelli--01.jpg" -> Arizona.
+# Countries not listed here (Japan, Taiwan) keep the "cc-city--subject" form,
+# and their region is filled in by hand in covers.manual.json.
+REGION_LOOKUP = {
+    "us": {
+        "al": "Alabama", "ak": "Alaska", "az": "Arizona", "ar": "Arkansas",
+        "ca": "California", "co": "Colorado", "ct": "Connecticut",
+        "de": "Delaware", "dc": "District of Columbia", "fl": "Florida",
+        "ga": "Georgia", "hi": "Hawaii", "id": "Idaho", "il": "Illinois",
+        "in": "Indiana", "ia": "Iowa", "ks": "Kansas", "ky": "Kentucky",
+        "la": "Louisiana", "me": "Maine", "md": "Maryland",
+        "ma": "Massachusetts", "mi": "Michigan", "mn": "Minnesota",
+        "ms": "Mississippi", "mo": "Missouri", "mt": "Montana",
+        "ne": "Nebraska", "nv": "Nevada", "nh": "New Hampshire",
+        "nj": "New Jersey", "nm": "New Mexico", "ny": "New York",
+        "nc": "North Carolina", "nd": "North Dakota", "oh": "Ohio",
+        "ok": "Oklahoma", "or": "Oregon", "pa": "Pennsylvania",
+        "ri": "Rhode Island", "sc": "South Carolina", "sd": "South Dakota",
+        "tn": "Tennessee", "tx": "Texas", "ut": "Utah", "vt": "Vermont",
+        "va": "Virginia", "wa": "Washington", "wv": "West Virginia",
+        "wi": "Wisconsin", "wy": "Wyoming",
+    },
+}
+
 
 def display_text(slug):
     return " ".join(word.capitalize() for word in slug.split("-"))
@@ -49,10 +74,20 @@ def build_generated_record(image_path):
 
     country = COUNTRY_LOOKUP.get(country_code, country_code.upper())
 
+    # Pull an optional region code off the front of the city slug,
+    # e.g. "az-sedona" -> region "Arizona", city "sedona".
+    region = ""
+    region_codes = REGION_LOOKUP.get(country_code, {})
+    region_code, _, rest = city_slug.partition("-")
+    if region_code in region_codes and rest:
+        region = region_codes[region_code]
+        city_slug = rest
+
     return {
         "id": stem,
         "title": display_text(subject_slug),
         "country": country,
+        "region": region,
         "city": display_text(city_slug),
         "date_photographed": None,
         "gps": None,
@@ -78,7 +113,14 @@ def blank_manual_record(record_id):
 
 def merge_records(generated_record, manual_record):
     merged = generated_record.copy()
-    merged.update(manual_record)
+
+    # Manual values win, but a blank manual field ("" / None) should not
+    # wipe out a value the filename already provided (e.g. a US state).
+    for key, value in manual_record.items():
+        if value in ("", None) and merged.get(key):
+            continue
+        merged[key] = value
+
     return merged
 
 
