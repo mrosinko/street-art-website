@@ -27,8 +27,11 @@ function slugify(text) {
     return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
 
-function createCoverCard(cover) {
+// showLocation: false in Browse, where the region/city headings already say where it is.
+function createCoverCard(cover, { showLocation = true } = {}) {
     const card = document.createElement("div");
+
+    const location = showLocation ? `<p>${locationLabel(cover)}</p>` : "";
 
     card.innerHTML = `
         <img
@@ -38,7 +41,7 @@ function createCoverCard(cover) {
             loading="lazy"
         >
         <h3>${cover.short_description || cover.title}</h3>
-        <p>${locationLabel(cover)}</p>
+        ${location}
     `;
 
     card.addEventListener("click", () => {
@@ -149,7 +152,9 @@ function renderBrowseCollection(covers) {
                 const grid = document.createElement("div");
                 grid.className = "thumbnail-grid";
 
-                cities[city].forEach(cover => grid.appendChild(createCoverCard(cover)));
+                cities[city].forEach(cover =>
+                    grid.appendChild(createCoverCard(cover, { showLocation: false }))
+                );
 
                 results.appendChild(grid);
             });
