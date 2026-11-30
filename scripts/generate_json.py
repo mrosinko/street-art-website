@@ -111,6 +111,15 @@ def blank_manual_record(record_id):
     }
 
 
+def has_content(manual_record):
+    """True if a manual record has anything filled in besides its id."""
+    return any(
+        value not in ("", None, [], {})
+        for key, value in manual_record.items()
+        if key != "id"
+    )
+
+
 def merge_records(generated_record, manual_record):
     merged = generated_record.copy()
 
@@ -134,6 +143,9 @@ def main():
 
     existing_manual_records = load_json(MANUAL_JSON, [])
 
+    # If an id appears twice, the later record wins. Orphaned records are kept
+    # at the end of the file, so after you fix a renamed record's id, it takes
+    # priority over the blank record created for the new name.
     manual_by_id = {
         record["id"]: record
         for record in existing_manual_records
@@ -149,6 +161,16 @@ def main():
         else:
             updated_manual_records.append(blank_manual_record(record_id))
 
+    # Manual records whose image is gone (usually because the photo was
+    # renamed). Keep the ones with descriptions so nothing hand-written is
+    # lost; they stay at the end of covers.manual.json but don't appear on
+    # the site. Empty ones are dropped.
+    image_ids = {record["id"] for record in generated_records}
+    orphaned_records = [
+        record for record in existing_manual_records
+        if record["id"] not in image_ids and has_content(record)
+    ]
+
     final_records = []
 
     manual_by_id = {
@@ -162,13 +184,22 @@ def main():
         final_records.append(merge_records(generated_record, manual_record))
 
     write_json(GENERATED_JSON, generated_records)
-    write_json(MANUAL_JSON, updated_manual_records)
+    write_json(MANUAL_JSON, updated_manual_records + orphaned_records)
     write_json(FINAL_JSON, final_records)
 
     print(f"Wrote {len(generated_records)} records")
     print(f"Generated: {GENERATED_JSON}")
     print(f"Manual:    {MANUAL_JSON}")
     print(f"Final:     {FINAL_JSON}")
+
+    if orphaned_records:
+        print()
+        print(f"WARNING: {len(orphaned_records)} description(s) in covers.manual.json "
+              "no longer match an image:")
+        for record in orphaned_records:
+            print(f"  {record['id']}")
+        print("They were kept but won't show on the site. If a photo was renamed,")
+        print("change that record's \"id\" to the new name and run this script again.")
 
 
 if __name__ == "__main__":

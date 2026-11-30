@@ -28,8 +28,6 @@ def resize_image(source_path, output_path, max_width, square_crop=False):
             new_height = int(height * max_width / width)
             img = img.resize((max_width, new_height), Image.LANCZOS)
 
-        # Square crop from center
-        # Square crop from center
         # Crop from center, with optional x/y shift and optional w/h expansion
         if square_crop:
             width, height = img.size
@@ -68,15 +66,19 @@ def resize_image(source_path, output_path, max_width, square_crop=False):
 
 def get_crop_settings(filename):
     """
-    Reads optional crop settings from filenames like:
+    Reads optional crop settings from the end of an original's filename:
 
-    jp-kawaguchiko-bridge-01-y-80.jpg
-    jp-tokyo-flower-01-x+50-y-30.jpg
-    jp-uji-drain-01-w+100.jpg
-    jp-uji-drain-01-w+100-y-30.jpg
+    jp-kawaguchiko--bridge--01--y-80.jpg
+    jp-tokyo--flowers--01--x+50--y-30.jpg
+    jp-uji--drain-with-color--01--w+200.jpg
+    jp-uji--drain-with-color--01--w+200--y-30.jpg
 
-    x / y shift the crop center.
+    x / y shift the crop center (pixels in the original photo).
     w / h expand the crop box width or height before resizing.
+
+    The codes only affect cropping. clean_output_name() strips them, so the
+    website files are always named without them (e.g. jp-uji--drain-with-color--01.jpg)
+    and you can adjust a crop without changing the cover's ID or losing its description.
     """
     offset_x = 0
     offset_y = 0
@@ -104,16 +106,48 @@ def get_crop_settings(filename):
 
     return offset_x, offset_y, extra_width, extra_height
 
+# One or more crop codes at the end of a filename, in any order:
+# --x+50, --y-30, --w+200, --h+100 (one or two dashes before each)
+CROP_CODES_AT_END = re.compile(r"(?:-{1,2}[xywh][+-]\d+)+$", re.IGNORECASE)
+
+
 def clean_output_name(source_path):
-    stem = source_path.stem
-
-    # Remove crop/offset modifiers at the end of the filename
-    # Handles: --x+50, --x-50, -x+50, -x-50
-    stem = re.sub(r"(-{1,2}x[+-]\d+)$", "", stem)
-
+    stem = CROP_CODES_AT_END.sub("", source_path.stem)
     return stem + ".jpg"
 
+
 def main():
+    # Check the originals BEFORE touching Large/ and Thumbs/. Those folders
+    # are rebuilt from scratch, so if the originals aren't here (for example
+    # on a fresh clone, since Originals/ isn't in git) stop without deleting.
+    if not ORIGINALS_DIR.is_dir():
+        print(f"Originals folder not found: {ORIGINALS_DIR}")
+        print("Nothing was changed.")
+        return
+
+    image_files = sorted(
+        file for file in ORIGINALS_DIR.iterdir()
+        if file.is_file() and file.suffix.lower() in IMAGE_EXTENSIONS
+    )
+
+    if not image_files:
+        print(f"No images found in {ORIGINALS_DIR}")
+        print("Nothing was changed.")
+        return
+
+    # Two originals that differ only by crop codes would overwrite each other.
+    sources_by_output = {}
+    for source_path in image_files:
+        sources_by_output.setdefault(clean_output_name(source_path), []).append(source_path.name)
+
+    duplicates = {name: sources for name, sources in sources_by_output.items() if len(sources) > 1}
+    if duplicates:
+        print("These originals would produce the same website file:")
+        for output_name, sources in duplicates.items():
+            print(f"  {output_name} <- {', '.join(sources)}")
+        print("Remove or rename the extras. Nothing was changed.")
+        return
+
     LARGE_DIR.mkdir(parents=True, exist_ok=True)
     THUMBS_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -122,15 +156,6 @@ def main():
         for file in folder.iterdir():
             if file.is_file():
                 file.unlink()
-
-    image_files = [
-        file for file in ORIGINALS_DIR.iterdir()
-        if file.suffix.lower() in IMAGE_EXTENSIONS
-    ]
-
-    if not image_files:
-        print(f"No images found in {ORIGINALS_DIR}")
-        return
 
     for source_path in image_files:
         output_name = clean_output_name(source_path)
@@ -142,8 +167,6 @@ def main():
 
         resize_image(source_path, large_path, LARGE_MAX_WIDTH, square_crop=True)
         resize_image(source_path, thumb_path, THUMB_MAX_WIDTH, square_crop=True)
-
-
 
     print(f"Processed {len(image_files)} images.")
     print("Done.")
