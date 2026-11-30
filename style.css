@@ -92,6 +92,7 @@
 }
 
 .image-modal-image-wrap {
+    position: relative;
     display: flex;
     min-height: 0;
     align-items: center;
@@ -110,6 +111,55 @@
     margin: 0;
     object-fit: contain;
     border-radius: 6px;
+}
+
+/* Previous / next arrows over the photo */
+.image-modal-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    padding: 0 0 4px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    font-size: 36px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.image-modal-nav:hover:not(:disabled) {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.image-modal-nav:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
+.image-modal-nav[hidden] {
+    display: none;
+}
+
+.image-modal-prev { left: 26px; }
+.image-modal-next { right: 26px; }
+
+.image-modal-text #image-modal-counter {
+    margin: 0 0 10px;
+    color: #a99b84;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+}
+
+/* Stop the page behind the viewer from scrolling */
+html.modal-open,
+html.modal-open body {
+    overflow: hidden;
 }
 
 .image-modal-text {
@@ -190,20 +240,27 @@
         width: 100%;
         padding: 10px;
         gap: 10px;
-        overflow-x: auto;
-        overflow-y: hidden;
-        scroll-snap-type: x mandatory;
+        overflow: hidden;
         box-sizing: border-box;
+        touch-action: pan-y;   /* sideways swipes go to the viewer, up/down still scrolls */
     }
 
     .image-modal-image-wrap img {
-        flex: 0 0 90%;
-        width: 90%;
+        flex: 0 0 100%;
+        width: 100%;
         height: auto;
         max-height: 58dvh;
         object-fit: contain;
-        scroll-snap-align: center;
     }
+
+    .image-modal-nav {
+        width: 40px;
+        height: 40px;
+        font-size: 30px;
+    }
+
+    .image-modal-prev { left: 16px; }
+    .image-modal-next { right: 16px; }
 
     .image-modal-text {
         flex: 0 0 auto;
