@@ -55,7 +55,7 @@
         &copy; 2026 Sunrise Fairway &bull; Photos may be reused with attribution
     </footer>
 
-<div id="image-modal" class="image-modal hidden">
+<div id="image-modal" class="image-modal hidden" role="dialog" aria-modal="true" aria-labelledby="image-modal-title">
     <div class="image-modal-content">
         <button id="image-modal-close" class="image-modal-close" aria-label="Close image viewer">
             ×
@@ -63,9 +63,12 @@
 
         <div class="image-modal-image-wrap">
             <img id="image-modal-img" src="" alt="">
+            <button id="image-modal-prev" class="image-modal-nav image-modal-prev" aria-label="Previous cover">&#8249;</button>
+            <button id="image-modal-next" class="image-modal-nav image-modal-next" aria-label="Next cover">&#8250;</button>
         </div>
 
         <div class="image-modal-text">
+            <p id="image-modal-counter" aria-live="polite"></p>
             <h2 id="image-modal-title"></h2>
             <p id="image-modal-location"></p>
             <p id="image-modal-description"></p>
