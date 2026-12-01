@@ -2595,6 +2595,88 @@
     "notes": "A pedestrian wayfinding plaque marking the Kaiko Promenade, a scenic historic walking route connecting key Yokohama waterfront landmarks."
   },
   {
+    "id": "tw-tainan--bird--01",
+    "region": "Tainan City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "sewage",
+      "bird",
+      "plum blossoms",
+      "swallowtail roof",
+      "南市污水"
+    ],
+    "short_description": "Tainan sewage cover with a long-tailed bird, a curved roof and plum blossoms.",
+    "description": "A circular cast-iron sewage cover with a rusty brown finish, set in a diamond of pebbled concrete within red interlocking pavers. A long-tailed bird in profile perches at the center beside a sprig of leaves, in front of a building with an upswept, swallowtail-style roof ridge. A ring of ten five-petal plum blossoms runs around the edge, and the characters '南' '市' '污' '水' (Tainan City sewage) sit at the four corners of the design. Two keyhole-shaped lifting slots flank the bird.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-tainan--bird--01.jpg'. '南市污水' is short for 臺南市污水 (Tainan City sewage). The same bird-and-roof motif appears at the center of tainan--bird--02."
+  },
+  {
+    "id": "tw-tainan--bird--02",
+    "region": "Tainan City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "sewage",
+      "bird",
+      "swallowtail roof",
+      "geometric border",
+      "non-slip",
+      "南市污水"
+    ],
+    "short_description": "Grey Tainan sewage cover with a bird-and-roof medallion inside a geometric border.",
+    "description": "A circular cast-iron sewage cover worn to a pale grey, set into pebbled concrete between red brick pavers. A scalloped center medallion shows the same long-tailed bird and upswept roof seen on Tainan's plum-blossom cover. Around it, two rings of raised geometric blocks and window-like squares create a non-slip pattern. '南市污水' (Tainan City sewage) is cast along the bottom, a circled 'D' mark sits at the upper left, and small raised text runs around the rim.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-tainan--bird--02.jpg'. A different cover design from tainan--bird--01 that shares the same central bird-and-roof motif."
+  },
+  {
+    "id": "tw-tainan--drain--01",
+    "region": "Tainan City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "rectangular",
+      "drain grate",
+      "city emblem",
+      "seal script",
+      "waves",
+      "clouds",
+      "南市"
+    ],
+    "short_description": "Rectangular Tainan drain grate with an emblem panel at its center.",
+    "description": "A rectangular cast-iron drainage grate set at the curb, with rows of slotted openings on each side and a solid square panel in the middle. The panel holds a star-shaped, fort-like outline with rounded lobes, framing a square seal-script character, with waves at the lower left and swirling clouds at the upper right. The bottom of the panel reads '98 南市 公物' (Tainan City public property, 98), and the raised surfaces are polished bright by foot traffic.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-tainan--drain--01.jpg'. '98' is likely ROC year 98, i.e. 2009, the year before the old Tainan City merged with Tainan County in 2010. The emblem matches the painted plaque in tainan--street-plaque--01 and is likely the pre-merger Tainan City emblem; this hasn't been confirmed."
+  },
+  {
+    "id": "tw-tainan--street-plaque--01",
+    "region": "Tainan City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "square",
+      "sidewalk plaque",
+      "city emblem",
+      "seal script",
+      "waves",
+      "clouds"
+    ],
+    "short_description": "Painted square sidewalk plaque with Tainan's emblem in purple on salmon pink.",
+    "description": "A square sidewalk plaque set into pebbled concrete and framed by a border of small cream tiles. On a salmon-pink background, a purple star-shaped, fort-like outline with rounded lobes frames a square seal-script character. Lavender waves sweep across the lower left and stylized clouds curl at the upper right. The paint is worn and a crack runs down the lower half.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-tainan--street-plaque--01.jpg'. Same emblem as the drain grate in tainan--drain--01, likely the pre-merger Tainan City emblem (not yet confirmed)."
+  },
+  {
     "id": "tw-taipei--city-view--01",
     "region": "Taipei City",
     "location": "Zhongzheng District",
@@ -2707,6 +2789,27 @@
     "foundry": "",
     "artist": "Wu Chieh-min (Blueprint Design)",
     "notes": "Referenced in file 'tw-taipei--city-view--05.jpg'. Zhongzheng District design titled '自由之風' (Wind of Freedom) from phase one (2020) of the '臺北蓋水' project. The jumping students represent Taipei First Girls' High School (green uniforms) and Jianguo High School (khaki uniforms), alongside Liberty Square as a symbol of democracy."
+  },
+  {
+    "id": "tw-taipei--city-view--06",
+    "region": "Taipei City",
+    "location": "Wanhua District",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "bottom view",
+      "wanhua",
+      "lanterns",
+      "fireworks",
+      "historic architecture",
+      "臺北蓋水"
+    ],
+    "short_description": "Kaleidoscope of Wanhua buildings, lanterns and fireworks in pink, peach and blue.",
+    "description": "A circular cast-iron cover painted in pink, peach, cream, yellow and light blue, set into a pebbled-concrete pad stained with rust from the frame. In the 'bottom view' style of the series, fragments of buildings, roofs, windows and arches are sliced into angled panels that tilt in from every side, as if looking up from the street. Two pink lantern-like circles and yellow starbursts sit at the center, with a wavy blue band running diagonally across the upper right. 'WANHUA' is cast in a plate at the bottom edge and '北污水' (Taipei sewage) at the top.",
+    "foundry": "",
+    "artist": "Chang Han-ning (Juhe Creative)",
+    "notes": "Referenced in file 'tw-taipei--city-view--06.jpg'. Appears to be the Wanhua District design '轉動萬華' (Turning Wanhua) from phase one (2020) of the '臺北蓋水' project, which cuts Longshan Temple, Bopiliao, the Red House and Nishi Honganji into different angles along with temple, firework and lantern motifs. Identification is based on the published design description and should be confirmed."
   },
   {
     "id": "tw-taipei--dadaocheng--01",
@@ -2912,6 +3015,25 @@
     "notes": "Referenced in file 'tw-taipei--industrial--02.jpg'. Shares its wave-and-circle border with the painted Taipei 101 stormwater cover (taipei-101--01)."
   },
   {
+    "id": "tw-taipei--industrial--03",
+    "region": "Taipei City",
+    "location": "",
+    "tags": [
+      "industrial",
+      "unpainted",
+      "circular",
+      "stormwater",
+      "non-slip",
+      "wave pattern",
+      "city emblem"
+    ],
+    "short_description": "Stormwater cover with hexagonal studs and a wave-and-circle border.",
+    "description": "A circular, unpainted cast-iron stormwater cover with a field of raised hexagonal studs for traction. The center medallion shows the Taipei stormwater emblem, with rain falling over a curved line, above '北雨水'. A border of alternating circles and small wave symbols runs around the rim, with large '北雨水' (Taipei stormwater) lettering at the top and bottom. Tree shadows dapple the cover and the surrounding sidewalk.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-taipei--industrial--03.jpg'. Same layout and border as industrial--02, but with hexagonal studs rather than round ones."
+  },
+  {
     "id": "tw-taipei--large-street-plaque--01",
     "region": "Taipei City",
     "location": "Wanhua District (Ximending)",
@@ -3084,6 +3206,48 @@
     "foundry": "",
     "artist": "",
     "notes": "Referenced in file 'tw-taipei--taipei-101--02.jpg'. A recent design cast in 2026."
+  },
+  {
+    "id": "tw-taipei--taipei-101--03",
+    "region": "Taipei City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "sewage",
+      "taipei 101",
+      "city gate",
+      "mountains",
+      "river",
+      "flowers"
+    ],
+    "short_description": "Turquoise sewer cover with Taipei 101, a red-roofed city gate and a flower border.",
+    "description": "A circular cast-iron sewage cover painted in turquoise, olive, green, red and orange. The central scene shows Taipei 101 rising behind a traditional city gate with a red roof, set on green hills under a sky with clouds, rain, birds and an orange sun, above river waves and a falling water droplet. The border ring is decorated with four-petal flowers, raindrops and zigzag triangles. '北污水' (Taipei sewage) and the sewer emblem are cast at the top, with 'TAIPEI' at the bottom.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-taipei--taipei-101--03.jpg'. Same central scene as taipei-101--02, but with a flower-and-raindrop border instead of the zodiac animals."
+  },
+  {
+    "id": "tw-taipei--taipei-101--04",
+    "region": "Taipei City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "sewage",
+      "taipei 101",
+      "city gate",
+      "mountains",
+      "river",
+      "flowers"
+    ],
+    "short_description": "Faded mint-green version of the Taipei 101 and city gate sewer cover.",
+    "description": "A circular cast-iron sewage cover with worn mint-green, tan, red and orange paint, set into a pebbled-concrete pad. It shows the same scene as its turquoise twin: Taipei 101 behind a red-roofed city gate on green hills, with clouds, rain, birds and an orange sun above river waves and a falling water droplet. Four-petal flowers, raindrops and zigzag triangles circle the border. '北污水' (Taipei sewage) and the sewer emblem are cast at the top, with 'TAIPEI' at the bottom.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-taipei--taipei-101--04.jpg'. Same design as taipei-101--03, with more faded paint."
   },
   {
     "id": "tw-taipei--trees-and-fish--01",

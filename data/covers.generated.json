@@ -1620,6 +1620,54 @@
     "thumb": "images/Thumbs/jp-yokohama--street-plaque--01.jpg"
   },
   {
+    "id": "tw-tainan--bird--01",
+    "title": "Bird",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--bird--01.jpg",
+    "large": "images/Large/tw-tainan--bird--01.jpg",
+    "thumb": "images/Thumbs/tw-tainan--bird--01.jpg"
+  },
+  {
+    "id": "tw-tainan--bird--02",
+    "title": "Bird",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--bird--02.jpg",
+    "large": "images/Large/tw-tainan--bird--02.jpg",
+    "thumb": "images/Thumbs/tw-tainan--bird--02.jpg"
+  },
+  {
+    "id": "tw-tainan--drain--01",
+    "title": "Drain",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--drain--01.jpg",
+    "large": "images/Large/tw-tainan--drain--01.jpg",
+    "thumb": "images/Thumbs/tw-tainan--drain--01.jpg"
+  },
+  {
+    "id": "tw-tainan--street-plaque--01",
+    "title": "Street Plaque",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--street-plaque--01.jpg",
+    "large": "images/Large/tw-tainan--street-plaque--01.jpg",
+    "thumb": "images/Thumbs/tw-tainan--street-plaque--01.jpg"
+  },
+  {
     "id": "tw-taipei--city-view--01",
     "title": "City View",
     "country": "Taiwan",
@@ -1678,6 +1726,18 @@
     "filename": "tw-taipei--city-view--05.jpg",
     "large": "images/Large/tw-taipei--city-view--05.jpg",
     "thumb": "images/Thumbs/tw-taipei--city-view--05.jpg"
+  },
+  {
+    "id": "tw-taipei--city-view--06",
+    "title": "City View",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--city-view--06.jpg",
+    "large": "images/Large/tw-taipei--city-view--06.jpg",
+    "thumb": "images/Thumbs/tw-taipei--city-view--06.jpg"
   },
   {
     "id": "tw-taipei--dadaocheng--01",
@@ -1800,6 +1860,18 @@
     "thumb": "images/Thumbs/tw-taipei--industrial--02.jpg"
   },
   {
+    "id": "tw-taipei--industrial--03",
+    "title": "Industrial",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--industrial--03.jpg",
+    "large": "images/Large/tw-taipei--industrial--03.jpg",
+    "thumb": "images/Thumbs/tw-taipei--industrial--03.jpg"
+  },
+  {
     "id": "tw-taipei--large-street-plaque--01",
     "title": "Large Street Plaque",
     "country": "Taiwan",
@@ -1906,6 +1978,30 @@
     "filename": "tw-taipei--taipei-101--02.jpg",
     "large": "images/Large/tw-taipei--taipei-101--02.jpg",
     "thumb": "images/Thumbs/tw-taipei--taipei-101--02.jpg"
+  },
+  {
+    "id": "tw-taipei--taipei-101--03",
+    "title": "Taipei 101",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--taipei-101--03.jpg",
+    "large": "images/Large/tw-taipei--taipei-101--03.jpg",
+    "thumb": "images/Thumbs/tw-taipei--taipei-101--03.jpg"
+  },
+  {
+    "id": "tw-taipei--taipei-101--04",
+    "title": "Taipei 101",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--taipei-101--04.jpg",
+    "large": "images/Large/tw-taipei--taipei-101--04.jpg",
+    "thumb": "images/Thumbs/tw-taipei--taipei-101--04.jpg"
   },
   {
     "id": "tw-taipei--trees-and-fish--01",
