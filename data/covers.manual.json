@@ -3259,6 +3259,23 @@
     "notes": "Referenced in file 'us-az-phoenix--logo--01.jpg'. A small 'DFI' marking is cast on the right side of the rim; the turquoise paint appears to be a utility mark rather than part of the design."
   },
   {
+    "id": "us-az-scottsdale--plain--01",
+    "region": "Arizona",
+    "location": "Scottsdale",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "concentric circles",
+      "sewerage"
+    ],
+    "short_description": "Scottsdale sanitary sewer cover with concentric rings.",
+    "description": "A circular cast-iron sanitary sewer cover with a rusty brown weathered finish, set into a sidewalk where the concrete joints meet. Concentric raised rings surround a small central boss. 'SCOTTSDALE' is cast across the top and 'SANITARY SEWER' around the bottom, with a pick slot on the right edge.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'us-az-scottsdale--plain--01.jpg'. Same concentric-ring layout as the Sedona plain covers."
+  },
+  {
     "id": "us-az-sedona--plain--01",
     "region": "Arizona",
     "location": "Sedona",
