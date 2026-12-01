@@ -2791,6 +2791,27 @@
     "notes": "Referenced in file 'tw-taipei--city-view--05.jpg'. Zhongzheng District design titled '自由之風' (Wind of Freedom) from phase one (2020) of the '臺北蓋水' project. The jumping students represent Taipei First Girls' High School (green uniforms) and Jianguo High School (khaki uniforms), alongside Liberty Square as a symbol of democracy."
   },
   {
+    "id": "tw-taipei--city-view--06",
+    "region": "Taipei City",
+    "location": "Wanhua District",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "bottom view",
+      "wanhua",
+      "lanterns",
+      "fireworks",
+      "historic architecture",
+      "臺北蓋水"
+    ],
+    "short_description": "Kaleidoscope of Wanhua buildings, lanterns and fireworks in pink, peach and blue.",
+    "description": "A circular cast-iron cover painted in pink, peach, cream, yellow and light blue, set into a pebbled-concrete pad stained with rust from the frame. In the 'bottom view' style of the series, fragments of buildings, roofs, windows and arches are sliced into angled panels that tilt in from every side, as if looking up from the street. Two pink lantern-like circles and yellow starbursts sit at the center, with a wavy blue band running diagonally across the upper right. 'WANHUA' is cast in a plate at the bottom edge and '北污水' (Taipei sewage) at the top.",
+    "foundry": "",
+    "artist": "Chang Han-ning (Juhe Creative)",
+    "notes": "Referenced in file 'tw-taipei--city-view--06.jpg'. Appears to be the Wanhua District design '轉動萬華' (Turning Wanhua) from phase one (2020) of the '臺北蓋水' project, which cuts Longshan Temple, Bopiliao, the Red House and Nishi Honganji into different angles along with temple, firework and lantern motifs. Identification is based on the published design description and should be confirmed."
+  },
+  {
     "id": "tw-taipei--dadaocheng--01",
     "region": "Taipei City",
     "location": "Datong District (Dadaocheng)",
@@ -2994,6 +3015,25 @@
     "notes": "Referenced in file 'tw-taipei--industrial--02.jpg'. Shares its wave-and-circle border with the painted Taipei 101 stormwater cover (taipei-101--01)."
   },
   {
+    "id": "tw-taipei--industrial--03",
+    "region": "Taipei City",
+    "location": "",
+    "tags": [
+      "industrial",
+      "unpainted",
+      "circular",
+      "stormwater",
+      "non-slip",
+      "wave pattern",
+      "city emblem"
+    ],
+    "short_description": "Stormwater cover with hexagonal studs and a wave-and-circle border.",
+    "description": "A circular, unpainted cast-iron stormwater cover with a field of raised hexagonal studs for traction. The center medallion shows the Taipei stormwater emblem, with rain falling over a curved line, above '北雨水'. A border of alternating circles and small wave symbols runs around the rim, with large '北雨水' (Taipei stormwater) lettering at the top and bottom. Tree shadows dapple the cover and the surrounding sidewalk.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-taipei--industrial--03.jpg'. Same layout and border as industrial--02, but with hexagonal studs rather than round ones."
+  },
+  {
     "id": "tw-taipei--large-street-plaque--01",
     "region": "Taipei City",
     "location": "Wanhua District (Ximending)",
@@ -3166,6 +3206,48 @@
     "foundry": "",
     "artist": "",
     "notes": "Referenced in file 'tw-taipei--taipei-101--02.jpg'. A recent design cast in 2026."
+  },
+  {
+    "id": "tw-taipei--taipei-101--03",
+    "region": "Taipei City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "sewage",
+      "taipei 101",
+      "city gate",
+      "mountains",
+      "river",
+      "flowers"
+    ],
+    "short_description": "Turquoise sewer cover with Taipei 101, a red-roofed city gate and a flower border.",
+    "description": "A circular cast-iron sewage cover painted in turquoise, olive, green, red and orange. The central scene shows Taipei 101 rising behind a traditional city gate with a red roof, set on green hills under a sky with clouds, rain, birds and an orange sun, above river waves and a falling water droplet. The border ring is decorated with four-petal flowers, raindrops and zigzag triangles. '北污水' (Taipei sewage) and the sewer emblem are cast at the top, with 'TAIPEI' at the bottom.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-taipei--taipei-101--03.jpg'. Same central scene as taipei-101--02, but with a flower-and-raindrop border instead of the zodiac animals."
+  },
+  {
+    "id": "tw-taipei--taipei-101--04",
+    "region": "Taipei City",
+    "location": "",
+    "tags": [
+      "pictorial",
+      "colorized",
+      "circular",
+      "sewage",
+      "taipei 101",
+      "city gate",
+      "mountains",
+      "river",
+      "flowers"
+    ],
+    "short_description": "Faded mint-green version of the Taipei 101 and city gate sewer cover.",
+    "description": "A circular cast-iron sewage cover with worn mint-green, tan, red and orange paint, set into a pebbled-concrete pad. It shows the same scene as its turquoise twin: Taipei 101 behind a red-roofed city gate on green hills, with clouds, rain, birds and an orange sun above river waves and a falling water droplet. Four-petal flowers, raindrops and zigzag triangles circle the border. '北污水' (Taipei sewage) and the sewer emblem are cast at the top, with 'TAIPEI' at the bottom.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'tw-taipei--taipei-101--04.jpg'. Same design as taipei-101--03, with more faded paint."
   },
   {
     "id": "tw-taipei--trees-and-fish--01",

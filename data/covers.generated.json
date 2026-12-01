@@ -1728,6 +1728,18 @@
     "thumb": "images/Thumbs/tw-taipei--city-view--05.jpg"
   },
   {
+    "id": "tw-taipei--city-view--06",
+    "title": "City View",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--city-view--06.jpg",
+    "large": "images/Large/tw-taipei--city-view--06.jpg",
+    "thumb": "images/Thumbs/tw-taipei--city-view--06.jpg"
+  },
+  {
     "id": "tw-taipei--dadaocheng--01",
     "title": "Dadaocheng",
     "country": "Taiwan",
@@ -1848,6 +1860,18 @@
     "thumb": "images/Thumbs/tw-taipei--industrial--02.jpg"
   },
   {
+    "id": "tw-taipei--industrial--03",
+    "title": "Industrial",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--industrial--03.jpg",
+    "large": "images/Large/tw-taipei--industrial--03.jpg",
+    "thumb": "images/Thumbs/tw-taipei--industrial--03.jpg"
+  },
+  {
     "id": "tw-taipei--large-street-plaque--01",
     "title": "Large Street Plaque",
     "country": "Taiwan",
@@ -1954,6 +1978,30 @@
     "filename": "tw-taipei--taipei-101--02.jpg",
     "large": "images/Large/tw-taipei--taipei-101--02.jpg",
     "thumb": "images/Thumbs/tw-taipei--taipei-101--02.jpg"
+  },
+  {
+    "id": "tw-taipei--taipei-101--03",
+    "title": "Taipei 101",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--taipei-101--03.jpg",
+    "large": "images/Large/tw-taipei--taipei-101--03.jpg",
+    "thumb": "images/Thumbs/tw-taipei--taipei-101--03.jpg"
+  },
+  {
+    "id": "tw-taipei--taipei-101--04",
+    "title": "Taipei 101",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Taipei",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-taipei--taipei-101--04.jpg",
+    "large": "images/Large/tw-taipei--taipei-101--04.jpg",
+    "thumb": "images/Thumbs/tw-taipei--taipei-101--04.jpg"
   },
   {
     "id": "tw-taipei--trees-and-fish--01",
