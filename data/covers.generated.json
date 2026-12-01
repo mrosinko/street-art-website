@@ -2016,6 +2016,18 @@
     "thumb": "images/Thumbs/us-az-phoenix--logo--01.jpg"
   },
   {
+    "id": "us-az-scottsdale--plain--01",
+    "title": "Plain",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Scottsdale",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-scottsdale--plain--01.jpg",
+    "large": "images/Large/us-az-scottsdale--plain--01.jpg",
+    "thumb": "images/Thumbs/us-az-scottsdale--plain--01.jpg"
+  },
+  {
     "id": "us-az-sedona--plain--01",
     "title": "Plain",
     "country": "United States",
