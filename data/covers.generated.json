@@ -1620,6 +1620,54 @@
     "thumb": "images/Thumbs/jp-yokohama--street-plaque--01.jpg"
   },
   {
+    "id": "tw-tainan--bird--01",
+    "title": "Bird",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--bird--01.jpg",
+    "large": "images/Large/tw-tainan--bird--01.jpg",
+    "thumb": "images/Thumbs/tw-tainan--bird--01.jpg"
+  },
+  {
+    "id": "tw-tainan--bird--02",
+    "title": "Bird",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--bird--02.jpg",
+    "large": "images/Large/tw-tainan--bird--02.jpg",
+    "thumb": "images/Thumbs/tw-tainan--bird--02.jpg"
+  },
+  {
+    "id": "tw-tainan--drain--01",
+    "title": "Drain",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--drain--01.jpg",
+    "large": "images/Large/tw-tainan--drain--01.jpg",
+    "thumb": "images/Thumbs/tw-tainan--drain--01.jpg"
+  },
+  {
+    "id": "tw-tainan--street-plaque--01",
+    "title": "Street Plaque",
+    "country": "Taiwan",
+    "region": "",
+    "city": "Tainan",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "tw-tainan--street-plaque--01.jpg",
+    "large": "images/Large/tw-tainan--street-plaque--01.jpg",
+    "thumb": "images/Thumbs/tw-tainan--street-plaque--01.jpg"
+  },
+  {
     "id": "tw-taipei--city-view--01",
     "title": "City View",
     "country": "Taiwan",
