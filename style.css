@@ -7,22 +7,117 @@
         color: #2f2a24;
     }
 
+    /* ---------- Header: title, intro and context photos ---------- */
+
     header {
-        text-align: center;
-        padding: 60px 20px 40px;
+        padding: 48px 24px;
         background: #e8e0d2;
     }
 
+    .hero-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 48px;
+        align-items: center;
+    }
+
     h1 {
-        font-size: 52px;
-        margin-bottom: 10px;
+        margin: 0 0 8px;
+        font-size: clamp(2.3rem, 4.6vw, 3.4rem);
+        line-height: 1.08;
+        text-wrap: balance;   /* "The Art Beneath / Our Feet" instead of a lone "Feet" */
     }
 
     .tagline {
-        font-size: 26px;
+        margin: 0 0 22px;
+        font-size: clamp(1.15rem, 2vw, 1.5rem);
         font-style: italic;
         color: #6b6258;
-        margin-top: 0;
+    }
+
+    .intro {
+        max-width: 34em;
+        margin: 0 0 22px;
+        font-size: 1.12rem;
+        line-height: 1.6;
+        color: #3d362f;
+    }
+
+    .hero-link {
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 999px;
+        background: #2f2a24;
+        color: #f6f2ea;
+        font-size: 1rem;
+        text-decoration: none;
+    }
+
+    .hero-link:hover {
+        background: #4a4239;
+    }
+
+    .hero-photos {
+        display: flex;
+        gap: 14px;
+    }
+
+    .hero-photos figure {
+        margin: 0;
+    }
+
+    .hero-photos img {
+        display: block;
+        height: 430px;
+        width: auto;
+        aspect-ratio: 9 / 16;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 6px 18px rgba(47, 42, 36, 0.22);
+    }
+
+    .hero-photos figcaption {
+        margin-top: 8px;
+        font-size: 0.85rem;
+        color: #6b6258;
+        text-align: center;
+    }
+
+    /* Tablets and phones: text first, photos side by side below it */
+    @media (max-width: 800px) {
+        header {
+            padding: 32px 20px 28px;
+        }
+
+        .hero-inner {
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        .intro {
+            font-size: 1.02rem;
+        }
+
+        .hero-photos {
+            gap: 10px;
+        }
+
+        .hero-photos figure {
+            flex: 1 1 0;
+            min-width: 0;
+            max-width: 240px;   /* keeps them from getting too tall on tablets */
+        }
+
+        .hero-photos img {
+            width: 100%;
+            height: auto;
+        }
+
+        .hero-photos figcaption {
+            font-size: 0.78rem;
+        }
     }
 
     main {
