@@ -166,3 +166,45 @@
 #plant-links a {
     color: #d6c39a;
 }
+
+/* ---------- Caption under the photo in the viewer ---------- */
+
+/* The photo keeps its own shape so the caption sits right under it */
+.image-modal-image-wrap {
+    flex-direction: column;
+}
+
+.image-modal-image-wrap img {
+    flex: 0 1 auto;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100% - 44px);
+    min-height: 0;
+}
+
+.plant-photo-caption {
+    flex: 0 0 auto;
+    margin: 12px 0 0;
+    color: #e8dcc4;
+    font-size: 1.05rem;
+    font-style: italic;
+    text-align: center;
+}
+
+.plant-photo-caption:empty {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .image-modal-image-wrap img {
+        flex: 0 0 auto;
+        width: 100%;
+        max-height: 58dvh;
+    }
+
+    .plant-photo-caption {
+        margin-top: 4px;
+        font-size: 0.98rem;
+    }
+}

@@ -304,9 +304,13 @@ function showPhoto(index) {
     prevButton.disabled = index === 0;
     nextButton.disabled = index === photos.length - 1;
 
-    // "Crested · Cave Creek Regional Park · December 10, 2026"
+    // Under the photo: its caption, or the view from the filename ("Crested").
+    // Plain photos show nothing unless they have a caption.
+    document.getElementById("plant-photo-caption").textContent =
+        photo.caption || viewLabel(photo.view);
+
+    // In the text panel: "Cave Creek Regional Park · December 10, 2026"
     const info = [
-        photo.caption || viewLabel(photo.view),
         photo.location,
         formatDate(photo.date_photographed),
     ].filter(Boolean);
