@@ -1,0 +1,472 @@
+[
+  {
+    "id": "chain-fruit-cholla",
+    "common_name": "Chain-fruit Cholla",
+    "other_names": [
+      "Jumping Cholla",
+      "Hanging Chain Cholla"
+    ],
+    "scientific_name": "Cylindropuntia fulgida",
+    "formerly": "Opuntia fulgida",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fruit_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "notes": "The fruits stay on the plant and keep flowering, building hanging chains of fruit that can last for years.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "chain-fruit-cholla--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "desert-mistletoe",
+    "common_name": "Desert Mistletoe",
+    "other_names": [
+      "Mesquite Mistletoe"
+    ],
+    "scientific_name": "Phoradendron californicum",
+    "formerly": "",
+    "family": "Santalaceae",
+    "type": "other",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "fruit_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "notes": "A leafless hemiparasite that grows on legume trees such as mesquite, palo verde and ironwood. Its berries are a main winter food of the Phainopepla.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "desert-mistletoe--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "fishhook-barrel",
+    "common_name": "Fishhook Barrel Cactus",
+    "other_names": [
+      "Arizona Barrel Cactus",
+      "Candy Barrel Cactus",
+      "Compass Barrel Cactus"
+    ],
+    "scientific_name": "Ferocactus wislizeni",
+    "formerly": "",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      7,
+      8,
+      9
+    ],
+    "fruit_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "notes": "Yellow fruit ripens in late fall and winter and can stay on top of the plant for most of a year.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "fishhook-barrel--plain--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "fishhook-barrel--plain--002",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "fishhook-pincushion",
+    "common_name": "Fishhook Pincushion",
+    "other_names": [
+      "Arizona Fishhook Cactus",
+      "Graham's Nipple Cactus"
+    ],
+    "scientific_name": "Cochemiea grahamii",
+    "formerly": "Mammillaria grahamii",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fruit_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "notes": "Blooms a few days after summer monsoon rains, and can bloom again after later rains. Protected under Arizona's native plant law.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "fishhook-pincushion--fruit--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "hedgehog",
+    "common_name": "Engelmann's Hedgehog Cactus",
+    "other_names": [
+      "Strawberry Hedgehog",
+      "Calico Cactus"
+    ],
+    "scientific_name": "Echinocereus engelmannii",
+    "formerly": "",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4
+    ],
+    "fruit_months": [
+      5,
+      6,
+      7
+    ],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "hedgehog--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ],
+    "review_note": "Species assumed: Engelmann's is the most common hedgehog in this area, but confirm the ID (e.g. on iNaturalist)."
+  },
+  {
+    "id": "mexican-gold-poppy",
+    "common_name": "Mexican Gold Poppy",
+    "other_names": [],
+    "scientific_name": "Eschscholzia californica subsp. mexicana",
+    "formerly": "Eschscholzia mexicana",
+    "family": "Papaveraceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "fruit_months": [],
+    "notes": "An annual that carpets desert slopes after a wet winter. Now treated as a desert subspecies of the California poppy.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "mexican-gold-poppy--flower--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "ocotillo",
+    "common_name": "Ocotillo",
+    "other_names": [
+      "Coachwhip",
+      "Candlewood"
+    ],
+    "scientific_name": "Fouquieria splendens",
+    "formerly": "",
+    "family": "Fouquieriaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [],
+    "notes": "Bare most of the year, it grows a new set of leaves within days of a good rain and drops them when the soil dries, sometimes several times a year.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "ocotillo--leaf--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "ocotillo--leaf--002",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "organ-pipe",
+    "common_name": "Organ Pipe Cactus",
+    "other_names": [
+      "Pitaya Dulce"
+    ],
+    "scientific_name": "Stenocereus thurberi",
+    "formerly": "Lemaireocereus thurberi",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "fruit_months": [
+      6,
+      7,
+      8
+    ],
+    "notes": "Frost-sensitive. In the US it grows wild mainly in and around Organ Pipe Cactus National Monument. Flowers open at night and are pollinated by bats.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "organ-pipe--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "prickly-pear",
+    "common_name": "Engelmann's Prickly Pear",
+    "other_names": [
+      "Desert Prickly Pear",
+      "Cactus Apple"
+    ],
+    "scientific_name": "Opuntia engelmannii",
+    "formerly": "",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "prickly-pear--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ],
+    "review_note": "Species assumed: Engelmann's is the most common prickly pear in the Sonoran Desert, but several species and hybrids occur. Confirm the ID."
+  },
+  {
+    "id": "saguaro",
+    "common_name": "Saguaro",
+    "other_names": [],
+    "scientific_name": "Carnegiea gigantea",
+    "formerly": "",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [
+      6,
+      7
+    ],
+    "notes": "Grows only in the Sonoran Desert. Flowers open at night; the red fruit ripens in early summer.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "saguaro--crested--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "saguaro--crested--002",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "saguaro--flower--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "saguaro--nurse-tree--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "saguaro--plain--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "saguaro--plain--002",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "saguaro--skeleton--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "staghorn-cholla",
+    "common_name": "Staghorn Cholla",
+    "other_names": [],
+    "scientific_name": "Cylindropuntia versicolor",
+    "formerly": "Opuntia versicolor",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "staghorn-cholla--flower--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "staghorn-cholla--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ],
+    "review_note": "Check the ID: buckhorn cholla (Cylindropuntia acanthocarpa) looks very similar, often grows alongside it, and is common around Phoenix. The two also hybridize."
+  },
+  {
+    "id": "teddy-bear-cholla",
+    "common_name": "Teddy Bear Cholla",
+    "other_names": [],
+    "scientific_name": "Cylindropuntia bigelovii",
+    "formerly": "Opuntia bigelovii",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5
+    ],
+    "fruit_months": [],
+    "notes": "Looks soft from a distance, but the dense spines cover every stem. Segments break off easily and root where they fall.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "teddy-bear-cholla--plain--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "teddy-bear-cholla--plain--002",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  }
+]

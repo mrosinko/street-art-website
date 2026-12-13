@@ -24,3 +24,20 @@ Plants keep their full photo for the large image (longest side 1600px) and get a
 4:5 portrait thumbnail (400 x 500). Crop codes such as `--y-300` at the end of an
 original's filename move the crop; for plants they only affect the thumbnail.
 Photos are rotated upright automatically, and all EXIF data (including GPS) is removed.
+
+## Plant data
+After processing plant photos, run:
+
+    python scripts/generate_plants_json.py
+
+Photos are grouped into plants by the first part of their filename
+(`saguaro--crested--001.jpg` belongs to `saguaro`). Edit `data/plants.manual.json`
+to fill in names, descriptions, bloom/fruit months (1 = January), and each photo's
+caption and location (park or trail name, never coordinates). New plants and photos
+are added to it automatically, and nothing you write there is deleted.
+`data/plants.json` is what the website reads; don't edit it directly.
+
+A plant's main photo is its `main_photo` if set, otherwise its lowest-numbered
+`plain` photo, otherwise its first photo. The date each photo was taken is read
+from the original, so run the script on the computer that has the originals.
+`review_note` fields are reminders for you and aren't shown on the site.
