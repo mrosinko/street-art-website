@@ -25,6 +25,9 @@ IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
 #   fit    - "width": limit the width only (used for square covers)
 #            "long":  limit the longest side, so portrait and landscape
 #                     photos come out the same overall size
+#            "fill":  crop to the shape at full resolution first, then
+#                     shrink to the width, so every output is the same
+#                     size (e.g. 400x500) whether the photo is tall or wide
 #   crop   - None for no crop, or a width:height shape such as (1, 1) or (4, 5)
 #
 # The covers settings reproduce the original behavior exactly.
@@ -37,7 +40,7 @@ COLLECTIONS = {
     "plants": {
         "folder": IMAGES_DIR / "plants",
         "large": {"size": 1600, "fit": "long", "crop": None},
-        "thumb": {"size": 400, "fit": "width", "crop": (4, 5)},
+        "thumb": {"size": 400, "fit": "fill", "crop": (4, 5)},
     },
 }
 
@@ -50,6 +53,16 @@ def resize_image(source_path, output_path, size, fit="width", crop=None):
         img = img.convert("RGB")
 
         original_width, original_height = img.size
+
+        if fit == "fill":
+            # Crop first, while the photo is full size, then shrink
+            if crop:
+                img = crop_to_shape(img, source_path.name, crop, original_width, original_height)
+            width, height = img.size
+            if width > size:
+                img = img.resize((size, round(height * size / width)), Image.LANCZOS)
+            img.save(output_path, "JPEG", quality=JPEG_QUALITY, optimize=True)
+            return
 
         # Resize proportionally
         if fit == "long" and original_height > original_width:
