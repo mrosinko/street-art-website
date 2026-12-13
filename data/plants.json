@@ -1,5 +1,188 @@
 [
   {
+    "id": "bladder-sage",
+    "common_name": "Bladder Sage",
+    "other_names": [
+      "Paperbag Bush",
+      "Mexican Bladdersage"
+    ],
+    "scientific_name": "Scutellaria mexicana",
+    "formerly": "Salazaria mexicana",
+    "family": "Lamiaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5
+    ],
+    "fruit_months": [],
+    "notes": "A member of the mint family. After flowering, the calyx swells into a papery bag around the seeds, which helps them blow away in the wind.",
+    "inaturalist_url": "",
+    "main_photo": "bladder-sage--in-bloom--001",
+    "photos": [
+      {
+        "id": "bladder-sage--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Bladder sage in bloom",
+        "location": "",
+        "date_photographed": "2026-12-11",
+        "large": "images/plants/Large/bladder-sage--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/bladder-sage--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "blue-flax",
+    "common_name": "Blue Flax",
+    "other_names": [
+      "Lewis Flax",
+      "Prairie Flax"
+    ],
+    "scientific_name": "Linum lewisii",
+    "formerly": "",
+    "family": "Linaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "blue-flax--in-bloom--001",
+    "review_note": "Check the ID: in Arizona, Linum lewisii is mostly found above 3,500 feet, with few records in the low desert. A different flax is possible. Bloom months left blank until confirmed.",
+    "photos": [
+      {
+        "id": "blue-flax--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Blue flax in bloom among the rocks",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/blue-flax--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/blue-flax--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "brittlebush",
+    "common_name": "Brittlebush",
+    "other_names": [
+      "Incienso",
+      "White Brittlebush"
+    ],
+    "scientific_name": "Encelia farinosa",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "fruit_months": [],
+    "notes": "Silvery leaves under bright yellow daisies. After a wet winter it can turn whole hillsides yellow. Stems hold a fragrant resin once burned as incense.",
+    "inaturalist_url": "",
+    "main_photo": "brittlebush--plain--001",
+    "photos": [
+      {
+        "id": "brittlebush--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/brittlebush--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/brittlebush--plain--001.jpg"
+      },
+      {
+        "id": "brittlebush--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Brittlebush in bloom",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/brittlebush--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/brittlebush--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "buckhorn-cholla",
+    "common_name": "Buckhorn Cholla",
+    "other_names": [],
+    "scientific_name": "Cylindropuntia acanthocarpa",
+    "formerly": "Opuntia acanthocarpa",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [],
+    "notes": "Flowers range from yellow through bronze to brick red. Hybridizes with staghorn cholla, which it closely resembles. Salvage restricted under Arizona's native plant law.",
+    "inaturalist_url": "",
+    "main_photo": "buckhorn-cholla--in-bloom--001",
+    "photos": [
+      {
+        "id": "buckhorn-cholla--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Buckhorn cholla with a single orange bloom",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/buckhorn-cholla--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/buckhorn-cholla--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "canyon-ragweed",
+    "common_name": "Canyon Ragweed",
+    "other_names": [
+      "Chicura",
+      "Big Bursage"
+    ],
+    "scientific_name": "Ambrosia ambrosioides",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      2,
+      3,
+      4
+    ],
+    "fruit_months": [],
+    "notes": "Long, toothed, sticky leaves. The small flowers are wind-pollinated, and the pollen is a common hay fever trigger. Seeds form in burs with hooked spines.",
+    "inaturalist_url": "",
+    "main_photo": "canyon-ragweed--plain--001",
+    "photos": [
+      {
+        "id": "canyon-ragweed--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/canyon-ragweed--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/canyon-ragweed--plain--001.jpg"
+      }
+    ]
+  },
+  {
     "id": "chain-fruit-cholla",
     "common_name": "Chain-fruit Cholla",
     "other_names": [
@@ -44,9 +227,114 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/chain-fruit-cholla--plain--001.jpg",
         "thumb": "images/plants/Thumbs/chain-fruit-cholla--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "cheeseweed",
+    "common_name": "Cheeseweed",
+    "other_names": [
+      "Cheeseweed Mallow",
+      "Little Mallow"
+    ],
+    "scientific_name": "Malva parviflora",
+    "formerly": "",
+    "family": "Malvaceae",
+    "type": "wildflower",
+    "native": false,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "A non-native weed of disturbed ground. Named for its flat, round fruit, shaped like a tiny wheel of cheese.",
+    "inaturalist_url": "",
+    "main_photo": "cheeseweed--plain--001",
+    "photos": [
+      {
+        "id": "cheeseweed--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/cheeseweed--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/cheeseweed--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "chinchweed",
+    "common_name": "Chinchweed",
+    "other_names": [
+      "Manybristle Chinchweed",
+      "Limoncillo"
+    ],
+    "scientific_name": "Pectis papposa",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "fruit_months": [],
+    "notes": "A summer annual that sprouts after monsoon rains and can carpet the desert in yellow. Strongly scented when crushed.",
+    "inaturalist_url": "",
+    "main_photo": "chinchweed--in-bloom--001",
+    "review_note": "Confirm the ID: chinchweed mostly blooms July–November after summer rains, so a winter-blooming plant could be something else.",
+    "photos": [
+      {
+        "id": "chinchweed--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Chinchweed in bloom",
+        "location": "",
+        "date_photographed": "2026-12-11",
+        "large": "images/plants/Large/chinchweed--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/chinchweed--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "creosote-bush",
+    "common_name": "Creosote Bush",
+    "other_names": [
+      "Greasewood",
+      "Hediondilla"
+    ],
+    "scientific_name": "Larrea tridentata",
+    "formerly": "",
+    "family": "Zygophyllaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "fruit_months": [],
+    "notes": "One of the most common shrubs in the Sonoran and Mojave Deserts. Its resinous leaves give the desert its smell after rain. Small yellow flowers are followed by fuzzy white seed balls.",
+    "inaturalist_url": "",
+    "main_photo": "creosote-bush--plain--001",
+    "photos": [
+      {
+        "id": "creosote-bush--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/creosote-bush--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/creosote-bush--plain--001.jpg"
       }
     ]
   },
@@ -84,9 +372,48 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/desert-mistletoe--plain--001.jpg",
         "thumb": "images/plants/Thumbs/desert-mistletoe--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "desert-senna",
+    "common_name": "Desert Senna",
+    "other_names": [
+      "Coues' Senna",
+      "Rattlebox"
+    ],
+    "scientific_name": "Senna covesii",
+    "formerly": "Cassia covesii",
+    "family": "Fabaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "A small perennial with bright yellow flowers. Sulphur butterflies lay their eggs on it.",
+    "inaturalist_url": "",
+    "main_photo": "desert-senna--in-fruit--001",
+    "photos": [
+      {
+        "id": "desert-senna--in-fruit--001",
+        "view": "in-fruit",
+        "caption": "Desert senna in fruit",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/desert-senna--in-fruit--001.jpg",
+        "thumb": "images/plants/Thumbs/desert-senna--in-fruit--001.jpg"
       }
     ]
   },
@@ -123,7 +450,7 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/hedgehog--plain--001.jpg",
         "thumb": "images/plants/Thumbs/hedgehog--plain--001.jpg"
       }
@@ -164,9 +491,49 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/prickly-pear--plain--001.jpg",
         "thumb": "images/plants/Thumbs/prickly-pear--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "fairy-duster",
+    "common_name": "Fairy Duster",
+    "other_names": [
+      "Pink Fairy Duster",
+      "False Mesquite"
+    ],
+    "scientific_name": "Calliandra eriophylla",
+    "formerly": "",
+    "family": "Fabaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "fruit_months": [],
+    "notes": "The pink puffs are made of long stamens, not petals. Hummingbirds are its main pollinators.",
+    "inaturalist_url": "",
+    "main_photo": "fairy-duster--in-bloom--001",
+    "photos": [
+      {
+        "id": "fairy-duster--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Fairy duster in bloom",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/fairy-duster--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/fairy-duster--in-bloom--001.jpg"
       }
     ]
   },
@@ -207,7 +574,7 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/fishhook-barrel--plain--001.jpg",
         "thumb": "images/plants/Thumbs/fishhook-barrel--plain--001.jpg"
       },
@@ -216,7 +583,7 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/fishhook-barrel--plain--002.jpg",
         "thumb": "images/plants/Thumbs/fishhook-barrel--plain--002.jpg"
       }
@@ -255,16 +622,93 @@
     ],
     "notes": "Blooms a few days after summer monsoon rains, and can bloom again after later rains. Protected under Arizona's native plant law.",
     "inaturalist_url": "",
-    "main_photo": "fishhook-pincushion--fruit--001",
+    "main_photo": "fishhook-pincushion--in-fruit--001",
     "photos": [
       {
-        "id": "fishhook-pincushion--fruit--001",
-        "view": "fruit",
+        "id": "fishhook-pincushion--in-fruit--001",
+        "view": "in-fruit",
         "caption": "Fishhook pincushion with its bright red fruit",
         "location": "",
-        "date_photographed": null,
-        "large": "images/plants/Large/fishhook-pincushion--fruit--001.jpg",
-        "thumb": "images/plants/Thumbs/fishhook-pincushion--fruit--001.jpg"
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/fishhook-pincushion--in-fruit--001.jpg",
+        "thumb": "images/plants/Thumbs/fishhook-pincushion--in-fruit--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "foothill-palo-verde",
+    "common_name": "Foothill Palo Verde",
+    "other_names": [
+      "Yellow Palo Verde",
+      "Littleleaf Palo Verde"
+    ],
+    "scientific_name": "Parkinsonia microphylla",
+    "formerly": "Cercidium microphyllum",
+    "family": "Fabaceae",
+    "type": "tree",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5
+    ],
+    "fruit_months": [
+      5,
+      6,
+      7
+    ],
+    "notes": "Arizona's state tree, along with the blue palo verde. Its green bark photosynthesizes. Often the nurse tree that shelters young saguaros.",
+    "inaturalist_url": "",
+    "main_photo": "foothill-palo-verde--plain--001",
+    "photos": [
+      {
+        "id": "foothill-palo-verde--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/foothill-palo-verde--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "jojoba",
+    "common_name": "Jojoba",
+    "other_names": [
+      "Goat Nut",
+      "Coffeeberry"
+    ],
+    "scientific_name": "Simmondsia chinensis",
+    "formerly": "",
+    "family": "Simmondsiaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fruit_months": [
+      6,
+      7
+    ],
+    "notes": "Male and female flowers grow on separate plants, so only female plants bear the nut-like seeds. Their oil is really a liquid wax, used in cosmetics. Leaves are held upright to avoid the midday sun.",
+    "inaturalist_url": "",
+    "main_photo": "jojoba--plain--001",
+    "photos": [
+      {
+        "id": "jojoba--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/jojoba--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/jojoba--plain--001.jpg"
       }
     ]
   },
@@ -288,16 +732,25 @@
     "fruit_months": [],
     "notes": "An annual that carpets desert slopes after a wet winter. Now treated as a desert subspecies of the California poppy.",
     "inaturalist_url": "",
-    "main_photo": "mexican-gold-poppy--flower--001",
+    "main_photo": "mexican-gold-poppy--in-bloom--001",
     "photos": [
       {
-        "id": "mexican-gold-poppy--flower--001",
-        "view": "flower",
+        "id": "mexican-gold-poppy--in-bloom--001",
+        "view": "in-bloom",
         "caption": "Mexican gold poppy in bloom",
         "location": "",
-        "date_photographed": null,
-        "large": "images/plants/Large/mexican-gold-poppy--flower--001.jpg",
-        "thumb": "images/plants/Thumbs/mexican-gold-poppy--flower--001.jpg"
+        "date_photographed": "2026-12-11",
+        "large": "images/plants/Large/mexican-gold-poppy--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/mexican-gold-poppy--in-bloom--001.jpg"
+      },
+      {
+        "id": "mexican-gold-poppy--in-bloom--002",
+        "view": "in-bloom",
+        "caption": "Mexican gold poppies opening on a rocky slope",
+        "location": "",
+        "date_photographed": "2026-12-11",
+        "large": "images/plants/Large/mexican-gold-poppy--in-bloom--002.jpg",
+        "thumb": "images/plants/Thumbs/mexican-gold-poppy--in-bloom--002.jpg"
       }
     ]
   },
@@ -331,7 +784,7 @@
         "view": "leaf",
         "caption": "Ocotillo leafed out after rain",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/ocotillo--leaf--001.jpg",
         "thumb": "images/plants/Thumbs/ocotillo--leaf--001.jpg"
       },
@@ -340,7 +793,7 @@
         "view": "leaf",
         "caption": "Leafed-out ocotillo with the mountains beyond",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/ocotillo--leaf--002.jpg",
         "thumb": "images/plants/Thumbs/ocotillo--leaf--002.jpg"
       }
@@ -379,9 +832,47 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2025-02-07",
         "large": "images/plants/Large/organ-pipe--plain--001.jpg",
         "thumb": "images/plants/Thumbs/organ-pipe--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "sacred-datura",
+    "common_name": "Sacred Datura",
+    "other_names": [
+      "Jimson Weed",
+      "Thorn Apple",
+      "Moonflower"
+    ],
+    "scientific_name": "Datura wrightii",
+    "formerly": "",
+    "family": "Solanaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fruit_months": [],
+    "notes": "Large white trumpet flowers open in the evening and are pollinated by hawkmoths. All parts of the plant are poisonous.",
+    "inaturalist_url": "",
+    "main_photo": "sacred-datura--plain--001",
+    "photos": [
+      {
+        "id": "sacred-datura--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/sacred-datura--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/sacred-datura--plain--001.jpg"
       }
     ]
   },
@@ -414,7 +905,7 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/saguaro--plain--001.jpg",
         "thumb": "images/plants/Thumbs/saguaro--plain--001.jpg"
       },
@@ -423,7 +914,7 @@
         "view": "crested",
         "caption": "Rare crested saguaro",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2025-02-08",
         "large": "images/plants/Large/saguaro--crested--001.jpg",
         "thumb": "images/plants/Thumbs/saguaro--crested--001.jpg"
       },
@@ -432,25 +923,25 @@
         "view": "crested",
         "caption": "Crested saguaro and its fan-shaped crown",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2025-02-08",
         "large": "images/plants/Large/saguaro--crested--002.jpg",
         "thumb": "images/plants/Thumbs/saguaro--crested--002.jpg"
       },
       {
-        "id": "saguaro--flower--001",
-        "view": "flower",
+        "id": "saguaro--in-bloom--001",
+        "view": "in-bloom",
         "caption": "Saguaro in bloom",
         "location": "",
-        "date_photographed": null,
-        "large": "images/plants/Large/saguaro--flower--001.jpg",
-        "thumb": "images/plants/Thumbs/saguaro--flower--001.jpg"
+        "date_photographed": "2022-04-28",
+        "large": "images/plants/Large/saguaro--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/saguaro--in-bloom--001.jpg"
       },
       {
         "id": "saguaro--nurse-tree--001",
         "view": "nurse-tree",
         "caption": "Young saguaro sheltering under its nurse tree",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/saguaro--nurse-tree--001.jpg",
         "thumb": "images/plants/Thumbs/saguaro--nurse-tree--001.jpg"
       },
@@ -459,7 +950,7 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/saguaro--plain--002.jpg",
         "thumb": "images/plants/Thumbs/saguaro--plain--002.jpg"
       },
@@ -468,9 +959,79 @@
         "view": "skeleton",
         "caption": "Saguaro skeleton, its woody ribs exposed",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/saguaro--skeleton--001.jpg",
         "thumb": "images/plants/Thumbs/saguaro--skeleton--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "sahara-mustard",
+    "common_name": "Sahara Mustard",
+    "other_names": [
+      "African Mustard",
+      "Wild Turnip"
+    ],
+    "scientific_name": "Brassica tournefortii",
+    "formerly": "",
+    "family": "Brassicaceae",
+    "type": "wildflower",
+    "native": false,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "An invasive winter annual from the Mediterranean region. It starts as a flat rosette of hairy, lobed leaves and can crowd out native wildflowers.",
+    "inaturalist_url": "",
+    "main_photo": "sahara-mustard--plain--001",
+    "photos": [
+      {
+        "id": "sahara-mustard--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-11",
+        "large": "images/plants/Large/sahara-mustard--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/sahara-mustard--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "spiny-goldenweed",
+    "common_name": "Spiny Goldenweed",
+    "other_names": [
+      "Spiny Goldenbush"
+    ],
+    "scientific_name": "Xanthisma spinulosum",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "Yellow daisies over narrow leaves whose lobes end in small bristles.",
+    "inaturalist_url": "",
+    "main_photo": "spiny-goldenweed--in-bloom--001",
+    "photos": [
+      {
+        "id": "spiny-goldenweed--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Spiny goldenweed in bloom",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/spiny-goldenweed--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/spiny-goldenweed--in-bloom--001.jpg"
       }
     ]
   },
@@ -501,18 +1062,48 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/staghorn-cholla--plain--001.jpg",
         "thumb": "images/plants/Thumbs/staghorn-cholla--plain--001.jpg"
       },
       {
-        "id": "staghorn-cholla--flower--001",
-        "view": "flower",
+        "id": "staghorn-cholla--in-bloom--001",
+        "view": "in-bloom",
         "caption": "Staghorn cholla in bloom",
         "location": "",
-        "date_photographed": null,
-        "large": "images/plants/Large/staghorn-cholla--flower--001.jpg",
-        "thumb": "images/plants/Thumbs/staghorn-cholla--flower--001.jpg"
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/staghorn-cholla--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/staghorn-cholla--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "stinknet",
+    "common_name": "Stinknet",
+    "other_names": [
+      "Globe Chamomile"
+    ],
+    "scientific_name": "Oncosiphon pilulifer",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "wildflower",
+    "native": false,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "An invasive annual from South Africa, listed as an Arizona noxious weed in 2020. It forms dense stands that crowd out native wildflowers and become a fire hazard when dry. Crushed leaves smell like turpentine.",
+    "inaturalist_url": "",
+    "main_photo": "stinknet--plain--001",
+    "photos": [
+      {
+        "id": "stinknet--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/stinknet--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/stinknet--plain--001.jpg"
       }
     ]
   },
@@ -542,7 +1133,7 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-10",
         "large": "images/plants/Large/teddy-bear-cholla--plain--001.jpg",
         "thumb": "images/plants/Thumbs/teddy-bear-cholla--plain--001.jpg"
       },
@@ -551,9 +1142,138 @@
         "view": "plain",
         "caption": "",
         "location": "",
-        "date_photographed": null,
+        "date_photographed": "2026-12-11",
         "large": "images/plants/Large/teddy-bear-cholla--plain--002.jpg",
         "thumb": "images/plants/Thumbs/teddy-bear-cholla--plain--002.jpg"
+      },
+      {
+        "id": "teddy-bear-cholla--plain--003",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/teddy-bear-cholla--plain--003.jpg",
+        "thumb": "images/plants/Thumbs/teddy-bear-cholla--plain--003.jpg"
+      }
+    ]
+  },
+  {
+    "id": "velvet-mesquite",
+    "common_name": "Velvet Mesquite",
+    "other_names": [
+      "Mesquite"
+    ],
+    "scientific_name": "Neltuma velutina",
+    "formerly": "Prosopis velutina",
+    "family": "Fabaceae",
+    "type": "tree",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "fruit_months": [
+      5,
+      6,
+      10,
+      11
+    ],
+    "notes": "Named for the fine hairs on its new growth. Its pods were a staple food for desert peoples and are still ground into mesquite flour. A common host for desert mistletoe.",
+    "inaturalist_url": "",
+    "main_photo": "velvet-mesquite--plain--001",
+    "photos": [
+      {
+        "id": "velvet-mesquite--plain--001",
+        "view": "plain",
+        "caption": "",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/velvet-mesquite--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/velvet-mesquite--plain--001.jpg"
+      },
+      {
+        "id": "velvet-mesquite--with-desert-mistletoe--001",
+        "view": "with-desert-mistletoe",
+        "caption": "Velvet mesquite hosting a clump of desert mistletoe",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/velvet-mesquite--with-desert-mistletoe--001.jpg",
+        "thumb": "images/plants/Thumbs/velvet-mesquite--with-desert-mistletoe--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "wishbone-bush",
+    "common_name": "Wishbone Bush",
+    "other_names": [
+      "Desert Four O'clock"
+    ],
+    "scientific_name": "Mirabilis laevis var. villosa",
+    "formerly": "Mirabilis bigelovii",
+    "family": "Nyctaginaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "Named for its stems, which fork again and again like wishbones. A member of the four o'clock family.",
+    "inaturalist_url": "",
+    "main_photo": "wishbone-bush--in-bloom--001",
+    "photos": [
+      {
+        "id": "wishbone-bush--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Wishbone bush in bloom",
+        "location": "",
+        "date_photographed": "2026-12-11",
+        "large": "images/plants/Large/wishbone-bush--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/wishbone-bush--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "wolfberry",
+    "common_name": "Wolfberry",
+    "other_names": [
+      "Desert Thorn"
+    ],
+    "scientific_name": "Lycium sp.",
+    "formerly": "",
+    "family": "Solanaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "Small red berries are eaten by birds and other wildlife, and were gathered as food.",
+    "inaturalist_url": "",
+    "main_photo": "wolfberry--in-fruit--001",
+    "review_note": "Species not set: Fremont's and Anderson's wolfberry both grow here and look alike. Confirm on iNaturalist, then fill in the species and months.",
+    "photos": [
+      {
+        "id": "wolfberry--in-fruit--001",
+        "view": "in-fruit",
+        "caption": "Wolfberry with a ripe red berry",
+        "location": "",
+        "date_photographed": "2026-12-10",
+        "large": "images/plants/Large/wolfberry--in-fruit--001.jpg",
+        "thumb": "images/plants/Thumbs/wolfberry--in-fruit--001.jpg"
       }
     ]
   }
