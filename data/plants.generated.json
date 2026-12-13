@@ -1,30 +1,140 @@
 [
   {
+    "id": "bladder-sage--in-bloom--001",
+    "species": "bladder-sage",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-11",
+    "filename": "bladder-sage--in-bloom--001.jpg",
+    "large": "images/plants/Large/bladder-sage--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/bladder-sage--in-bloom--001.jpg"
+  },
+  {
+    "id": "blue-flax--in-bloom--001",
+    "species": "blue-flax",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "blue-flax--in-bloom--001.jpg",
+    "large": "images/plants/Large/blue-flax--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/blue-flax--in-bloom--001.jpg"
+  },
+  {
+    "id": "brittlebush--in-bloom--001",
+    "species": "brittlebush",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "brittlebush--in-bloom--001.jpg",
+    "large": "images/plants/Large/brittlebush--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/brittlebush--in-bloom--001.jpg"
+  },
+  {
+    "id": "brittlebush--plain--001",
+    "species": "brittlebush",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "brittlebush--plain--001.jpg",
+    "large": "images/plants/Large/brittlebush--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/brittlebush--plain--001.jpg"
+  },
+  {
+    "id": "buckhorn-cholla--in-bloom--001",
+    "species": "buckhorn-cholla",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "buckhorn-cholla--in-bloom--001.jpg",
+    "large": "images/plants/Large/buckhorn-cholla--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/buckhorn-cholla--in-bloom--001.jpg"
+  },
+  {
+    "id": "canyon-ragweed--plain--001",
+    "species": "canyon-ragweed",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "canyon-ragweed--plain--001.jpg",
+    "large": "images/plants/Large/canyon-ragweed--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/canyon-ragweed--plain--001.jpg"
+  },
+  {
     "id": "chain-fruit-cholla--plain--001",
     "species": "chain-fruit-cholla",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "chain-fruit-cholla--plain--001.jpg",
     "large": "images/plants/Large/chain-fruit-cholla--plain--001.jpg",
     "thumb": "images/plants/Thumbs/chain-fruit-cholla--plain--001.jpg"
+  },
+  {
+    "id": "cheeseweed--plain--001",
+    "species": "cheeseweed",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "cheeseweed--plain--001.jpg",
+    "large": "images/plants/Large/cheeseweed--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/cheeseweed--plain--001.jpg"
+  },
+  {
+    "id": "chinchweed--in-bloom--001",
+    "species": "chinchweed",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-11",
+    "filename": "chinchweed--in-bloom--001.jpg",
+    "large": "images/plants/Large/chinchweed--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/chinchweed--in-bloom--001.jpg"
+  },
+  {
+    "id": "creosote-bush--plain--001",
+    "species": "creosote-bush",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "creosote-bush--plain--001.jpg",
+    "large": "images/plants/Large/creosote-bush--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/creosote-bush--plain--001.jpg"
   },
   {
     "id": "desert-mistletoe--plain--001",
     "species": "desert-mistletoe",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "desert-mistletoe--plain--001.jpg",
     "large": "images/plants/Large/desert-mistletoe--plain--001.jpg",
     "thumb": "images/plants/Thumbs/desert-mistletoe--plain--001.jpg"
+  },
+  {
+    "id": "desert-senna--in-fruit--001",
+    "species": "desert-senna",
+    "view": "in-fruit",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "desert-senna--in-fruit--001.jpg",
+    "large": "images/plants/Large/desert-senna--in-fruit--001.jpg",
+    "thumb": "images/plants/Thumbs/desert-senna--in-fruit--001.jpg"
+  },
+  {
+    "id": "fairy-duster--in-bloom--001",
+    "species": "fairy-duster",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "fairy-duster--in-bloom--001.jpg",
+    "large": "images/plants/Large/fairy-duster--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/fairy-duster--in-bloom--001.jpg"
   },
   {
     "id": "fishhook-barrel--plain--001",
     "species": "fishhook-barrel",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "fishhook-barrel--plain--001.jpg",
     "large": "images/plants/Large/fishhook-barrel--plain--001.jpg",
     "thumb": "images/plants/Thumbs/fishhook-barrel--plain--001.jpg"
@@ -34,7 +144,7 @@
     "species": "fishhook-barrel",
     "view": "plain",
     "number": "002",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "fishhook-barrel--plain--002.jpg",
     "large": "images/plants/Large/fishhook-barrel--plain--002.jpg",
     "thumb": "images/plants/Thumbs/fishhook-barrel--plain--002.jpg"
@@ -44,37 +154,67 @@
     "species": "fishhook-pincushion",
     "view": "fruit",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "fishhook-pincushion--fruit--001.jpg",
     "large": "images/plants/Large/fishhook-pincushion--fruit--001.jpg",
     "thumb": "images/plants/Thumbs/fishhook-pincushion--fruit--001.jpg"
+  },
+  {
+    "id": "foothill-palo-verde--plain--001",
+    "species": "foothill-palo-verde",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "foothill-palo-verde--plain--001.jpg",
+    "large": "images/plants/Large/foothill-palo-verde--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--001.jpg"
   },
   {
     "id": "hedgehog--plain--001",
     "species": "hedgehog",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "hedgehog--plain--001.jpg",
     "large": "images/plants/Large/hedgehog--plain--001.jpg",
     "thumb": "images/plants/Thumbs/hedgehog--plain--001.jpg"
+  },
+  {
+    "id": "jojoba--plain--001",
+    "species": "jojoba",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "jojoba--plain--001.jpg",
+    "large": "images/plants/Large/jojoba--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/jojoba--plain--001.jpg"
   },
   {
     "id": "mexican-gold-poppy--flower--001",
     "species": "mexican-gold-poppy",
     "view": "flower",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-11",
     "filename": "mexican-gold-poppy--flower--001.jpg",
     "large": "images/plants/Large/mexican-gold-poppy--flower--001.jpg",
     "thumb": "images/plants/Thumbs/mexican-gold-poppy--flower--001.jpg"
+  },
+  {
+    "id": "mexican-gold-poppy--in-bloom--002",
+    "species": "mexican-gold-poppy",
+    "view": "in-bloom",
+    "number": "002",
+    "date_photographed": "2026-12-11",
+    "filename": "mexican-gold-poppy--in-bloom--002.jpg",
+    "large": "images/plants/Large/mexican-gold-poppy--in-bloom--002.jpg",
+    "thumb": "images/plants/Thumbs/mexican-gold-poppy--in-bloom--002.jpg"
   },
   {
     "id": "ocotillo--leaf--001",
     "species": "ocotillo",
     "view": "leaf",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "ocotillo--leaf--001.jpg",
     "large": "images/plants/Large/ocotillo--leaf--001.jpg",
     "thumb": "images/plants/Thumbs/ocotillo--leaf--001.jpg"
@@ -84,7 +224,7 @@
     "species": "ocotillo",
     "view": "leaf",
     "number": "002",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "ocotillo--leaf--002.jpg",
     "large": "images/plants/Large/ocotillo--leaf--002.jpg",
     "thumb": "images/plants/Thumbs/ocotillo--leaf--002.jpg"
@@ -94,7 +234,7 @@
     "species": "organ-pipe",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2025-02-07",
     "filename": "organ-pipe--plain--001.jpg",
     "large": "images/plants/Large/organ-pipe--plain--001.jpg",
     "thumb": "images/plants/Thumbs/organ-pipe--plain--001.jpg"
@@ -104,17 +244,27 @@
     "species": "prickly-pear",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "prickly-pear--plain--001.jpg",
     "large": "images/plants/Large/prickly-pear--plain--001.jpg",
     "thumb": "images/plants/Thumbs/prickly-pear--plain--001.jpg"
+  },
+  {
+    "id": "sacred-datura--plain--001",
+    "species": "sacred-datura",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "sacred-datura--plain--001.jpg",
+    "large": "images/plants/Large/sacred-datura--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/sacred-datura--plain--001.jpg"
   },
   {
     "id": "saguaro--crested--001",
     "species": "saguaro",
     "view": "crested",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2025-02-08",
     "filename": "saguaro--crested--001.jpg",
     "large": "images/plants/Large/saguaro--crested--001.jpg",
     "thumb": "images/plants/Thumbs/saguaro--crested--001.jpg"
@@ -124,7 +274,7 @@
     "species": "saguaro",
     "view": "crested",
     "number": "002",
-    "date_photographed": null,
+    "date_photographed": "2025-02-08",
     "filename": "saguaro--crested--002.jpg",
     "large": "images/plants/Large/saguaro--crested--002.jpg",
     "thumb": "images/plants/Thumbs/saguaro--crested--002.jpg"
@@ -134,7 +284,7 @@
     "species": "saguaro",
     "view": "flower",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2022-04-28",
     "filename": "saguaro--flower--001.jpg",
     "large": "images/plants/Large/saguaro--flower--001.jpg",
     "thumb": "images/plants/Thumbs/saguaro--flower--001.jpg"
@@ -144,7 +294,7 @@
     "species": "saguaro",
     "view": "nurse-tree",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "saguaro--nurse-tree--001.jpg",
     "large": "images/plants/Large/saguaro--nurse-tree--001.jpg",
     "thumb": "images/plants/Thumbs/saguaro--nurse-tree--001.jpg"
@@ -154,7 +304,7 @@
     "species": "saguaro",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "saguaro--plain--001.jpg",
     "large": "images/plants/Large/saguaro--plain--001.jpg",
     "thumb": "images/plants/Thumbs/saguaro--plain--001.jpg"
@@ -164,7 +314,7 @@
     "species": "saguaro",
     "view": "plain",
     "number": "002",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "saguaro--plain--002.jpg",
     "large": "images/plants/Large/saguaro--plain--002.jpg",
     "thumb": "images/plants/Thumbs/saguaro--plain--002.jpg"
@@ -174,17 +324,37 @@
     "species": "saguaro",
     "view": "skeleton",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "saguaro--skeleton--001.jpg",
     "large": "images/plants/Large/saguaro--skeleton--001.jpg",
     "thumb": "images/plants/Thumbs/saguaro--skeleton--001.jpg"
+  },
+  {
+    "id": "sahara-mustard--plain--001",
+    "species": "sahara-mustard",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-11",
+    "filename": "sahara-mustard--plain--001.jpg",
+    "large": "images/plants/Large/sahara-mustard--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/sahara-mustard--plain--001.jpg"
+  },
+  {
+    "id": "spiny-goldenweed--in-bloom--001",
+    "species": "spiny-goldenweed",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "spiny-goldenweed--in-bloom--001.jpg",
+    "large": "images/plants/Large/spiny-goldenweed--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/spiny-goldenweed--in-bloom--001.jpg"
   },
   {
     "id": "staghorn-cholla--flower--001",
     "species": "staghorn-cholla",
     "view": "flower",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "staghorn-cholla--flower--001.jpg",
     "large": "images/plants/Large/staghorn-cholla--flower--001.jpg",
     "thumb": "images/plants/Thumbs/staghorn-cholla--flower--001.jpg"
@@ -194,17 +364,27 @@
     "species": "staghorn-cholla",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "staghorn-cholla--plain--001.jpg",
     "large": "images/plants/Large/staghorn-cholla--plain--001.jpg",
     "thumb": "images/plants/Thumbs/staghorn-cholla--plain--001.jpg"
+  },
+  {
+    "id": "stinknet--plain--001",
+    "species": "stinknet",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "stinknet--plain--001.jpg",
+    "large": "images/plants/Large/stinknet--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/stinknet--plain--001.jpg"
   },
   {
     "id": "teddy-bear-cholla--plain--001",
     "species": "teddy-bear-cholla",
     "view": "plain",
     "number": "001",
-    "date_photographed": null,
+    "date_photographed": "2026-12-10",
     "filename": "teddy-bear-cholla--plain--001.jpg",
     "large": "images/plants/Large/teddy-bear-cholla--plain--001.jpg",
     "thumb": "images/plants/Thumbs/teddy-bear-cholla--plain--001.jpg"
@@ -214,9 +394,59 @@
     "species": "teddy-bear-cholla",
     "view": "plain",
     "number": "002",
-    "date_photographed": null,
+    "date_photographed": "2026-12-11",
     "filename": "teddy-bear-cholla--plain--002.jpg",
     "large": "images/plants/Large/teddy-bear-cholla--plain--002.jpg",
     "thumb": "images/plants/Thumbs/teddy-bear-cholla--plain--002.jpg"
+  },
+  {
+    "id": "teddy-bear-cholla--plain--003",
+    "species": "teddy-bear-cholla",
+    "view": "plain",
+    "number": "003",
+    "date_photographed": "2026-12-10",
+    "filename": "teddy-bear-cholla--plain--003.jpg",
+    "large": "images/plants/Large/teddy-bear-cholla--plain--003.jpg",
+    "thumb": "images/plants/Thumbs/teddy-bear-cholla--plain--003.jpg"
+  },
+  {
+    "id": "velvet-mesquite--plain--001.",
+    "species": "velvet-mesquite",
+    "view": "plain",
+    "number": "001.",
+    "date_photographed": "2026-12-10",
+    "filename": "velvet-mesquite--plain--001..jpg",
+    "large": "images/plants/Large/velvet-mesquite--plain--001..jpg",
+    "thumb": "images/plants/Thumbs/velvet-mesquite--plain--001..jpg"
+  },
+  {
+    "id": "velvet-mesquite--with-desert-mistletoe--001",
+    "species": "velvet-mesquite",
+    "view": "with-desert-mistletoe",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "velvet-mesquite--with-desert-mistletoe--001.jpg",
+    "large": "images/plants/Large/velvet-mesquite--with-desert-mistletoe--001.jpg",
+    "thumb": "images/plants/Thumbs/velvet-mesquite--with-desert-mistletoe--001.jpg"
+  },
+  {
+    "id": "wishbone-bush--in-bloom--001",
+    "species": "wishbone-bush",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": "2026-12-11",
+    "filename": "wishbone-bush--in-bloom--001.jpg",
+    "large": "images/plants/Large/wishbone-bush--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/wishbone-bush--in-bloom--001.jpg"
+  },
+  {
+    "id": "wolfberry--in-fruit--001",
+    "species": "wolfberry",
+    "view": "in-fruit",
+    "number": "001",
+    "date_photographed": "2026-12-10",
+    "filename": "wolfberry--in-fruit--001.jpg",
+    "large": "images/plants/Large/wolfberry--in-fruit--001.jpg",
+    "thumb": "images/plants/Thumbs/wolfberry--in-fruit--001.jpg"
   }
 ]

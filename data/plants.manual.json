@@ -1,5 +1,130 @@
 [
   {
+    "id": "bladder-sage",
+    "common_name": "Bladder Sage",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "bladder-sage--in-bloom--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "blue-flax",
+    "common_name": "Blue Flax",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "blue-flax--in-bloom--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "brittlebush",
+    "common_name": "Brittlebush",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "brittlebush--in-bloom--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "brittlebush--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "buckhorn-cholla",
+    "common_name": "Buckhorn Cholla",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "buckhorn-cholla--in-bloom--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "canyon-ragweed",
+    "common_name": "Canyon Ragweed",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "canyon-ragweed--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "chain-fruit-cholla",
     "common_name": "Chain-fruit Cholla",
     "other_names": [
@@ -47,6 +172,78 @@
     ]
   },
   {
+    "id": "cheeseweed",
+    "common_name": "Cheeseweed",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "cheeseweed--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "chinchweed",
+    "common_name": "Chinchweed",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "chinchweed--in-bloom--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "creosote-bush",
+    "common_name": "Creosote Bush",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "creosote-bush--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "desert-mistletoe",
     "common_name": "Desert Mistletoe",
     "other_names": [
@@ -77,6 +274,54 @@
     "photos": [
       {
         "id": "desert-mistletoe--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "desert-senna",
+    "common_name": "Desert Senna",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "desert-senna--in-fruit--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "fairy-duster",
+    "common_name": "Fairy Duster",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "fairy-duster--in-bloom--001",
         "caption": "",
         "location": ""
       }
@@ -169,6 +414,30 @@
     ]
   },
   {
+    "id": "foothill-palo-verde",
+    "common_name": "Foothill Palo Verde",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "foothill-palo-verde--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "hedgehog",
     "common_name": "Engelmann's Hedgehog Cactus",
     "other_names": [
@@ -204,6 +473,30 @@
     "review_note": "Species assumed: Engelmann's is the most common hedgehog in this area, but confirm the ID (e.g. on iNaturalist)."
   },
   {
+    "id": "jojoba",
+    "common_name": "Jojoba",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "jojoba--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "mexican-gold-poppy",
     "common_name": "Mexican Gold Poppy",
     "other_names": [],
@@ -227,6 +520,11 @@
     "photos": [
       {
         "id": "mexican-gold-poppy--flower--001",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "mexican-gold-poppy--in-bloom--002",
         "caption": "",
         "location": ""
       }
@@ -342,6 +640,30 @@
     "review_note": "Species assumed: Engelmann's is the most common prickly pear in the Sonoran Desert, but several species and hybrids occur. Confirm the ID."
   },
   {
+    "id": "sacred-datura",
+    "common_name": "Sacred Datura",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "sacred-datura--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "saguaro",
     "common_name": "Saguaro",
     "other_names": [],
@@ -403,6 +725,54 @@
     ]
   },
   {
+    "id": "sahara-mustard",
+    "common_name": "Sahara Mustard",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "sahara-mustard--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "spiny-goldenweed",
+    "common_name": "Spiny Goldenweed",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "spiny-goldenweed--in-bloom--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "staghorn-cholla",
     "common_name": "Staghorn Cholla",
     "other_names": [],
@@ -437,6 +807,30 @@
     "review_note": "Check the ID: buckhorn cholla (Cylindropuntia acanthocarpa) looks very similar, often grows alongside it, and is common around Phoenix. The two also hybridize."
   },
   {
+    "id": "stinknet",
+    "common_name": "Stinknet",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "stinknet--plain--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "teddy-bear-cholla",
     "common_name": "Teddy Bear Cholla",
     "other_names": [],
@@ -464,6 +858,88 @@
       },
       {
         "id": "teddy-bear-cholla--plain--002",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "teddy-bear-cholla--plain--003",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "velvet-mesquite",
+    "common_name": "Velvet Mesquite",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "velvet-mesquite--plain--001.",
+        "caption": "",
+        "location": ""
+      },
+      {
+        "id": "velvet-mesquite--with-desert-mistletoe--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "wishbone-bush",
+    "common_name": "Wishbone Bush",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "wishbone-bush--in-bloom--001",
+        "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "wolfberry",
+    "common_name": "Wolfberry",
+    "other_names": [],
+    "scientific_name": "",
+    "formerly": "",
+    "family": "",
+    "type": "",
+    "native": null,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "wolfberry--in-fruit--001",
         "caption": "",
         "location": ""
       }
