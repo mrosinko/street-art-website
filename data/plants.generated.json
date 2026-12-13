@@ -150,14 +150,14 @@
     "thumb": "images/plants/Thumbs/fishhook-barrel--plain--002.jpg"
   },
   {
-    "id": "fishhook-pincushion--fruit--001",
+    "id": "fishhook-pincushion--in-fruit--001",
     "species": "fishhook-pincushion",
-    "view": "fruit",
+    "view": "in-fruit",
     "number": "001",
     "date_photographed": "2026-12-10",
-    "filename": "fishhook-pincushion--fruit--001.jpg",
-    "large": "images/plants/Large/fishhook-pincushion--fruit--001.jpg",
-    "thumb": "images/plants/Thumbs/fishhook-pincushion--fruit--001.jpg"
+    "filename": "fishhook-pincushion--in-fruit--001.jpg",
+    "large": "images/plants/Large/fishhook-pincushion--in-fruit--001.jpg",
+    "thumb": "images/plants/Thumbs/fishhook-pincushion--in-fruit--001.jpg"
   },
   {
     "id": "foothill-palo-verde--plain--001",
@@ -190,14 +190,14 @@
     "thumb": "images/plants/Thumbs/jojoba--plain--001.jpg"
   },
   {
-    "id": "mexican-gold-poppy--flower--001",
+    "id": "mexican-gold-poppy--in-bloom--001",
     "species": "mexican-gold-poppy",
-    "view": "flower",
+    "view": "in-bloom",
     "number": "001",
     "date_photographed": "2026-12-11",
-    "filename": "mexican-gold-poppy--flower--001.jpg",
-    "large": "images/plants/Large/mexican-gold-poppy--flower--001.jpg",
-    "thumb": "images/plants/Thumbs/mexican-gold-poppy--flower--001.jpg"
+    "filename": "mexican-gold-poppy--in-bloom--001.jpg",
+    "large": "images/plants/Large/mexican-gold-poppy--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/mexican-gold-poppy--in-bloom--001.jpg"
   },
   {
     "id": "mexican-gold-poppy--in-bloom--002",
@@ -280,14 +280,14 @@
     "thumb": "images/plants/Thumbs/saguaro--crested--002.jpg"
   },
   {
-    "id": "saguaro--flower--001",
+    "id": "saguaro--in-bloom--001",
     "species": "saguaro",
-    "view": "flower",
+    "view": "in-bloom",
     "number": "001",
     "date_photographed": "2022-04-28",
-    "filename": "saguaro--flower--001.jpg",
-    "large": "images/plants/Large/saguaro--flower--001.jpg",
-    "thumb": "images/plants/Thumbs/saguaro--flower--001.jpg"
+    "filename": "saguaro--in-bloom--001.jpg",
+    "large": "images/plants/Large/saguaro--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/saguaro--in-bloom--001.jpg"
   },
   {
     "id": "saguaro--nurse-tree--001",
@@ -350,14 +350,14 @@
     "thumb": "images/plants/Thumbs/spiny-goldenweed--in-bloom--001.jpg"
   },
   {
-    "id": "staghorn-cholla--flower--001",
+    "id": "staghorn-cholla--in-bloom--001",
     "species": "staghorn-cholla",
-    "view": "flower",
+    "view": "in-bloom",
     "number": "001",
     "date_photographed": "2026-12-10",
-    "filename": "staghorn-cholla--flower--001.jpg",
-    "large": "images/plants/Large/staghorn-cholla--flower--001.jpg",
-    "thumb": "images/plants/Thumbs/staghorn-cholla--flower--001.jpg"
+    "filename": "staghorn-cholla--in-bloom--001.jpg",
+    "large": "images/plants/Large/staghorn-cholla--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/staghorn-cholla--in-bloom--001.jpg"
   },
   {
     "id": "staghorn-cholla--plain--001",
@@ -410,14 +410,14 @@
     "thumb": "images/plants/Thumbs/teddy-bear-cholla--plain--003.jpg"
   },
   {
-    "id": "velvet-mesquite--plain--001.",
+    "id": "velvet-mesquite--plain--001",
     "species": "velvet-mesquite",
     "view": "plain",
-    "number": "001.",
+    "number": "001",
     "date_photographed": "2026-12-10",
-    "filename": "velvet-mesquite--plain--001..jpg",
-    "large": "images/plants/Large/velvet-mesquite--plain--001..jpg",
-    "thumb": "images/plants/Thumbs/velvet-mesquite--plain--001..jpg"
+    "filename": "velvet-mesquite--plain--001.jpg",
+    "large": "images/plants/Large/velvet-mesquite--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/velvet-mesquite--plain--001.jpg"
   },
   {
     "id": "velvet-mesquite--with-desert-mistletoe--001",
