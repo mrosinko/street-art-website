@@ -1,0 +1,210 @@
+/* The Garden Beside the Trail. Builds on ../style.css (header, grid, viewer, buttons). */
+
+/* ---------- Section intro ---------- */
+
+.section-intro {
+    margin: -4px 0 0;
+    color: #6b6258;
+    font-style: italic;
+}
+
+/* ---------- Plant cards ---------- */
+
+.plant-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.plant-card {
+    display: block;
+    min-width: 0;
+    color: inherit;
+    text-decoration: none;
+}
+
+.plant-card-photo {
+    position: relative;
+}
+
+.plant-card img {
+    border-radius: 6px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.plant-card:hover img,
+.plant-card:focus-visible img {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(47, 42, 36, 0.22);
+}
+
+.plant-card h3 {
+    margin: 10px 0 2px;
+    font-size: 1.1rem;
+    line-height: 1.25;
+}
+
+.plant-card .scientific {
+    margin: 0;
+    font-style: italic;
+    color: #6b6258;
+    font-size: 0.92rem;
+}
+
+.plant-badge {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(47, 42, 36, 0.82);
+    color: #f7f5f0;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+}
+
+/* Phones: two columns, like the covers page */
+@media (max-width: 480px) {
+    .plant-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .plant-card h3 {
+        font-size: 1rem;
+    }
+
+    .plant-card .scientific {
+        font-size: 0.85rem;
+    }
+}
+
+/* ---------- Plant viewer text ---------- */
+
+.image-modal-text #plant-scientific {
+    margin: -4px 0 14px;
+    color: #d6c39a;
+    font-size: 1.05rem;
+}
+
+.image-modal-text .formerly {
+    color: #a99b84;
+    font-size: 0.9rem;
+}
+
+.image-modal-text #plant-photo-info {
+    margin: 0 0 14px;
+    color: #a99b84;
+    font-size: 0.9rem;
+}
+
+.image-modal-text #plant-photo-info:empty {
+    display: none;
+}
+
+.plant-photo-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 20px;
+}
+
+.plant-photo-strip:empty {
+    display: none;
+}
+
+.plant-photo-strip button {
+    width: 52px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    background: none;
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.plant-photo-strip button:hover,
+.plant-photo-strip button.active {
+    opacity: 1;
+}
+
+.plant-photo-strip button.active {
+    border-color: #d6c39a;
+}
+
+.plant-photo-strip img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.image-modal-text #image-modal-description:not(:empty) {
+    margin-bottom: 20px;
+}
+
+.plant-facts {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 16px;
+    margin: 0 0 20px;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.plant-facts dt {
+    color: #a99b84;
+}
+
+.plant-facts dd {
+    margin: 0;
+    color: #dddddd;
+}
+
+#plant-links a {
+    color: #d6c39a;
+}
+
+/* ---------- Caption under the photo in the viewer ---------- */
+
+/* The photo keeps its own shape so the caption sits right under it */
+.image-modal-image-wrap {
+    flex-direction: column;
+}
+
+.image-modal-image-wrap img {
+    flex: 0 1 auto;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100% - 44px);
+    min-height: 0;
+}
+
+.plant-photo-caption {
+    flex: 0 0 auto;
+    margin: 12px 0 0;
+    color: #e8dcc4;
+    font-size: 1.05rem;
+    font-style: italic;
+    text-align: center;
+}
+
+.plant-photo-caption:empty {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .image-modal-image-wrap img {
+        flex: 0 0 auto;
+        width: 100%;
+        max-height: 58dvh;
+    }
+
+    .plant-photo-caption {
+        margin-top: 4px;
+        font-size: 0.98rem;
+    }
+}

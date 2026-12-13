@@ -627,7 +627,7 @@
       {
         "id": "fishhook-pincushion--in-fruit--001",
         "view": "in-fruit",
-        "caption": "",
+        "caption": "Fishhook pincushion with its bright red fruit",
         "location": "",
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/fishhook-pincushion--in-fruit--001.jpg",
@@ -737,7 +737,7 @@
       {
         "id": "mexican-gold-poppy--in-bloom--001",
         "view": "in-bloom",
-        "caption": "",
+        "caption": "Mexican gold poppy in bloom",
         "location": "",
         "date_photographed": "2026-12-11",
         "large": "images/plants/Large/mexican-gold-poppy--in-bloom--001.jpg",
@@ -782,7 +782,7 @@
       {
         "id": "ocotillo--leaf--001",
         "view": "leaf",
-        "caption": "",
+        "caption": "Ocotillo leafed out after rain",
         "location": "",
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/ocotillo--leaf--001.jpg",
@@ -791,7 +791,7 @@
       {
         "id": "ocotillo--leaf--002",
         "view": "leaf",
-        "caption": "",
+        "caption": "Leafed-out ocotillo with the mountains beyond",
         "location": "",
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/ocotillo--leaf--002.jpg",
@@ -912,7 +912,7 @@
       {
         "id": "saguaro--crested--001",
         "view": "crested",
-        "caption": "",
+        "caption": "Rare crested saguaro",
         "location": "",
         "date_photographed": "2025-02-08",
         "large": "images/plants/Large/saguaro--crested--001.jpg",
@@ -921,7 +921,7 @@
       {
         "id": "saguaro--crested--002",
         "view": "crested",
-        "caption": "",
+        "caption": "Crested saguaro and its fan-shaped crown",
         "location": "",
         "date_photographed": "2025-02-08",
         "large": "images/plants/Large/saguaro--crested--002.jpg",
@@ -930,7 +930,7 @@
       {
         "id": "saguaro--in-bloom--001",
         "view": "in-bloom",
-        "caption": "",
+        "caption": "Saguaro in bloom",
         "location": "",
         "date_photographed": "2022-04-28",
         "large": "images/plants/Large/saguaro--in-bloom--001.jpg",
@@ -939,7 +939,7 @@
       {
         "id": "saguaro--nurse-tree--001",
         "view": "nurse-tree",
-        "caption": "",
+        "caption": "Young saguaro sheltering under its nurse tree",
         "location": "",
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/saguaro--nurse-tree--001.jpg",
@@ -957,7 +957,7 @@
       {
         "id": "saguaro--skeleton--001",
         "view": "skeleton",
-        "caption": "",
+        "caption": "Saguaro skeleton, its woody ribs exposed",
         "location": "",
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/saguaro--skeleton--001.jpg",
@@ -1069,7 +1069,7 @@
       {
         "id": "staghorn-cholla--in-bloom--001",
         "view": "in-bloom",
-        "caption": "",
+        "caption": "Staghorn cholla in bloom",
         "location": "",
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/staghorn-cholla--in-bloom--001.jpg",
