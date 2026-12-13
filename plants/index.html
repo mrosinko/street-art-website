@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Garden Beside the Trail</title>
+    <meta name="description" content="A growing photo collection of Sonoran Desert plants: saguaros, chollas, barrel cactus, ocotillo and wildflowers, photographed where they grow.">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- Link previews (iMessage, Facebook, LinkedIn, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sunrise Fairway">
+    <meta property="og:title" content="The Garden Beside the Trail">
+    <meta property="og:description" content="A growing photo collection of Sonoran Desert plants, photographed where they grow.">
+    <meta property="og:url" content="https://sunrisefairway.com/plants/">
+    <meta property="og:image" content="https://sunrisefairway.com/images/plants/Large/saguaro--crested--001.jpg">
+    <meta property="og:image:alt" content="A crested saguaro against a blue sky">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="plants.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="site-nav" aria-label="Sections">
+            <a href="../">The Art Beneath Our Feet</a>
+            <a href="./" aria-current="page">The Garden Beside the Trail</a>
+        </nav>
+
+        <div class="hero-inner">
+            <div class="hero-text">
+                <h1>The Garden Beside the Trail</h1>
+                <p class="tagline">Where thorns and blossoms meet</p>
+                <p class="intro">The Sonoran Desert is greener and more varied than most people expect: saguaros that live for well over a century, chollas that glow in the low winter sun, and wildflowers that carpet the slopes after a wet winter. This is a growing collection of the plants we've met on our hikes, photographed where they grow.</p>
+                <a class="hero-link" href="#browse">Browse the plants &darr;</a>
+            </div>
+
+            <div class="hero-photos">
+                <figure>
+                    <img src="../images/plants/Large/saguaro--flower--001.jpg" width="900" height="1600"
+                         alt="Saguaro with white flowers at the tips of its arms">
+                    <figcaption>Saguaro in bloom</figcaption>
+                </figure>
+                <figure>
+                    <img src="../images/plants/Large/fishhook-pincushion--fruit--001.jpg" width="900" height="1600"
+                         alt="Small white-spined fishhook pincushion cactus with bright red fruit">
+                    <figcaption>Fishhook pincushion in fruit</figcaption>
+                </figure>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+    <section id="this-month" hidden>
+        <h2>This Month in the Desert</h2>
+        <p class="section-intro"></p>
+    </section>
+
+    <section id="browse">
+        <h2>Browse the Plants</h2>
+    </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Sunrise Fairway &bull; Photos may be reused with attribution
+    </footer>
+
+<div id="image-modal" class="image-modal hidden" role="dialog" aria-modal="true" aria-labelledby="image-modal-title">
+    <div class="image-modal-content">
+        <button id="image-modal-close" class="image-modal-close" aria-label="Close plant viewer">
+            ×
+        </button>
+
+        <div class="image-modal-image-wrap">
+            <img id="image-modal-img" src="" alt="">
+            <button id="image-modal-prev" class="image-modal-nav image-modal-prev" aria-label="Previous photo">&#8249;</button>
+            <button id="image-modal-next" class="image-modal-nav image-modal-next" aria-label="Next photo">&#8250;</button>
+        </div>
+
+        <div class="image-modal-text">
+            <p id="image-modal-counter" aria-live="polite"></p>
+            <h2 id="image-modal-title"></h2>
+            <p id="plant-scientific"></p>
+            <p id="plant-photo-info"></p>
+            <div id="plant-photo-strip" class="plant-photo-strip"></div>
+            <p id="image-modal-description"></p>
+            <dl id="plant-facts" class="plant-facts"></dl>
+            <p id="plant-links"></p>
+        </div>
+    </div>
+</div>
+<script src="plants.js"></script>
+
+</body>
+</html>
