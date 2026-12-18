@@ -3309,6 +3309,42 @@
     "notes": "Referenced in file 'us-az-glendale--logo--01.jpg'. A small 'NF' mark is cast on the right side of the rim."
   },
   {
+    "id": "us-az-goodyear--storm--01",
+    "region": "Arizona",
+    "location": "Goodyear",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "dotted pattern",
+      "stormwater"
+    ],
+    "short_description": "Goodyear storm sewer cover with a dotted center.",
+    "description": "A circular cast-iron storm sewer cover with a dark, rust-streaked finish, set into a ring of concrete slabs within the asphalt. The center panel has raised dots for traction arranged in concentric circles. 'GOODYEAR' is cast across the top of the outer band and 'STORM SEWER' around the bottom, with a pick hole on the right edge.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'us-az-goodyear--storm--01.jpg'. A small 'DFI' marking is cast beside the pick hole on the right edge of the rim."
+  },
+  {
+    "id": "us-az-litchfield-park--sewer--01",
+    "region": "Arizona",
+    "location": "Litchfield Park",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "dotted pattern",
+      "sewerage",
+      "private utility",
+      "lpsco"
+    ],
+    "short_description": "LPSCO sanitary sewer cover from the Litchfield Park Service Company.",
+    "description": "A circular cast-iron sanitary sewer cover with a smooth brown finish, set into a round concrete collar within the asphalt. The center panel has raised dots for traction arranged in concentric circles. 'LPSCO' is cast across the top of the outer band and 'SANITARY SEWER' around the bottom, with a pick hole on the right edge.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'us-az-litchfield-park--sewer--01.jpg'. LPSCO is the Litchfield Park Service Company, a private water and wastewater utility now operating as Liberty Utilities (Litchfield Park Water & Sewer), so the cover names the utility rather than a city. A small 'DFI' marking is cast beside the pick hole on the right edge of the rim."
+  },
+  {
     "id": "us-az-peoria--plain-sanitary--01",
     "region": "Arizona",
     "location": "Peoria",
@@ -3506,6 +3542,40 @@
     "foundry": "",
     "artist": "",
     "notes": "Referenced in file 'us-az-sedona--plain--04.jpg'. A small 'NF' mark is cast near the bottom of the rim. The white ring and green cap appear to be survey markings added later."
+  },
+  {
+    "id": "us-az-surprise--sewer--01",
+    "region": "Arizona",
+    "location": "Surprise",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "concentric circles",
+      "sewerage"
+    ],
+    "short_description": "Surprise sanitary sewer cover with concentric rings.",
+    "description": "A circular cast-iron sanitary sewer cover with a sun-bleached, rusty finish, set flush into asphalt and partly dusted with grit. Concentric raised rings surround a small central boss. 'SURPRISE' is cast across the top and 'SANITARY SEWER' around the bottom, with a pick hole on the right edge. Low sun casts a shadow across the left side of the photo.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'us-az-surprise--sewer--01.jpg'. Same concentric-ring layout as the Scottsdale and Sedona plain sanitary covers."
+  },
+  {
+    "id": "us-az-surprise--storm--01",
+    "region": "Arizona",
+    "location": "Surprise",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "dotted pattern",
+      "stormwater"
+    ],
+    "short_description": "Surprise storm sewer cover with a dotted center.",
+    "description": "A circular cast-iron storm sewer cover with a rusty brown finish, set into a sidewalk where four concrete slabs meet. The center panel is covered with rows of small raised dots for traction. A wide outer band carries 'SURPRISE' across the top and 'STORM SEWER' around the bottom in bold raised letters, with a pick hole on the right edge.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'us-az-surprise--storm--01.jpg'. The storm counterpart to the Surprise sanitary sewer cover (surprise--sewer--01), which uses a concentric-ring design instead."
   },
   {
     "id": "us-co-castle-rock--plain--01",
