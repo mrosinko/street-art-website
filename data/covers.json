@@ -4883,6 +4883,34 @@
     "notes": "Referenced in file 'us-az-phoenix--logo--01.jpg'. A small 'DFI' marking is cast on the right side of the rim; the turquoise paint appears to be a utility mark rather than part of the design."
   },
   {
+    "id": "us-az-scottsdale--cowboy--01",
+    "title": "Cowboy",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Scottsdale",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-scottsdale--cowboy--01.jpg",
+    "large": "images/Large/us-az-scottsdale--cowboy--01.jpg",
+    "thumb": "images/Thumbs/us-az-scottsdale--cowboy--01.jpg",
+    "location": "Scottsdale",
+    "tags": [
+      "pictorial",
+      "unpainted",
+      "circular",
+      "sewerage",
+      "city logo",
+      "cowboy",
+      "bucking horse",
+      "rodeo"
+    ],
+    "short_description": "Scottsdale sanitary sewer cover with the city's bronc-rider logo.",
+    "description": "A circular cast-iron sanitary sewer cover with a bronze-brown finish, set into pebbled concrete. The center panel carries the City of Scottsdale logo: a cowboy waving his hat while riding a bucking horse, beside bold stacked letters reading 'CITY OF SCOTTSDALE' with 'ARIZONA' beneath. The outer band reads 'SCOTTSDALE' across the top and 'SANITARY SEWER' around the bottom, with a pick hole on the right edge and a small 'USA' mark on the bottom of the rim.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'us-az-scottsdale--cowboy--01.jpg'. The horse and rider has been Scottsdale's symbol since 1951, when it appeared on the city seal with the official nickname 'The West's Most Western Town'. The city logo is a simpler, modernized version of the seal's horse and rider."
+  },
+  {
     "id": "us-az-scottsdale--plain--01",
     "title": "Plain",
     "country": "United States",
@@ -4906,6 +4934,32 @@
     "foundry": "",
     "artist": "",
     "notes": "Referenced in file 'us-az-scottsdale--plain--01.jpg'. Same concentric-ring layout as the Sedona plain covers."
+  },
+  {
+    "id": "us-az-scottsdale--plain--02",
+    "title": "Plain",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Scottsdale",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-scottsdale--plain--02.jpg",
+    "large": "images/Large/us-az-scottsdale--plain--02.jpg",
+    "thumb": "images/Thumbs/us-az-scottsdale--plain--02.jpg",
+    "location": "Scottsdale",
+    "tags": [
+      "text-only",
+      "unpainted",
+      "circular",
+      "dotted pattern",
+      "sewerage",
+      "made in mexico"
+    ],
+    "short_description": "Scottsdale sanitary sewer cover with a dotted center and 'VV' mark.",
+    "description": "A circular cast-iron sanitary sewer cover with a worn brown finish, set into a ring of concrete slabs within the asphalt. The center panel has raised dots for traction arranged in concentric circles around a 'VV' mark, with 'MADE IN MEXICO' arched across the top of the panel. The outer band reads 'SCOTTSDALE' across the top and 'SANITARY' and 'SEWER' down either side, separated by raised dashes. A round pick hole sits near the bottom, with a notch in the rim below it.",
+    "foundry": "",
+    "artist": "",
+    "notes": "Referenced in file 'us-az-scottsdale--plain--02.jpg'. A different design from the concentric-ring Scottsdale cover (plain--01). The 'VV' is probably the foundry's mark, but its maker hasn't been identified."
   },
   {
     "id": "us-az-sedona--plain--01",
