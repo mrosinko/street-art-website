@@ -2040,6 +2040,30 @@
     "thumb": "images/Thumbs/us-az-glendale--logo--01.jpg"
   },
   {
+    "id": "us-az-goodyear--storm--01",
+    "title": "Storm",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Goodyear",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-goodyear--storm--01.jpg",
+    "large": "images/Large/us-az-goodyear--storm--01.jpg",
+    "thumb": "images/Thumbs/us-az-goodyear--storm--01.jpg"
+  },
+  {
+    "id": "us-az-litchfield-park--sewer--01",
+    "title": "Sewer",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Litchfield Park",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-litchfield-park--sewer--01.jpg",
+    "large": "images/Large/us-az-litchfield-park--sewer--01.jpg",
+    "thumb": "images/Thumbs/us-az-litchfield-park--sewer--01.jpg"
+  },
+  {
     "id": "us-az-peoria--plain-sanitary--01",
     "title": "Plain Sanitary",
     "country": "United States",
@@ -2170,6 +2194,30 @@
     "filename": "us-az-sedona--plain--04.jpg",
     "large": "images/Large/us-az-sedona--plain--04.jpg",
     "thumb": "images/Thumbs/us-az-sedona--plain--04.jpg"
+  },
+  {
+    "id": "us-az-surprise--sewer--01",
+    "title": "Sewer",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Surprise",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-surprise--sewer--01.jpg",
+    "large": "images/Large/us-az-surprise--sewer--01.jpg",
+    "thumb": "images/Thumbs/us-az-surprise--sewer--01.jpg"
+  },
+  {
+    "id": "us-az-surprise--storm--01",
+    "title": "Storm",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Surprise",
+    "date_photographed": null,
+    "gps": null,
+    "filename": "us-az-surprise--storm--01.jpg",
+    "large": "images/Large/us-az-surprise--storm--01.jpg",
+    "thumb": "images/Thumbs/us-az-surprise--storm--01.jpg"
   },
   {
     "id": "us-co-castle-rock--plain--01",
