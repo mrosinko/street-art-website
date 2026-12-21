@@ -748,6 +748,43 @@
     "review_note": "Species from the filename; Parry's agave grows in similar country. A flower stalk, or the leaf shape up close, would confirm it."
   },
   {
+    "id": "goodding-verbena",
+    "common_name": "Goodding's Verbena",
+    "other_names": [
+      "Southwestern Mock Vervain",
+      "Desert Verbena"
+    ],
+    "scientific_name": "Glandularia gooddingii",
+    "formerly": "Verbena gooddingii",
+    "family": "Verbenaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "A low, hairy perennial with deeply lobed leaves and rounded clusters of small lavender-pink flowers. Blooms mainly in spring, and again after summer and fall rains. A favorite nectar plant for butterflies and moths.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "goodding-verbena--in-bloom--001",
+        "caption": "Lavender flower clusters beside a banana yucca",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "hedgehog",
     "common_name": "Engelmann's Hedgehog Cactus",
     "other_names": [
@@ -816,6 +853,41 @@
         "location": ""
       }
     ]
+  },
+  {
+    "id": "juniper",
+    "common_name": "Juniper",
+    "other_names": [],
+    "scientific_name": "Juniperus sp.",
+    "formerly": "",
+    "family": "Cupressaceae",
+    "type": "tree",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "Shaggy-barked evergreen trees with scale-like leaves and berry-like blue cones that feed birds through the winter. Junipers mark the upper edge of the Sonoran Desert, where it blends into chaparral and pinyon-juniper woodland.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "juniper--plain--001",
+        "caption": "A tall juniper above a cholla and prickly pear",
+        "location": ""
+      },
+      {
+        "id": "juniper--plain--002",
+        "caption": "A young juniper among leafless shrubs on a wash bank",
+        "location": ""
+      },
+      {
+        "id": "juniper--plain--003",
+        "caption": "A broad, shaggy juniper in dry grassland",
+        "location": ""
+      }
+    ],
+    "review_note": "Species not set. Utah juniper and one-seed juniper are the most likely here; close-ups of the cones and leaf edges would tell them apart."
   },
   {
     "id": "mexican-gold-poppy",

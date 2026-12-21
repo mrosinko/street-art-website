@@ -941,6 +941,47 @@
     ]
   },
   {
+    "id": "goodding-verbena",
+    "common_name": "Goodding's Verbena",
+    "other_names": [
+      "Southwestern Mock Vervain",
+      "Desert Verbena"
+    ],
+    "scientific_name": "Glandularia gooddingii",
+    "formerly": "Verbena gooddingii",
+    "family": "Verbenaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "A low, hairy perennial with deeply lobed leaves and rounded clusters of small lavender-pink flowers. Blooms mainly in spring, and again after summer and fall rains. A favorite nectar plant for butterflies and moths.",
+    "inaturalist_url": "",
+    "main_photo": "goodding-verbena--in-bloom--001",
+    "photos": [
+      {
+        "id": "goodding-verbena--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Lavender flower clusters beside a banana yucca",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/goodding-verbena--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/goodding-verbena--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
     "id": "jojoba",
     "common_name": "Jojoba",
     "other_names": [
@@ -976,6 +1017,53 @@
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/jojoba--plain--001.jpg",
         "thumb": "images/plants/Thumbs/jojoba--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "juniper",
+    "common_name": "Juniper",
+    "other_names": [],
+    "scientific_name": "Juniperus sp.",
+    "formerly": "",
+    "family": "Cupressaceae",
+    "type": "tree",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "Shaggy-barked evergreen trees with scale-like leaves and berry-like blue cones that feed birds through the winter. Junipers mark the upper edge of the Sonoran Desert, where it blends into chaparral and pinyon-juniper woodland.",
+    "inaturalist_url": "",
+    "main_photo": "juniper--plain--001",
+    "review_note": "Species not set. Utah juniper and one-seed juniper are the most likely here; close-ups of the cones and leaf edges would tell them apart.",
+    "photos": [
+      {
+        "id": "juniper--plain--001",
+        "view": "plain",
+        "caption": "A tall juniper above a cholla and prickly pear",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/juniper--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/juniper--plain--001.jpg"
+      },
+      {
+        "id": "juniper--plain--002",
+        "view": "plain",
+        "caption": "A young juniper among leafless shrubs on a wash bank",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/juniper--plain--002.jpg",
+        "thumb": "images/plants/Thumbs/juniper--plain--002.jpg"
+      },
+      {
+        "id": "juniper--plain--003",
+        "view": "plain",
+        "caption": "A broad, shaggy juniper in dry grassland",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/juniper--plain--003.jpg",
+        "thumb": "images/plants/Thumbs/juniper--plain--003.jpg"
       }
     ]
   },

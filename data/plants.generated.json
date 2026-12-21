@@ -260,6 +260,16 @@
     "thumb": "images/plants/Thumbs/golden-flowered-agave--plain--001.jpg"
   },
   {
+    "id": "goodding-verbena--in-bloom--001",
+    "species": "goodding-verbena",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "goodding-verbena--in-bloom--001.jpg",
+    "large": "images/plants/Large/goodding-verbena--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/goodding-verbena--in-bloom--001.jpg"
+  },
+  {
     "id": "hedgehog--plain--001",
     "species": "hedgehog",
     "view": "plain",
@@ -278,6 +288,36 @@
     "filename": "jojoba--plain--001.jpg",
     "large": "images/plants/Large/jojoba--plain--001.jpg",
     "thumb": "images/plants/Thumbs/jojoba--plain--001.jpg"
+  },
+  {
+    "id": "juniper--plain--001",
+    "species": "juniper",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "juniper--plain--001.jpg",
+    "large": "images/plants/Large/juniper--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/juniper--plain--001.jpg"
+  },
+  {
+    "id": "juniper--plain--002",
+    "species": "juniper",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "juniper--plain--002.jpg",
+    "large": "images/plants/Large/juniper--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/juniper--plain--002.jpg"
+  },
+  {
+    "id": "juniper--plain--003",
+    "species": "juniper",
+    "view": "plain",
+    "number": "003",
+    "date_photographed": null,
+    "filename": "juniper--plain--003.jpg",
+    "large": "images/plants/Large/juniper--plain--003.jpg",
+    "thumb": "images/plants/Thumbs/juniper--plain--003.jpg"
   },
   {
     "id": "mexican-gold-poppy--in-bloom--001",
