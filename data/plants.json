@@ -1,5 +1,44 @@
 [
   {
+    "id": "banana-yucca",
+    "common_name": "Banana Yucca",
+    "other_names": [
+      "Datil Yucca",
+      "Spanish Bayonet"
+    ],
+    "scientific_name": "Yucca baccata",
+    "formerly": "",
+    "family": "Asparagaceae",
+    "type": "succulent",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [
+      7,
+      8,
+      9
+    ],
+    "notes": "Stiff, blue-green, dagger-like leaves with curly white fibers peeling from their edges. The fleshy, banana-shaped fruits were roasted and eaten by Indigenous peoples, and the leaf fibers were used for cordage, baskets and sandals.",
+    "inaturalist_url": "",
+    "main_photo": "banana-yucca--plain--001",
+    "photos": [
+      {
+        "id": "banana-yucca--plain--001",
+        "view": "plain",
+        "caption": "Two banana yuccas with skirts of dead leaves",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/banana-yucca--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/banana-yucca--plain--001.jpg"
+      }
+    ]
+  },
+  {
     "id": "bladder-sage",
     "common_name": "Bladder Sage",
     "other_names": [
@@ -116,6 +155,92 @@
     ]
   },
   {
+    "id": "broom-snakeweed",
+    "common_name": "Broom Snakeweed",
+    "other_names": [
+      "Broomweed",
+      "Matchweed",
+      "Turpentine Weed"
+    ],
+    "scientific_name": "Gutierrezia sarothrae",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "A low, rounded subshrub of thread-like green stems and narrow leaves. In late summer and fall it is covered in tiny yellow flower heads. Often a sign of overgrazed or disturbed ground, and toxic to livestock.",
+    "inaturalist_url": "",
+    "main_photo": "broom-snakeweed--plain--001",
+    "photos": [
+      {
+        "id": "broom-snakeweed--plain--001",
+        "view": "plain",
+        "caption": "Broom snakeweed among dry grasses",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/broom-snakeweed--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/broom-snakeweed--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "brown-spined-prickly-pear",
+    "common_name": "Brown-spined Prickly Pear",
+    "other_names": [
+      "Tulip Prickly Pear",
+      "New Mexico Prickly Pear"
+    ],
+    "scientific_name": "Opuntia phaeacantha",
+    "formerly": "",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "notes": "A low, sprawling prickly pear whose spines are reddish brown at the base, fading paler toward the tips. Pads often blush purple in cold or drought. Yellow flowers have red-orange centers; fruits ripen to wine red.",
+    "inaturalist_url": "",
+    "main_photo": "brown-spined-prickly-pear--plain--001",
+    "review_note": "Species from the filename. Brown-spined and Engelmann's prickly pear hybridize and can be hard to tell apart; the purple pads in plain--001 could also suggest a purple prickly pear. Confirm the ID.",
+    "photos": [
+      {
+        "id": "brown-spined-prickly-pear--plain--001",
+        "view": "plain",
+        "caption": "Purple-tinged pads with long reddish-brown spines",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/brown-spined-prickly-pear--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/brown-spined-prickly-pear--plain--001.jpg"
+      },
+      {
+        "id": "brown-spined-prickly-pear--plain--002",
+        "view": "plain",
+        "caption": "A sprawling clump backlit by low sun",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/brown-spined-prickly-pear--plain--002.jpg",
+        "thumb": "images/plants/Thumbs/brown-spined-prickly-pear--plain--002.jpg"
+      }
+    ]
+  },
+  {
     "id": "buckhorn-cholla",
     "common_name": "Buckhorn Cholla",
     "other_names": [],
@@ -134,8 +259,17 @@
     "fruit_months": [],
     "notes": "Flowers range from yellow through bronze to brick red. Hybridizes with staghorn cholla, which it closely resembles. Salvage restricted under Arizona's native plant law.",
     "inaturalist_url": "",
-    "main_photo": "buckhorn-cholla--in-bloom--001",
+    "main_photo": "buckhorn-cholla--plain--001",
     "photos": [
+      {
+        "id": "buckhorn-cholla--plain--001",
+        "view": "plain",
+        "caption": "A dense, shrubby buckhorn cholla among junipers",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/buckhorn-cholla--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/buckhorn-cholla--plain--001.jpg"
+      },
       {
         "id": "buckhorn-cholla--in-bloom--001",
         "view": "in-bloom",
@@ -303,6 +437,46 @@
     ]
   },
   {
+    "id": "christmas-cholla",
+    "common_name": "Christmas Cholla",
+    "other_names": [
+      "Desert Christmas Cactus",
+      "Tasajillo"
+    ],
+    "scientific_name": "Cylindropuntia leptocaulis",
+    "formerly": "Opuntia leptocaulis",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      5,
+      6,
+      7
+    ],
+    "fruit_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "notes": "The thinnest-stemmed cholla, with pencil-thin branches and long single spines. Small greenish-yellow flowers become bright red fruits that hang on through winter, giving it its name. Often grows tangled in the shade of mesquite and other shrubs.",
+    "inaturalist_url": "",
+    "main_photo": "christmas-cholla--in-fruit--001",
+    "photos": [
+      {
+        "id": "christmas-cholla--in-fruit--001",
+        "view": "in-fruit",
+        "caption": "Pencil-thin stems dotted with red winter fruit",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/christmas-cholla--in-fruit--001.jpg",
+        "thumb": "images/plants/Thumbs/christmas-cholla--in-fruit--001.jpg"
+      }
+    ]
+  },
+  {
     "id": "creosote-bush",
     "common_name": "Creosote Bush",
     "other_names": [
@@ -335,6 +509,46 @@
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/creosote-bush--plain--001.jpg",
         "thumb": "images/plants/Thumbs/creosote-bush--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "desert-marigold",
+    "common_name": "Desert Marigold",
+    "other_names": [
+      "Paper Daisy"
+    ],
+    "scientific_name": "Baileya multiradiata",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "fruit_months": [],
+    "notes": "A mound of woolly, silver-gray leaves topped by bright yellow daisies on long, nearly bare stems. Blooms off and on for most of the year. The petals dry to a papery texture as the flowers age. Toxic to sheep.",
+    "inaturalist_url": "",
+    "main_photo": "desert-marigold--in-bloom--001",
+    "photos": [
+      {
+        "id": "desert-marigold--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Yellow daisies on long woolly stems",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/desert-marigold--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/desert-marigold--in-bloom--001.jpg"
       }
     ]
   },
@@ -494,6 +708,15 @@
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/prickly-pear--plain--001.jpg",
         "thumb": "images/plants/Thumbs/prickly-pear--plain--001.jpg"
+      },
+      {
+        "id": "prickly-pear--plain--002",
+        "view": "plain",
+        "caption": "A prickly pear growing under a dead juniper",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/prickly-pear--plain--002.jpg",
+        "thumb": "images/plants/Thumbs/prickly-pear--plain--002.jpg"
       }
     ]
   },
@@ -670,6 +893,91 @@
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/foothill-palo-verde--plain--001.jpg",
         "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--001.jpg"
+      },
+      {
+        "id": "foothill-palo-verde--plain--002",
+        "view": "plain",
+        "caption": "A leafless foothill palo verde with green branches",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/foothill-palo-verde--plain--002.jpg",
+        "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--002.jpg"
+      }
+    ]
+  },
+  {
+    "id": "golden-flowered-agave",
+    "common_name": "Golden-flowered Agave",
+    "other_names": [
+      "Golden Century Plant"
+    ],
+    "scientific_name": "Agave chrysantha",
+    "formerly": "",
+    "family": "Asparagaceae",
+    "type": "succulent",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      6,
+      7,
+      8
+    ],
+    "fruit_months": [],
+    "notes": "Found only in central Arizona. Its gray-green rosette of toothed, spine-tipped leaves grows for decades, then sends up a tall stalk of golden-yellow flowers and dies after blooming, leaving offsets around its base. Salvage restricted under Arizona's native plant law.",
+    "inaturalist_url": "",
+    "main_photo": "golden-flowered-agave--plain--001",
+    "review_note": "Species from the filename; Parry's agave grows in similar country. A flower stalk, or the leaf shape up close, would confirm it.",
+    "photos": [
+      {
+        "id": "golden-flowered-agave--plain--001",
+        "view": "plain",
+        "caption": "Young agave rosettes among red rocks",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/golden-flowered-agave--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/golden-flowered-agave--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "goodding-verbena",
+    "common_name": "Goodding's Verbena",
+    "other_names": [
+      "Southwestern Mock Vervain",
+      "Desert Verbena"
+    ],
+    "scientific_name": "Glandularia gooddingii",
+    "formerly": "Verbena gooddingii",
+    "family": "Verbenaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "A low, hairy perennial with deeply lobed leaves and rounded clusters of small lavender-pink flowers. Blooms mainly in spring, and again after summer and fall rains. A favorite nectar plant for butterflies and moths.",
+    "inaturalist_url": "",
+    "main_photo": "goodding-verbena--in-bloom--001",
+    "photos": [
+      {
+        "id": "goodding-verbena--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Lavender flower clusters beside a banana yucca",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/goodding-verbena--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/goodding-verbena--in-bloom--001.jpg"
       }
     ]
   },
@@ -709,6 +1017,53 @@
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/jojoba--plain--001.jpg",
         "thumb": "images/plants/Thumbs/jojoba--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "juniper",
+    "common_name": "Juniper",
+    "other_names": [],
+    "scientific_name": "Juniperus sp.",
+    "formerly": "",
+    "family": "Cupressaceae",
+    "type": "tree",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [],
+    "fruit_months": [],
+    "notes": "Shaggy-barked evergreen trees with scale-like leaves and berry-like blue cones that feed birds through the winter. Junipers mark the upper edge of the Sonoran Desert, where it blends into chaparral and pinyon-juniper woodland.",
+    "inaturalist_url": "",
+    "main_photo": "juniper--plain--001",
+    "review_note": "Species not set. Utah juniper and one-seed juniper are the most likely here; close-ups of the cones and leaf edges would tell them apart.",
+    "photos": [
+      {
+        "id": "juniper--plain--001",
+        "view": "plain",
+        "caption": "A tall juniper above a cholla and prickly pear",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/juniper--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/juniper--plain--001.jpg"
+      },
+      {
+        "id": "juniper--plain--002",
+        "view": "plain",
+        "caption": "A young juniper among leafless shrubs on a wash bank",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/juniper--plain--002.jpg",
+        "thumb": "images/plants/Thumbs/juniper--plain--002.jpg"
+      },
+      {
+        "id": "juniper--plain--003",
+        "view": "plain",
+        "caption": "A broad, shaggy juniper in dry grassland",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/juniper--plain--003.jpg",
+        "thumb": "images/plants/Thumbs/juniper--plain--003.jpg"
       }
     ]
   },
@@ -839,6 +1194,83 @@
     ]
   },
   {
+    "id": "pointleaf-manzanita",
+    "common_name": "Pointleaf Manzanita",
+    "other_names": [
+      "Mexican Manzanita"
+    ],
+    "scientific_name": "Arctostaphylos pungens",
+    "formerly": "",
+    "family": "Ericaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fruit_months": [
+      5,
+      6,
+      7
+    ],
+    "notes": "An evergreen chaparral shrub with smooth, mahogany-red bark and stiff, pointed gray-green leaves. Small pink-white urn-shaped flowers appear in late winter, followed by berries that look like tiny apples, the meaning of 'manzanita' in Spanish.",
+    "inaturalist_url": "",
+    "main_photo": "pointleaf-manzanita--dead--001",
+    "review_note": "This photo shows a dead (probably burned) shrub, so the ID can't be checked from the bark or leaves. Confirm against a living plant nearby.",
+    "photos": [
+      {
+        "id": "pointleaf-manzanita--dead--001",
+        "view": "dead",
+        "caption": "Bare, weathered stems of a dead manzanita on a chaparral hillside",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/pointleaf-manzanita--dead--001.jpg",
+        "thumb": "images/plants/Thumbs/pointleaf-manzanita--dead--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "purple-nightshade",
+    "common_name": "Purple Nightshade",
+    "other_names": [
+      "Chaparral Nightshade"
+    ],
+    "scientific_name": "Solanum xanti",
+    "formerly": "",
+    "family": "Solanaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [],
+    "notes": "A sprawling perennial with violet, star-shaped flowers around a cone of bright yellow anthers. Grows in chaparral and on rocky slopes. Like most nightshades, its leaves and green berries are poisonous.",
+    "inaturalist_url": "",
+    "main_photo": "purple-nightshade--in-bloom--001",
+    "review_note": "Species assumed from the filename and green (not silvery) leaves. Silverleaf nightshade has similar flowers but silvery-gray leaves and is far more common; Solanum xanti is mainly a California species, so in Arizona another purple nightshade (e.g. Solanum douglasii or S. elaeagnifolium) is possible. Confirm the ID.",
+    "photos": [
+      {
+        "id": "purple-nightshade--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "Violet nightshade flowers among the leaves of a banana yucca",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/purple-nightshade--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/purple-nightshade--in-bloom--001.jpg"
+      }
+    ]
+  },
+  {
     "id": "sacred-datura",
     "common_name": "Sacred Datura",
     "other_names": [
@@ -873,6 +1305,15 @@
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/sacred-datura--plain--001.jpg",
         "thumb": "images/plants/Thumbs/sacred-datura--plain--001.jpg"
+      },
+      {
+        "id": "sacred-datura--in-bloom--001",
+        "view": "in-bloom",
+        "caption": "A furled trumpet flower above leaves mottled by the cold",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/sacred-datura--in-bloom--001.jpg",
+        "thumb": "images/plants/Thumbs/sacred-datura--in-bloom--001.jpg"
       }
     ]
   },
@@ -993,6 +1434,45 @@
         "date_photographed": "2026-12-11",
         "large": "images/plants/Large/sahara-mustard--plain--001.jpg",
         "thumb": "images/plants/Thumbs/sahara-mustard--plain--001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "shrub-live-oak",
+    "common_name": "Shrub Live Oak",
+    "other_names": [
+      "Turbinella Oak",
+      "Scrub Oak"
+    ],
+    "scientific_name": "Quercus turbinella",
+    "formerly": "",
+    "family": "Fagaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5
+    ],
+    "fruit_months": [
+      8,
+      9,
+      10
+    ],
+    "notes": "A dense evergreen oak of Arizona's interior chaparral, with small, holly-like gray-green leaves edged in spiny teeth. Its acorns feed deer, jays and javelina, and it resprouts quickly from its roots after fire.",
+    "inaturalist_url": "",
+    "main_photo": "shrub-live-oak--plain--001",
+    "photos": [
+      {
+        "id": "shrub-live-oak--plain--001",
+        "view": "plain",
+        "caption": "A dense shrub live oak on a grassy chaparral slope",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/shrub-live-oak--plain--001.jpg",
+        "thumb": "images/plants/Thumbs/shrub-live-oak--plain--001.jpg"
       }
     ]
   },
@@ -1195,6 +1675,15 @@
         "date_photographed": "2026-12-10",
         "large": "images/plants/Large/velvet-mesquite--plain--001.jpg",
         "thumb": "images/plants/Thumbs/velvet-mesquite--plain--001.jpg"
+      },
+      {
+        "id": "velvet-mesquite--plain--002",
+        "view": "plain",
+        "caption": "A leafless velvet mesquite towering over a rocky wash in winter",
+        "location": "",
+        "date_photographed": null,
+        "large": "images/plants/Large/velvet-mesquite--plain--002.jpg",
+        "thumb": "images/plants/Thumbs/velvet-mesquite--plain--002.jpg"
       },
       {
         "id": "velvet-mesquite--with-desert-mistletoe--001",

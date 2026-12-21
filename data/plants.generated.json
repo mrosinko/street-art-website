@@ -1,5 +1,15 @@
 [
   {
+    "id": "banana-yucca--plain--001",
+    "species": "banana-yucca",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "banana-yucca--plain--001.jpg",
+    "large": "images/plants/Large/banana-yucca--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/banana-yucca--plain--001.jpg"
+  },
+  {
     "id": "bladder-sage--in-bloom--001",
     "species": "bladder-sage",
     "view": "in-bloom",
@@ -40,6 +50,36 @@
     "thumb": "images/plants/Thumbs/brittlebush--plain--001.jpg"
   },
   {
+    "id": "broom-snakeweed--plain--001",
+    "species": "broom-snakeweed",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "broom-snakeweed--plain--001.jpg",
+    "large": "images/plants/Large/broom-snakeweed--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/broom-snakeweed--plain--001.jpg"
+  },
+  {
+    "id": "brown-spined-prickly-pear--plain--001",
+    "species": "brown-spined-prickly-pear",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "brown-spined-prickly-pear--plain--001.jpg",
+    "large": "images/plants/Large/brown-spined-prickly-pear--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/brown-spined-prickly-pear--plain--001.jpg"
+  },
+  {
+    "id": "brown-spined-prickly-pear--plain--002",
+    "species": "brown-spined-prickly-pear",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "brown-spined-prickly-pear--plain--002.jpg",
+    "large": "images/plants/Large/brown-spined-prickly-pear--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/brown-spined-prickly-pear--plain--002.jpg"
+  },
+  {
     "id": "buckhorn-cholla--in-bloom--001",
     "species": "buckhorn-cholla",
     "view": "in-bloom",
@@ -48,6 +88,16 @@
     "filename": "buckhorn-cholla--in-bloom--001.jpg",
     "large": "images/plants/Large/buckhorn-cholla--in-bloom--001.jpg",
     "thumb": "images/plants/Thumbs/buckhorn-cholla--in-bloom--001.jpg"
+  },
+  {
+    "id": "buckhorn-cholla--plain--001",
+    "species": "buckhorn-cholla",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "buckhorn-cholla--plain--001.jpg",
+    "large": "images/plants/Large/buckhorn-cholla--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/buckhorn-cholla--plain--001.jpg"
   },
   {
     "id": "canyon-ragweed--plain--001",
@@ -90,6 +140,16 @@
     "thumb": "images/plants/Thumbs/chinchweed--in-bloom--001.jpg"
   },
   {
+    "id": "christmas-cholla--in-fruit--001",
+    "species": "christmas-cholla",
+    "view": "in-fruit",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "christmas-cholla--in-fruit--001.jpg",
+    "large": "images/plants/Large/christmas-cholla--in-fruit--001.jpg",
+    "thumb": "images/plants/Thumbs/christmas-cholla--in-fruit--001.jpg"
+  },
+  {
     "id": "creosote-bush--plain--001",
     "species": "creosote-bush",
     "view": "plain",
@@ -98,6 +158,16 @@
     "filename": "creosote-bush--plain--001.jpg",
     "large": "images/plants/Large/creosote-bush--plain--001.jpg",
     "thumb": "images/plants/Thumbs/creosote-bush--plain--001.jpg"
+  },
+  {
+    "id": "desert-marigold--in-bloom--001",
+    "species": "desert-marigold",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "desert-marigold--in-bloom--001.jpg",
+    "large": "images/plants/Large/desert-marigold--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/desert-marigold--in-bloom--001.jpg"
   },
   {
     "id": "desert-mistletoe--plain--001",
@@ -170,6 +240,36 @@
     "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--001.jpg"
   },
   {
+    "id": "foothill-palo-verde--plain--002",
+    "species": "foothill-palo-verde",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "foothill-palo-verde--plain--002.jpg",
+    "large": "images/plants/Large/foothill-palo-verde--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--002.jpg"
+  },
+  {
+    "id": "golden-flowered-agave--plain--001",
+    "species": "golden-flowered-agave",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "golden-flowered-agave--plain--001.jpg",
+    "large": "images/plants/Large/golden-flowered-agave--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/golden-flowered-agave--plain--001.jpg"
+  },
+  {
+    "id": "goodding-verbena--in-bloom--001",
+    "species": "goodding-verbena",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "goodding-verbena--in-bloom--001.jpg",
+    "large": "images/plants/Large/goodding-verbena--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/goodding-verbena--in-bloom--001.jpg"
+  },
+  {
     "id": "hedgehog--plain--001",
     "species": "hedgehog",
     "view": "plain",
@@ -188,6 +288,36 @@
     "filename": "jojoba--plain--001.jpg",
     "large": "images/plants/Large/jojoba--plain--001.jpg",
     "thumb": "images/plants/Thumbs/jojoba--plain--001.jpg"
+  },
+  {
+    "id": "juniper--plain--001",
+    "species": "juniper",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "juniper--plain--001.jpg",
+    "large": "images/plants/Large/juniper--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/juniper--plain--001.jpg"
+  },
+  {
+    "id": "juniper--plain--002",
+    "species": "juniper",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "juniper--plain--002.jpg",
+    "large": "images/plants/Large/juniper--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/juniper--plain--002.jpg"
+  },
+  {
+    "id": "juniper--plain--003",
+    "species": "juniper",
+    "view": "plain",
+    "number": "003",
+    "date_photographed": null,
+    "filename": "juniper--plain--003.jpg",
+    "large": "images/plants/Large/juniper--plain--003.jpg",
+    "thumb": "images/plants/Thumbs/juniper--plain--003.jpg"
   },
   {
     "id": "mexican-gold-poppy--in-bloom--001",
@@ -240,6 +370,16 @@
     "thumb": "images/plants/Thumbs/organ-pipe--plain--001.jpg"
   },
   {
+    "id": "pointleaf-manzanita--dead--001",
+    "species": "pointleaf-manzanita",
+    "view": "dead",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "pointleaf-manzanita--dead--001.jpg",
+    "large": "images/plants/Large/pointleaf-manzanita--dead--001.jpg",
+    "thumb": "images/plants/Thumbs/pointleaf-manzanita--dead--001.jpg"
+  },
+  {
     "id": "prickly-pear--plain--001",
     "species": "prickly-pear",
     "view": "plain",
@@ -248,6 +388,36 @@
     "filename": "prickly-pear--plain--001.jpg",
     "large": "images/plants/Large/prickly-pear--plain--001.jpg",
     "thumb": "images/plants/Thumbs/prickly-pear--plain--001.jpg"
+  },
+  {
+    "id": "prickly-pear--plain--002",
+    "species": "prickly-pear",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "prickly-pear--plain--002.jpg",
+    "large": "images/plants/Large/prickly-pear--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/prickly-pear--plain--002.jpg"
+  },
+  {
+    "id": "purple-nightshade--in-bloom--001",
+    "species": "purple-nightshade",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "purple-nightshade--in-bloom--001.jpg",
+    "large": "images/plants/Large/purple-nightshade--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/purple-nightshade--in-bloom--001.jpg"
+  },
+  {
+    "id": "sacred-datura--in-bloom--001",
+    "species": "sacred-datura",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "sacred-datura--in-bloom--001.jpg",
+    "large": "images/plants/Large/sacred-datura--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/sacred-datura--in-bloom--001.jpg"
   },
   {
     "id": "sacred-datura--plain--001",
@@ -340,6 +510,16 @@
     "thumb": "images/plants/Thumbs/sahara-mustard--plain--001.jpg"
   },
   {
+    "id": "shrub-live-oak--plain--001",
+    "species": "shrub-live-oak",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "shrub-live-oak--plain--001.jpg",
+    "large": "images/plants/Large/shrub-live-oak--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/shrub-live-oak--plain--001.jpg"
+  },
+  {
     "id": "spiny-goldenweed--in-bloom--001",
     "species": "spiny-goldenweed",
     "view": "in-bloom",
@@ -418,6 +598,16 @@
     "filename": "velvet-mesquite--plain--001.jpg",
     "large": "images/plants/Large/velvet-mesquite--plain--001.jpg",
     "thumb": "images/plants/Thumbs/velvet-mesquite--plain--001.jpg"
+  },
+  {
+    "id": "velvet-mesquite--plain--002",
+    "species": "velvet-mesquite",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "velvet-mesquite--plain--002.jpg",
+    "large": "images/plants/Large/velvet-mesquite--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/velvet-mesquite--plain--002.jpg"
   },
   {
     "id": "velvet-mesquite--with-desert-mistletoe--001",
