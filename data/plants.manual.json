@@ -100,6 +100,80 @@
     ]
   },
   {
+    "id": "broom-snakeweed",
+    "common_name": "Broom Snakeweed",
+    "other_names": [
+      "Broomweed",
+      "Matchweed",
+      "Turpentine Weed"
+    ],
+    "scientific_name": "Gutierrezia sarothrae",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      8,
+      9,
+      10
+    ],
+    "fruit_months": [],
+    "notes": "A low, rounded subshrub of thread-like green stems and narrow leaves. In late summer and fall it is covered in tiny yellow flower heads. Often a sign of overgrazed or disturbed ground, and toxic to livestock.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "broom-snakeweed--plain--001",
+        "caption": "Broom snakeweed among dry grasses",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "brown-spined-prickly-pear",
+    "common_name": "Brown-spined Prickly Pear",
+    "other_names": [
+      "Tulip Prickly Pear",
+      "New Mexico Prickly Pear"
+    ],
+    "scientific_name": "Opuntia phaeacantha",
+    "formerly": "",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "notes": "A low, sprawling prickly pear whose spines are reddish brown at the base, fading paler toward the tips. Pads often blush purple in cold or drought. Yellow flowers have red-orange centers; fruits ripen to wine red.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "brown-spined-prickly-pear--plain--001",
+        "caption": "Purple-tinged pads with long reddish-brown spines",
+        "location": ""
+      },
+      {
+        "id": "brown-spined-prickly-pear--plain--002",
+        "caption": "A sprawling clump backlit by low sun",
+        "location": ""
+      }
+    ],
+    "review_note": "Species from the filename. Brown-spined and Engelmann's prickly pear hybridize and can be hard to tell apart; the purple pads in plain--001 could also suggest a purple prickly pear. Confirm the ID."
+  },
+  {
     "id": "buckhorn-cholla",
     "common_name": "Buckhorn Cholla",
     "other_names": [],
@@ -123,6 +197,11 @@
       {
         "id": "buckhorn-cholla--in-bloom--001",
         "caption": "Buckhorn cholla with a single orange bloom",
+        "location": ""
+      },
+      {
+        "id": "buckhorn-cholla--plain--001",
+        "caption": "A dense, shrubby buckhorn cholla among junipers",
         "location": ""
       }
     ]

@@ -40,6 +40,36 @@
     "thumb": "images/plants/Thumbs/brittlebush--plain--001.jpg"
   },
   {
+    "id": "broom-snakeweed--plain--001",
+    "species": "broom-snakeweed",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "broom-snakeweed--plain--001.jpg",
+    "large": "images/plants/Large/broom-snakeweed--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/broom-snakeweed--plain--001.jpg"
+  },
+  {
+    "id": "brown-spined-prickly-pear--plain--001",
+    "species": "brown-spined-prickly-pear",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "brown-spined-prickly-pear--plain--001.jpg",
+    "large": "images/plants/Large/brown-spined-prickly-pear--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/brown-spined-prickly-pear--plain--001.jpg"
+  },
+  {
+    "id": "brown-spined-prickly-pear--plain--002",
+    "species": "brown-spined-prickly-pear",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "brown-spined-prickly-pear--plain--002.jpg",
+    "large": "images/plants/Large/brown-spined-prickly-pear--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/brown-spined-prickly-pear--plain--002.jpg"
+  },
+  {
     "id": "buckhorn-cholla--in-bloom--001",
     "species": "buckhorn-cholla",
     "view": "in-bloom",
@@ -48,6 +78,16 @@
     "filename": "buckhorn-cholla--in-bloom--001.jpg",
     "large": "images/plants/Large/buckhorn-cholla--in-bloom--001.jpg",
     "thumb": "images/plants/Thumbs/buckhorn-cholla--in-bloom--001.jpg"
+  },
+  {
+    "id": "buckhorn-cholla--plain--001",
+    "species": "buckhorn-cholla",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "buckhorn-cholla--plain--001.jpg",
+    "large": "images/plants/Large/buckhorn-cholla--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/buckhorn-cholla--plain--001.jpg"
   },
   {
     "id": "canyon-ragweed--plain--001",
