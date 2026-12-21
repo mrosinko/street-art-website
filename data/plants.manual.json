@@ -996,6 +996,42 @@
     ]
   },
   {
+    "id": "pointleaf-manzanita",
+    "common_name": "Pointleaf Manzanita",
+    "other_names": [
+      "Mexican Manzanita"
+    ],
+    "scientific_name": "Arctostaphylos pungens",
+    "formerly": "",
+    "family": "Ericaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fruit_months": [
+      5,
+      6,
+      7
+    ],
+    "notes": "An evergreen chaparral shrub with smooth, mahogany-red bark and stiff, pointed gray-green leaves. Small pink-white urn-shaped flowers appear in late winter, followed by berries that look like tiny apples, the meaning of 'manzanita' in Spanish.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "pointleaf-manzanita--dead--001",
+        "caption": "Bare, weathered stems of a dead manzanita on a chaparral hillside",
+        "location": ""
+      }
+    ],
+    "review_note": "This photo shows a dead (probably burned) shrub, so the ID can't be checked from the bark or leaves. Confirm against a living plant nearby."
+  },
+  {
     "id": "prickly-pear",
     "common_name": "Engelmann's Prickly Pear",
     "other_names": [
@@ -1038,6 +1074,39 @@
     "review_note": "Species assumed: Engelmann's is the most common prickly pear in the Sonoran Desert, but several species and hybrids occur. Confirm the ID."
   },
   {
+    "id": "purple-nightshade",
+    "common_name": "Purple Nightshade",
+    "other_names": [
+      "Chaparral Nightshade"
+    ],
+    "scientific_name": "Solanum xanti",
+    "formerly": "",
+    "family": "Solanaceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [],
+    "notes": "A sprawling perennial with violet, star-shaped flowers around a cone of bright yellow anthers. Grows in chaparral and on rocky slopes. Like most nightshades, its leaves and green berries are poisonous.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "purple-nightshade--in-bloom--001",
+        "caption": "Violet nightshade flowers among the leaves of a banana yucca",
+        "location": ""
+      }
+    ],
+    "review_note": "Species assumed from the filename and green (not silvery) leaves. Silverleaf nightshade has similar flowers but silvery-gray leaves and is far more common; Solanum xanti is mainly a California species, so in Arizona another purple nightshade (e.g. Solanum douglasii or S. elaeagnifolium) is possible. Confirm the ID."
+  },
+  {
     "id": "sacred-datura",
     "common_name": "Sacred Datura",
     "other_names": [
@@ -1064,6 +1133,11 @@
     "inaturalist_url": "",
     "main_photo": "",
     "photos": [
+      {
+        "id": "sacred-datura--in-bloom--001",
+        "caption": "A furled trumpet flower above leaves mottled by the cold",
+        "location": ""
+      },
       {
         "id": "sacred-datura--plain--001",
         "caption": "",
@@ -1155,6 +1229,41 @@
       {
         "id": "sahara-mustard--plain--001",
         "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "shrub-live-oak",
+    "common_name": "Shrub Live Oak",
+    "other_names": [
+      "Turbinella Oak",
+      "Scrub Oak"
+    ],
+    "scientific_name": "Quercus turbinella",
+    "formerly": "",
+    "family": "Fagaceae",
+    "type": "shrub",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5
+    ],
+    "fruit_months": [
+      8,
+      9,
+      10
+    ],
+    "notes": "A dense evergreen oak of Arizona's interior chaparral, with small, holly-like gray-green leaves edged in spiny teeth. Its acorns feed deer, jays and javelina, and it resprouts quickly from its roots after fire.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "shrub-live-oak--plain--002",
+        "caption": "A dense shrub live oak on a grassy chaparral slope",
         "location": ""
       }
     ]
@@ -1325,6 +1434,11 @@
       {
         "id": "velvet-mesquite--plain--001",
         "caption": "",
+        "location": ""
+      },
+      {
+        "id": "velvet-mesquite--plain--002",
+        "caption": "A leafless velvet mesquite towering over a rocky wash in winter",
         "location": ""
       },
       {

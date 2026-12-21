@@ -370,6 +370,16 @@
     "thumb": "images/plants/Thumbs/organ-pipe--plain--001.jpg"
   },
   {
+    "id": "pointleaf-manzanita--dead--001",
+    "species": "pointleaf-manzanita",
+    "view": "dead",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "pointleaf-manzanita--dead--001.jpg",
+    "large": "images/plants/Large/pointleaf-manzanita--dead--001.jpg",
+    "thumb": "images/plants/Thumbs/pointleaf-manzanita--dead--001.jpg"
+  },
+  {
     "id": "prickly-pear--plain--001",
     "species": "prickly-pear",
     "view": "plain",
@@ -388,6 +398,26 @@
     "filename": "prickly-pear--plain--002.jpg",
     "large": "images/plants/Large/prickly-pear--plain--002.jpg",
     "thumb": "images/plants/Thumbs/prickly-pear--plain--002.jpg"
+  },
+  {
+    "id": "purple-nightshade--in-bloom--001",
+    "species": "purple-nightshade",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "purple-nightshade--in-bloom--001.jpg",
+    "large": "images/plants/Large/purple-nightshade--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/purple-nightshade--in-bloom--001.jpg"
+  },
+  {
+    "id": "sacred-datura--in-bloom--001",
+    "species": "sacred-datura",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "sacred-datura--in-bloom--001.jpg",
+    "large": "images/plants/Large/sacred-datura--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/sacred-datura--in-bloom--001.jpg"
   },
   {
     "id": "sacred-datura--plain--001",
@@ -480,6 +510,16 @@
     "thumb": "images/plants/Thumbs/sahara-mustard--plain--001.jpg"
   },
   {
+    "id": "shrub-live-oak--plain--002",
+    "species": "shrub-live-oak",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "shrub-live-oak--plain--002.jpg",
+    "large": "images/plants/Large/shrub-live-oak--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/shrub-live-oak--plain--002.jpg"
+  },
+  {
     "id": "spiny-goldenweed--in-bloom--001",
     "species": "spiny-goldenweed",
     "view": "in-bloom",
@@ -558,6 +598,16 @@
     "filename": "velvet-mesquite--plain--001.jpg",
     "large": "images/plants/Large/velvet-mesquite--plain--001.jpg",
     "thumb": "images/plants/Thumbs/velvet-mesquite--plain--001.jpg"
+  },
+  {
+    "id": "velvet-mesquite--plain--002",
+    "species": "velvet-mesquite",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "velvet-mesquite--plain--002.jpg",
+    "large": "images/plants/Large/velvet-mesquite--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/velvet-mesquite--plain--002.jpg"
   },
   {
     "id": "velvet-mesquite--with-desert-mistletoe--001",
