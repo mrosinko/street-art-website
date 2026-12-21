@@ -1,5 +1,15 @@
 [
   {
+    "id": "banana-yucca--plain--001",
+    "species": "banana-yucca",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "banana-yucca--plain--001.jpg",
+    "large": "images/plants/Large/banana-yucca--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/banana-yucca--plain--001.jpg"
+  },
+  {
     "id": "bladder-sage--in-bloom--001",
     "species": "bladder-sage",
     "view": "in-bloom",
@@ -130,6 +140,16 @@
     "thumb": "images/plants/Thumbs/chinchweed--in-bloom--001.jpg"
   },
   {
+    "id": "christmas-cholla--in-fruit--001",
+    "species": "christmas-cholla",
+    "view": "in-fruit",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "christmas-cholla--in-fruit--001.jpg",
+    "large": "images/plants/Large/christmas-cholla--in-fruit--001.jpg",
+    "thumb": "images/plants/Thumbs/christmas-cholla--in-fruit--001.jpg"
+  },
+  {
     "id": "creosote-bush--plain--001",
     "species": "creosote-bush",
     "view": "plain",
@@ -138,6 +158,16 @@
     "filename": "creosote-bush--plain--001.jpg",
     "large": "images/plants/Large/creosote-bush--plain--001.jpg",
     "thumb": "images/plants/Thumbs/creosote-bush--plain--001.jpg"
+  },
+  {
+    "id": "desert-marigold--in-bloom--001",
+    "species": "desert-marigold",
+    "view": "in-bloom",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "desert-marigold--in-bloom--001.jpg",
+    "large": "images/plants/Large/desert-marigold--in-bloom--001.jpg",
+    "thumb": "images/plants/Thumbs/desert-marigold--in-bloom--001.jpg"
   },
   {
     "id": "desert-mistletoe--plain--001",
@@ -208,6 +238,26 @@
     "filename": "foothill-palo-verde--plain--001.jpg",
     "large": "images/plants/Large/foothill-palo-verde--plain--001.jpg",
     "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--001.jpg"
+  },
+  {
+    "id": "foothill-palo-verde--plain--002",
+    "species": "foothill-palo-verde",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "foothill-palo-verde--plain--002.jpg",
+    "large": "images/plants/Large/foothill-palo-verde--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/foothill-palo-verde--plain--002.jpg"
+  },
+  {
+    "id": "golden-flowered-agave--plain--001",
+    "species": "golden-flowered-agave",
+    "view": "plain",
+    "number": "001",
+    "date_photographed": null,
+    "filename": "golden-flowered-agave--plain--001.jpg",
+    "large": "images/plants/Large/golden-flowered-agave--plain--001.jpg",
+    "thumb": "images/plants/Thumbs/golden-flowered-agave--plain--001.jpg"
   },
   {
     "id": "hedgehog--plain--001",
@@ -288,6 +338,16 @@
     "filename": "prickly-pear--plain--001.jpg",
     "large": "images/plants/Large/prickly-pear--plain--001.jpg",
     "thumb": "images/plants/Thumbs/prickly-pear--plain--001.jpg"
+  },
+  {
+    "id": "prickly-pear--plain--002",
+    "species": "prickly-pear",
+    "view": "plain",
+    "number": "002",
+    "date_photographed": null,
+    "filename": "prickly-pear--plain--002.jpg",
+    "large": "images/plants/Large/prickly-pear--plain--002.jpg",
+    "thumb": "images/plants/Thumbs/prickly-pear--plain--002.jpg"
   },
   {
     "id": "sacred-datura--plain--001",

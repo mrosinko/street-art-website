@@ -1,5 +1,40 @@
 [
   {
+    "id": "banana-yucca",
+    "common_name": "Banana Yucca",
+    "other_names": [
+      "Datil Yucca",
+      "Spanish Bayonet"
+    ],
+    "scientific_name": "Yucca baccata",
+    "formerly": "",
+    "family": "Asparagaceae",
+    "type": "succulent",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "fruit_months": [
+      7,
+      8,
+      9
+    ],
+    "notes": "Stiff, blue-green, dagger-like leaves with curly white fibers peeling from their edges. The fleshy, banana-shaped fruits were roasted and eaten by Indigenous peoples, and the leaf fibers were used for cordage, baskets and sandals.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "banana-yucca--plain--001",
+        "caption": "Two banana yuccas with skirts of dead leaves",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "bladder-sage",
     "common_name": "Bladder Sage",
     "other_names": [
@@ -346,6 +381,42 @@
     "review_note": "Confirm the ID: chinchweed mostly blooms July–November after summer rains, so a winter-blooming plant could be something else."
   },
   {
+    "id": "christmas-cholla",
+    "common_name": "Christmas Cholla",
+    "other_names": [
+      "Desert Christmas Cactus",
+      "Tasajillo"
+    ],
+    "scientific_name": "Cylindropuntia leptocaulis",
+    "formerly": "Opuntia leptocaulis",
+    "family": "Cactaceae",
+    "type": "cactus",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      5,
+      6,
+      7
+    ],
+    "fruit_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "notes": "The thinnest-stemmed cholla, with pencil-thin branches and long single spines. Small greenish-yellow flowers become bright red fruits that hang on through winter, giving it its name. Often grows tangled in the shade of mesquite and other shrubs.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "christmas-cholla--in-fruit--001",
+        "caption": "Pencil-thin stems dotted with red winter fruit",
+        "location": ""
+      }
+    ]
+  },
+  {
     "id": "creosote-bush",
     "common_name": "Creosote Bush",
     "other_names": [
@@ -373,6 +444,42 @@
       {
         "id": "creosote-bush--plain--001",
         "caption": "",
+        "location": ""
+      }
+    ]
+  },
+  {
+    "id": "desert-marigold",
+    "common_name": "Desert Marigold",
+    "other_names": [
+      "Paper Daisy"
+    ],
+    "scientific_name": "Baileya multiradiata",
+    "formerly": "",
+    "family": "Asteraceae",
+    "type": "wildflower",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "fruit_months": [],
+    "notes": "A mound of woolly, silver-gray leaves topped by bright yellow daisies on long, nearly bare stems. Blooms off and on for most of the year. The petals dry to a papery texture as the flowers age. Toxic to sheep.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "desert-marigold--in-bloom--001",
+        "caption": "Yellow daisies on long woolly stems",
         "location": ""
       }
     ]
@@ -601,8 +708,44 @@
         "id": "foothill-palo-verde--plain--001",
         "caption": "",
         "location": ""
+      },
+      {
+        "id": "foothill-palo-verde--plain--002",
+        "caption": "A leafless foothill palo verde with green branches",
+        "location": ""
       }
     ]
+  },
+  {
+    "id": "golden-flowered-agave",
+    "common_name": "Golden-flowered Agave",
+    "other_names": [
+      "Golden Century Plant"
+    ],
+    "scientific_name": "Agave chrysantha",
+    "formerly": "",
+    "family": "Asparagaceae",
+    "type": "succulent",
+    "native": true,
+    "short_description": "",
+    "description": "",
+    "bloom_months": [
+      6,
+      7,
+      8
+    ],
+    "fruit_months": [],
+    "notes": "Found only in central Arizona. Its gray-green rosette of toothed, spine-tipped leaves grows for decades, then sends up a tall stalk of golden-yellow flowers and dies after blooming, leaving offsets around its base. Salvage restricted under Arizona's native plant law.",
+    "inaturalist_url": "",
+    "main_photo": "",
+    "photos": [
+      {
+        "id": "golden-flowered-agave--plain--001",
+        "caption": "Young agave rosettes among red rocks",
+        "location": ""
+      }
+    ],
+    "review_note": "Species from the filename; Parry's agave grows in similar country. A flower stalk, or the leaf shape up close, would confirm it."
   },
   {
     "id": "hedgehog",
@@ -812,6 +955,11 @@
       {
         "id": "prickly-pear--plain--001",
         "caption": "",
+        "location": ""
+      },
+      {
+        "id": "prickly-pear--plain--002",
+        "caption": "A prickly pear growing under a dead juniper",
         "location": ""
       }
     ],
